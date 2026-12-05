@@ -1,0 +1,92 @@
+{
+ "config_hash": "3f491b5f05c21350e1a1ab023831aa8834321af8421069c3880077dce14637c6",
+ "runs": [
+  "batchtopk_per_role_lr3e-4_s0",
+  "batchtopk_per_role_lr3e-4_s1",
+  "batchtopk_per_role_lr3e-4_s2"
+ ],
+ "validation_rows": 92250,
+ "validation_scenes": 2082,
+ "pairs": {
+  "batchtopk_per_role_lr3e-4_s0|batchtopk_per_role_lr3e-4_s1": {
+   "matched_0.6": 1738,
+   "matched_0.7": 886,
+   "unmatched_a": 15498,
+   "unmatched_b": 15498,
+   "cos_quantiles": [
+    0.7134729325771332,
+    0.7819600403308868,
+    0.9158982038497925
+   ],
+   "act_corr_quantiles": [
+    0.7087785227783787,
+    0.8610979342209286,
+    0.9629257583831323
+   ],
+   "frac_positive_act_corr": 1.0,
+   "matched_by_prefix_level": {
+    "512": 126,
+    "1536": 170,
+    "3584": 259,
+    "7680": 238,
+    "16384": 93
+   },
+   "matched_0.8": 379
+  },
+  "batchtopk_per_role_lr3e-4_s0|batchtopk_per_role_lr3e-4_s2": {
+   "matched_0.6": 1761,
+   "matched_0.7": 864,
+   "unmatched_a": 15520,
+   "unmatched_b": 15520,
+   "cos_quantiles": [
+    0.7145006120204925,
+    0.790472537279129,
+    0.9156265318393707
+   ],
+   "act_corr_quantiles": [
+    0.7233259648394402,
+    0.8689731542620183,
+    0.9630804081365688
+   ],
+   "frac_positive_act_corr": 1.0,
+   "matched_by_prefix_level": {
+    "512": 132,
+    "1536": 168,
+    "3584": 238,
+    "7680": 246,
+    "16384": 80
+   },
+   "matched_0.8": 395
+  },
+  "batchtopk_per_role_lr3e-4_s1|batchtopk_per_role_lr3e-4_s2": {
+   "matched_0.6": 1792,
+   "matched_0.7": 904,
+   "unmatched_a": 15480,
+   "unmatched_b": 15480,
+   "cos_quantiles": [
+    0.7154138922691345,
+    0.7850498855113983,
+    0.9113227009773255
+   ],
+   "act_corr_quantiles": [
+    0.7223834171125811,
+    0.862753375062913,
+    0.957220154935727
+   ],
+   "frac_positive_act_corr": 0.9988938053097345,
+   "matched_by_prefix_level": {
+    "512": 117,
+    "1536": 175,
+    "3584": 265,
+    "7680": 252,
+    "16384": 95
+   },
+   "matched_0.8": 395
+  }
+ },
+ "reference": "batchtopk_per_role_lr3e-4_s0",
+ "matched_in_all_other_seeds": 421,
+ "stable_reference_features": 419,
+ "gate_min_stable": 20,
+ "gate_pass": true
+}

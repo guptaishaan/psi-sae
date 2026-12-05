@@ -1,0 +1,5196 @@
+{
+ "gate": {
+  "min_pos": 30,
+  "min_neg": 30,
+  "bal_acc": 0.75,
+  "ci_lower": 0.5,
+  "loc_bal_acc": 0.65,
+  "min_loc_pairs": 15
+ },
+ "features": [
+  {
+   "feature": "10073",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.7625,
+    "ci_lower": 0.6746875000000001,
+    "ci_upper": 0.85,
+    "auc": 0.823125,
+    "tpr": 0.625,
+    "tnr": 0.9,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 26,
+      "correct": 0.6923076923076923
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 1.0
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6923076923076923
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "top": {
+      "n": 3,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 11,
+      "correct": 0.36363636363636365
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.525,
+    "ci_lower": 0.375,
+    "ci_upper": 0.675,
+    "auc": 0.545,
+    "tpr": 0.4,
+    "tnr": 0.65,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.65
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.4
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.1829118,
+   "blinding_violation": false,
+   "status": "validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires at RGB or depth tokens (pointer or content) in images that contain people. Strongest on patches covering human skin: face, head, neck, arms, hands, legs. For depth tokens, it uses the earlier RGB frame at that spot. Weaker firing also appears on other patches of the same image (hair, clothing, nearby background, ground) when a person is present. Scenes without people stay at zero."
+  },
+  {
+   "feature": "1016",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "10204",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6625,
+    "ci_lower": 0.5875,
+    "ci_upper": 0.7375,
+    "auc": 0.7571875,
+    "tpr": 0.35,
+    "tnr": 0.975,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 26,
+      "correct": 0.34615384615384615
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 1.0
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.9230769230769231
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "top": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 10,
+      "correct": 0.1
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.7,
+    "ci_lower": 0.55,
+    "ci_upper": 0.85,
+    "auc": 0.745,
+    "tpr": 0.7,
+    "tnr": 0.7,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.7
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.7
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.619779,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "A bird/animal concept feature with a weak background level. It fires strongly on text tokens naming birds (' bird', ' birds') and moderately on other animal-name words (e.g. ' deer'). It fires on RGB/depth patches (pointer or content) on or right next to a visible bird, mostly the head and upper body. Separately, it gives weak, scattered activations (~0.08) at about one token in many clips, in any modality, with no clear content trigger."
+  },
+  {
+   "feature": "11019",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.65,
+    "ci_lower": 0.55,
+    "ci_upper": 0.75,
+    "auc": 0.73,
+    "tpr": 0.5,
+    "tnr": 0.8,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 30,
+      "correct": 0.4666666666666667
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.8260869565217391
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.7692307692307693
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 5,
+      "correct": 0.6
+     },
+     "weak": {
+      "n": 5,
+      "correct": 0.6
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.525,
+    "ci_lower": 0.375,
+    "ci_upper": 0.675,
+    "auc": 0.53375,
+    "tpr": 0.5,
+    "tnr": 0.55,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.55
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.5
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.9731636000000001,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": false,
+   "localisation_status": "fail",
+   "description": "Fires, usually weakly, on image patches in still-image clips (single-image QA/caption, two-view spatial-reasoning) and in RGB-only frame sequences, mostly at RGB content tokens, sometimes pointers. Patch content is not restricted to walls: flat, dark, object or graphic patches also fire. Strongest on near, upright side structure (side walls, poles, vertical edges) in the second view's depth/RGB. Silent in multi-frame clips that interleave depth, flow or camera elements."
+  },
+  {
+   "feature": "1121",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "11342",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.5874999999999999,
+    "ci_lower": 0.47500000000000003,
+    "ci_upper": 0.7,
+    "auc": 0.649375,
+    "tpr": 0.575,
+    "tnr": 0.6,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 29,
+      "correct": 0.4482758620689655
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.6086956521739131
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.5384615384615384
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 2,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 9,
+      "correct": 0.8888888888888888
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 19,
+    "n_neg": 19,
+    "bal_acc": 0.5789473684210527,
+    "ci_lower": 0.42105263157894735,
+    "ci_upper": 0.7368421052631579,
+    "auc": 0.6274238227146814,
+    "tpr": 0.47368421052631576,
+    "tnr": 0.6842105263157895,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 19,
+      "correct": 0.6842105263157895
+     },
+     "loc_positive": {
+      "n": 19,
+      "correct": 0.47368421052631576
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.9054914,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires on depth and RGB patch tokens (pointer or content) in the middle and upper rows of a frame. It fires strongly in rendered object scenes with a grey floor, on floor or object patches at mid distance around the objects. In real photos and in clips with several frames it fires only weakly (~0.05-0.2), on patches in the middle or upper rows, including the top rows. The bottom foreground rows and frame-edge patches stay at zero."
+  },
+  {
+   "feature": "1135",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.7125,
+    "ci_lower": 0.6125,
+    "ci_upper": 0.8125,
+    "auc": 0.785,
+    "tpr": 0.75,
+    "tnr": 0.675,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 27,
+      "correct": 0.8518518518518519
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.782608695652174
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.46153846153846156
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 3,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 10,
+      "correct": 0.4
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 19,
+    "n_neg": 19,
+    "bal_acc": 0.5789473684210527,
+    "ci_lower": 0.42105263157894735,
+    "ci_upper": 0.736842105263158,
+    "auc": 0.5484764542936288,
+    "tpr": 0.631578947368421,
+    "tnr": 0.5263157894736842,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 19,
+      "correct": 0.5263157894736842
+     },
+     "loc_positive": {
+      "n": 19,
+      "correct": 0.631578947368421
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.6326581999999998,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires strongly (0.5-1.0) on depth patches, moderately on RGB patches, lying on or at the rim of a rendered object (cube, cylinder, sphere) in synthetic CLEVR-style tabletop scenes, at pointer or content tokens. Also fires weakly (~0.05) on scattered RGB or depth patches of real still images and two-image scene pairs with questions or captions, often on objects or ground-level regions."
+  },
+  {
+   "feature": "11400",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "12172",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "12180",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.7,
+    "ci_lower": 0.6125,
+    "ci_upper": 0.7875,
+    "auc": 0.7775,
+    "tpr": 0.475,
+    "tnr": 0.925,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 21,
+      "correct": 0.47619047619047616
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 1.0
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.8461538461538461
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 15,
+      "correct": 0.3333333333333333
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.575,
+    "ci_lower": 0.47500000000000003,
+    "ci_upper": 0.675,
+    "auc": 0.5825,
+    "tpr": 0.2,
+    "tnr": 0.95,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.95
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.2
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.5537243999999999,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Row-position feature on RGB frames, only in wide 57x32 grids. Fires strongly on pointer or content tokens of bottom-row patches (patch_y = 31). Fires weakly to moderately on patches in a few other specific rows of the same wide frames: rows 11-14, 21, and sometimes 6 and 25. Image content does not matter. Zero in narrower or other-width frames."
+  },
+  {
+   "feature": "13203",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.725,
+    "ci_lower": 0.625,
+    "ci_upper": 0.825,
+    "auc": 0.8059375,
+    "tpr": 0.7,
+    "tnr": 0.75,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 23,
+      "correct": 0.6956521739130435
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.782608695652174
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6923076923076923
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 6,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 11,
+      "correct": 0.5454545454545454
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 19,
+    "n_neg": 19,
+    "bal_acc": 0.5,
+    "ci_lower": 0.3421052631578947,
+    "ci_upper": 0.6578947368421053,
+    "auc": 0.4930747922437673,
+    "tpr": 0.47368421052631576,
+    "tnr": 0.5263157894736842,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 19,
+      "correct": 0.5263157894736842
+     },
+     "loc_positive": {
+      "n": 19,
+      "correct": 0.47368421052631576
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.8041571999999999,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": false,
+   "localisation_status": "fail",
+   "description": "Context feature for a second or later view of a scene. Fires on RGB and depth patch tokens (pointer or content) of frame 1+ once an earlier frame has been read, mainly rgb1/d1 of two-image spatial-reasoning clips and later frames of moving-camera videos. Fires at any depth (near or far) and any position in the frame, somewhat more often in upper regions. Silent throughout frame 0."
+  },
+  {
+   "feature": "13532",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "13630",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "1377",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.7625,
+    "ci_lower": 0.675,
+    "ci_upper": 0.85,
+    "auc": 0.8909375,
+    "tpr": 0.6,
+    "tnr": 0.925,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 24,
+      "correct": 0.5833333333333334
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.9130434782608695
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.9230769230769231
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "top": {
+      "n": 7,
+      "correct": 0.8571428571428571
+     },
+     "weak": {
+      "n": 9,
+      "correct": 0.4444444444444444
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.65,
+    "ci_lower": 0.5,
+    "ci_upper": 0.8,
+    "auc": 0.6375,
+    "tpr": 0.5,
+    "tnr": 0.8,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.8
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.5
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.6954736000000001,
+   "blinding_violation": false,
+   "status": "validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "Detects red colour. Strongest on the text token ' red' in questions or answers. Weaker on RGB pointer/content tokens of red, red-orange, pink-red or dark red/maroon patches. Also on depth tokens at locations that were red in the earlier RGB frame; depth values are irrelevant. Very weak (\u22480.05) firing can also occur on patches bordering a red region."
+  },
+  {
+   "feature": "13960",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "14146",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6375,
+    "ci_lower": 0.5375,
+    "ci_upper": 0.7375,
+    "auc": 0.729375,
+    "tpr": 0.6,
+    "tnr": 0.675,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 21,
+      "correct": 0.5714285714285714
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.7391304347826086
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6153846153846154
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.5
+     },
+     "top": {
+      "n": 9,
+      "correct": 0.7777777777777778
+     },
+     "weak": {
+      "n": 10,
+      "correct": 0.5
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.5,
+    "ci_lower": 0.35,
+    "ci_upper": 0.65,
+    "auc": 0.5175,
+    "tpr": 0.5,
+    "tnr": 0.5,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.5
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.5
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.1645732,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": false,
+   "localisation_status": "fail",
+   "description": "Fires on RGB and depth patch tokens (pointer or content) of lit indoor scenes: room photos, two-image spatial-reasoning clips, and indoor tabletop or hand-manipulation video. Often on wall, door, furniture or other structured surfaces, more often on the left or upper part of the frame, but any position can fire. Activation is usually weak to moderate. Silent on outdoor scenes."
+  },
+  {
+   "feature": "14184",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.7,
+    "ci_lower": 0.6,
+    "ci_upper": 0.7875000000000001,
+    "auc": 0.723125,
+    "tpr": 0.55,
+    "tnr": 0.85,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 28,
+      "correct": 0.5357142857142857
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 1.0
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6153846153846154
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 8,
+      "correct": 0.375
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.55,
+    "ci_lower": 0.4,
+    "ci_upper": 0.7,
+    "auc": 0.53125,
+    "tpr": 0.6,
+    "tnr": 0.5,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.5
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.6
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.0624137999999999,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires on RGB and depth tokens (pointer or content) of rgb0/d0/rgb1/d1 in single- or two-image QA clips (video_qa, spatial_reasoning), only deep in the sequence: roughly sequence position 1500 or later, usually with hundreds of patches already read. Even then it is sparse (about 15 tokens per clip), and no consistent image content separates firing from silent patches. It is zero in multi-frame video clips with flow, camera, or many frames."
+  },
+  {
+   "feature": "14637",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6875,
+    "ci_lower": 0.5875,
+    "ci_upper": 0.7875,
+    "auc": 0.830625,
+    "tpr": 0.55,
+    "tnr": 0.825,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 24,
+      "correct": 0.5833333333333334
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.9565217391304348
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6923076923076923
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.5
+     },
+     "top": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "weak": {
+      "n": 12,
+      "correct": 0.4166666666666667
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.675,
+    "ci_lower": 0.5493750000000001,
+    "ci_upper": 0.8,
+    "auc": 0.7425,
+    "tpr": 0.55,
+    "tnr": 0.8,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.8
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.55
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.1966346000000003,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "Fires at image-patch tokens (pointer or content) whose RGB colour at that location has a pink, red, flesh or skin tint: skin, faces, limbs, pink or red flowers, pink food, pinkish crowds. RGB tokens use the patch's own colour; depth tokens use the earlier RGB frame at the same location. Vivid pink or skin gives the strongest firing; pale pinkish-white or pinkish-grey surfaces give weak firing. Depth value does not matter."
+  },
+  {
+   "feature": "1467",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.475,
+    "ci_lower": 0.36250000000000004,
+    "ci_upper": 0.575,
+    "auc": 0.479375,
+    "tpr": 0.375,
+    "tnr": 0.575,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 22,
+      "correct": 0.3181818181818182
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.5652173913043478
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6923076923076923
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.25
+     },
+     "top": {
+      "n": 7,
+      "correct": 0.5714285714285714
+     },
+     "weak": {
+      "n": 11,
+      "correct": 0.36363636363636365
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.5249999999999999,
+    "ci_lower": 0.375,
+    "ci_upper": 0.675,
+    "auc": 0.4975,
+    "tpr": 0.35,
+    "tnr": 0.7,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.7
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.35
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.0766512,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "A sparse token feature, mostly on RGB content tokens and less often on depth tokens and pointers. It fires on only a few patches in a frame, in any task family and any image region, including later frames of multi-frame clips. Tentative cue: it prefers patches with neutral, low-saturation colour (white, grey, beige, pale grey-green) and stays zero on strongly coloured patches (orange-brown, pink, sky blue, dark green). It does not depend on depth or on where the patch sits in the frame."
+  },
+  {
+   "feature": "1525",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.825,
+    "ci_lower": 0.7375,
+    "ci_upper": 0.9,
+    "auc": 0.81625,
+    "tpr": 0.825,
+    "tnr": 0.825,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 25,
+      "correct": 0.96
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.9130434782608695
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6153846153846154
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "top": {
+      "n": 7,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 8,
+      "correct": 0.25
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 9,
+    "n_neg": 9,
+    "bal_acc": 0.5555555555555556,
+    "ci_lower": 0.5,
+    "ci_upper": 0.6666666666666666,
+    "auc": 0.5802469135802469,
+    "tpr": 0.1111111111111111,
+    "tnr": 1.0,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 9,
+      "correct": 1.0
+     },
+     "loc_positive": {
+      "n": 9,
+      "correct": 0.1111111111111111
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.6534705999999999,
+   "blinding_violation": false,
+   "status": "validated",
+   "localized_claim": false,
+   "localisation_status": "insufficient_evidence",
+   "description": "Fires on camera-pose number tokens inside cAB elements, in any of the 8 slots. Strongest at slots 3-4 with values about 150-220; weaker at other slots, including values near 1000 in later slots. Exception: pose tokens of c01 at frame time 0 in short two-frame clips stay at zero. Also fires moderately on caption-ending '.' and <|endoftext|> tokens. Not driven by patch content; very rare faint firing on image tokens."
+  },
+  {
+   "feature": "1538",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6875,
+    "ci_lower": 0.5875,
+    "ci_upper": 0.775,
+    "auc": 0.7328125,
+    "tpr": 0.5,
+    "tnr": 0.875,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 20,
+      "correct": 0.6
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 1.0
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6923076923076923
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 8,
+      "correct": 0.75
+     },
+     "weak": {
+      "n": 12,
+      "correct": 0.16666666666666666
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.6,
+    "ci_lower": 0.475,
+    "ci_upper": 0.725,
+    "auc": 0.64125,
+    "tpr": 0.35,
+    "tnr": 0.85,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.85
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.35
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.7725444000000001,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires on tokens about faces, people and emotional states. Strongest on face patches (eyes, mouth, cheeks, forehead) in RGB, and on depth patches at face locations seen earlier in the RGB frame. It fires weakly on patches next to faces, such as hairline, chin or collar, and on animals. In text, it fires on words of expression or emotion (expression, distressed, calmness) and weakly on nearby words about people's behaviour, mostly in video question-answer clips."
+  },
+  {
+   "feature": "15512",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.7,
+    "ci_lower": 0.6000000000000001,
+    "ci_upper": 0.8,
+    "auc": 0.80625,
+    "tpr": 0.6,
+    "tnr": 0.8,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 20,
+      "correct": 0.7
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.9130434782608695
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.7692307692307693
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.25
+     },
+     "top": {
+      "n": 3,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 17,
+      "correct": 0.4117647058823529
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 19,
+    "n_neg": 19,
+    "bal_acc": 0.5,
+    "ci_lower": 0.3421052631578947,
+    "ci_upper": 0.6578947368421053,
+    "auc": 0.48753462603878117,
+    "tpr": 0.42105263157894735,
+    "tnr": 0.5789473684210527,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 19,
+      "correct": 0.5789473684210527
+     },
+     "loc_positive": {
+      "n": 19,
+      "correct": 0.42105263157894735
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.5309159999999999,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Context feature for a frame seen after a camera change. Fires on pointer and content tokens of the second view (rgb1, strongest d1) in two-image clips (rgb0,d0,rgb1,d1 plus question/answer), and more weakly on later RGB frames of videos whose frames are separated by camera-pose elements (rgb0,c01,rgb1,...). Fires mostly on patches in the middle and lower rows; the top rows usually stay at zero. Also fires on the opening backtick of a camera-motion answer."
+  },
+  {
+   "feature": "1612",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "1664",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "1732",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "1768",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6375,
+    "ci_lower": 0.5375,
+    "ci_upper": 0.75,
+    "auc": 0.6984375,
+    "tpr": 0.6,
+    "tnr": 0.675,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 28,
+      "correct": 0.5357142857142857
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.8260869565217391
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.38461538461538464
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 5,
+      "correct": 0.8
+     },
+     "weak": {
+      "n": 7,
+      "correct": 0.7142857142857143
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.55,
+    "ci_lower": 0.4,
+    "ci_upper": 0.725,
+    "auc": 0.51375,
+    "tpr": 0.6,
+    "tnr": 0.5,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.5
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.6
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.6224402000000002,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires on RGB and depth tokens (content or pointer) of densely read still images, mainly rgb0, d0, rgb1 and d1 in image-QA, spatial-reasoning and two-view geometry clips. Strongest (0.3-0.6) on depth content and RGB tokens inside the central textured object, especially food; weak (about 0.1) on many other patches of the same image, including some background. Zero in thinly read frames of counterfactual or robot videos and on flow, text and camera tokens."
+  },
+  {
+   "feature": "1790",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.675,
+    "ci_lower": 0.5625,
+    "ci_upper": 0.7749999999999999,
+    "auc": 0.770625,
+    "tpr": 0.625,
+    "tnr": 0.725,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 23,
+      "correct": 0.5652173913043478
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.782608695652174
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6923076923076923
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.5
+     },
+     "top": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "weak": {
+      "n": 13,
+      "correct": 0.6923076923076923
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.65,
+    "ci_lower": 0.5,
+    "ci_upper": 0.8,
+    "auc": 0.755,
+    "tpr": 0.55,
+    "tnr": 0.75,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.75
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.55
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.4325544000000001,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": false,
+   "localisation_status": "pass",
+   "description": "A 'clock' feature with a broad weak background. Strongest on the text token ' clock' (including 'clockwise'). Moderate on RGB/depth patches (pointer or content) on or around a round clock or dial face. Also fires weakly on many RGB and depth patches of still-image clips (video QA, spatial reasoning), even with no clock, and weakly on object-noun text tokens such as ' diary'. Zero on function words, adjectives, adverbs and flow tokens."
+  },
+  {
+   "feature": "2013",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6499999999999999,
+    "ci_lower": 0.5625,
+    "ci_upper": 0.7250000000000001,
+    "auc": 0.639375,
+    "tpr": 0.35,
+    "tnr": 0.95,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 32,
+      "correct": 0.28125
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 1.0
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.8461538461538461
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "top": {
+      "n": 1,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 7,
+      "correct": 0.5714285714285714
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 17,
+    "n_neg": 17,
+    "bal_acc": 0.5294117647058824,
+    "ci_lower": 0.5,
+    "ci_upper": 0.5882352941176471,
+    "auc": 0.9446366782006921,
+    "tpr": 0.058823529411764705,
+    "tnr": 1.0,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 17,
+      "correct": 1.0
+     },
+     "loc_positive": {
+      "n": 17,
+      "correct": 0.058823529411764705
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.6770836000000002,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires on plain, untextured background patches in densely read CLEVR-style rendered scenes: the empty grey backdrop and floor, at RGB or depth tokens, pointer or content. Strongest on the upper, far backdrop, especially depth pointers. Background patches directly bordering an object stay zero. In real-world frames it is nearly always zero; at most a weak firing on far, uniform upper regions of depth maps."
+  },
+  {
+   "feature": "20228",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "22302",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "2241",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.7375,
+    "ci_lower": 0.6499999999999999,
+    "ci_upper": 0.825,
+    "auc": 0.7746875,
+    "tpr": 0.6,
+    "tnr": 0.875,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 23,
+      "correct": 0.6956521739130435
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.9130434782608695
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.8461538461538461
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 2,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 15,
+      "correct": 0.4
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.625,
+    "ci_lower": 0.475,
+    "ci_upper": 0.75,
+    "auc": 0.7375,
+    "tpr": 0.45,
+    "tnr": 0.8,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.8
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.45
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.3893368,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": false,
+   "localisation_status": "fail",
+   "description": "Tennis-centred sport/people-activity feature. Strongest on the text token ' tennis' and on RGB/depth patches (pointer or content) of tennis frames: court, lines, player, racket. Also fires weakly and sparsely (often 1-2 tokens per clip) on RGB/depth patches of other real photos with people doing activities (crowds, surfing, skating, team sports, events) and on topical caption nouns such as ' skate', ' teams', ' wine'. Zero on function words and synthetic scenes."
+  },
+  {
+   "feature": "23081",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.825,
+    "ci_lower": 0.7375,
+    "ci_upper": 0.9,
+    "auc": 0.8825,
+    "tpr": 0.8,
+    "tnr": 0.85,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 16,
+      "correct": 0.875
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.9130434782608695
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.7692307692307693
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 20,
+      "correct": 0.7
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.75,
+    "ci_lower": 0.6000000000000001,
+    "ci_upper": 0.875,
+    "auc": 0.70875,
+    "tpr": 0.75,
+    "tnr": 0.75,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.75
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.75
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.4361476,
+   "blinding_violation": false,
+   "status": "validated",
+   "localized_claim": false,
+   "localisation_status": "pass",
+   "description": "Depth-map tokens of a single still image (rgb0,d0 plus question/caption text; no other frames), only at patch-boundary positions: the second (last) depth code of a patch, or a depth pointer. Fires reliably when the image is flat 2D graphic content (slide, poster, infographic, diagram, scan, illustration), at any point in the depth map, even early. On natural photos it fires only sometimes, weakly, and mainly once many patches (about 150+) are read."
+  },
+  {
+   "feature": "23233",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "2372",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.725,
+    "ci_lower": 0.6499999999999999,
+    "ci_upper": 0.8,
+    "auc": 0.77,
+    "tpr": 0.475,
+    "tnr": 0.975,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 22,
+      "correct": 0.45454545454545453
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 1.0
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 1.0
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 6,
+      "correct": 0.8333333333333334
+     },
+     "weak": {
+      "n": 12,
+      "correct": 0.3333333333333333
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.55,
+    "ci_lower": 0.4,
+    "ci_upper": 0.7,
+    "auc": 0.61125,
+    "tpr": 0.4,
+    "tnr": 0.7,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.7
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.4
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.2256266,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires at patches whose location is on or next to purple/violet colour. Strong (about 0.4+) on a purple object in rendered-shape scenes: its RGB patches and the depth-map patches at or adjacent to that location. Weak (about 0.05-0.1) in real photos where the patch or its neighbourhood in the RGB is purple, violet, pink, lavender or bluish-violet, including depth tokens at such locations. Pointer and content tokens both fire."
+  },
+  {
+   "feature": "2570",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.575,
+    "ci_lower": 0.475,
+    "ci_upper": 0.675,
+    "auc": 0.675,
+    "tpr": 0.475,
+    "tnr": 0.675,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 21,
+      "correct": 0.47619047619047616
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.6521739130434783
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.7692307692307693
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.5
+     },
+     "top": {
+      "n": 5,
+      "correct": 0.6
+     },
+     "weak": {
+      "n": 14,
+      "correct": 0.42857142857142855
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.625,
+    "ci_lower": 0.475,
+    "ci_upper": 0.7749999999999999,
+    "auc": 0.6175,
+    "tpr": 0.65,
+    "tnr": 0.6,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.6
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.65
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.0759362,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires on RGB or depth patch tokens, mostly content tokens, at smooth low-texture surface patches (floor, ground, snow, wall, uniform depth) in the middle or lower part of the frame. This holds in any frame of the clip. Activation is weak when few patches of the element have been read and grows as more of the element is read, strongest in densely read single images. Pointer tokens fire less reliably."
+  },
+  {
+   "feature": "26618",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "2665",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "2798",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6,
+    "ci_lower": 0.5,
+    "ci_upper": 0.7,
+    "auc": 0.7084375,
+    "tpr": 0.425,
+    "tnr": 0.775,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 21,
+      "correct": 0.38095238095238093
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.8260869565217391
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6923076923076923
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 10,
+      "correct": 0.4
+     },
+     "weak": {
+      "n": 9,
+      "correct": 0.5555555555555556
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.35,
+    "ci_lower": 0.2,
+    "ci_upper": 0.5,
+    "auc": 0.38,
+    "tpr": 0.35,
+    "tnr": 0.35,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.35
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.35
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.1216106000000003,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires mostly on RGB pointer tokens, before the patch content, when the patch is expected to be a smooth light or mid-toned surface (pale grey, grey-blue, white cloth, beige, tan, wood) with only gentle shading or one soft diagonal edge. Strongest on bright pale patches with a soft diagonal fold or edge; otherwise weak. Weak, scattered firing also on RGB content codes and occasional depth pointers. Fires on only some such patches in a frame."
+  },
+  {
+   "feature": "28026",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "28480",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.75,
+    "ci_lower": 0.65,
+    "ci_upper": 0.8375,
+    "auc": 0.8315625,
+    "tpr": 0.65,
+    "tnr": 0.85,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 25,
+      "correct": 0.72
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.8695652173913043
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.8461538461538461
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 11,
+      "correct": 0.36363636363636365
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.65,
+    "ci_lower": 0.5,
+    "ci_upper": 0.8,
+    "auc": 0.60875,
+    "tpr": 0.55,
+    "tnr": 0.75,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.75
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.55
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.0793048,
+   "blinding_violation": false,
+   "status": "validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "Fires weakly, mostly in rgb0 or d0, on pointer or content tokens of patches lying on light, plain, low-texture surfaces: beach sand strongest, then dirt ground, snow, pale sky or water, and beige or cream walls and backgrounds. In depth maps it fires at the same places as in the earlier RGB frame, near or far. Also fires on the caption word 'beach'."
+  },
+  {
+   "feature": "2868",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "2919",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6375,
+    "ci_lower": 0.5375,
+    "ci_upper": 0.7375,
+    "auc": 0.72125,
+    "tpr": 0.625,
+    "tnr": 0.65,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 26,
+      "correct": 0.6153846153846154
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.8695652173913043
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.46153846153846156
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.0
+     },
+     "top": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 10,
+      "correct": 0.5
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.5,
+    "ci_lower": 0.35,
+    "ci_upper": 0.65,
+    "auc": 0.49,
+    "tpr": 0.45,
+    "tnr": 0.55,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.55
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.45
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.6791182,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires on scattered RGB and depth patch tokens, pointer or content, of real-photo clips. Strongest in indoor two-view spatial-reasoning clips and video_qa photos. Only a minority of patches in a frame fire, with no reliable appearance or depth cue, so most tokens even in firing frames stay at zero. Multi-frame geometry_prediction/counterfactual clips (with camera or flow) only occasionally give weak firings. Never fires on flow, camera or text tokens."
+  },
+  {
+   "feature": "2938",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "29576",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.725,
+    "ci_lower": 0.625,
+    "ci_upper": 0.825,
+    "auc": 0.7490625,
+    "tpr": 0.625,
+    "tnr": 0.825,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 24,
+      "correct": 0.6666666666666666
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.782608695652174
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.9230769230769231
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 5,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 11,
+      "correct": 0.36363636363636365
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.5,
+    "ci_lower": 0.35,
+    "ci_upper": 0.65,
+    "auc": 0.52875,
+    "tpr": 0.4,
+    "tnr": 0.6,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.6
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.4
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.9717664,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Bench/seating concept feature. Fires strongly on depth or RGB patches lying on a bench or bench-like seating (slats, seat rows, bleachers), often at pointer tokens of depth maps after the RGB frame showed the bench. It also fires weakly (~0.1) at scattered patches elsewhere in frames whose scene likely contains benches or public seating. Fires on the rare ' bench' text token. It stays at zero in scenes with no seating."
+  },
+  {
+   "feature": "2959",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.7375,
+    "ci_lower": 0.6375,
+    "ci_upper": 0.825,
+    "auc": 0.7759375,
+    "tpr": 0.725,
+    "tnr": 0.75,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 17,
+      "correct": 0.7058823529411765
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.8260869565217391
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6153846153846154
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 5,
+      "correct": 0.8
+     },
+     "weak": {
+      "n": 18,
+      "correct": 0.7222222222222222
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.525,
+    "ci_lower": 0.375,
+    "ci_upper": 0.675,
+    "auc": 0.51125,
+    "tpr": 0.6,
+    "tnr": 0.45,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.45
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.6
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.2567452000000001,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires on RGB and depth tokens (pointer or content) of single-image question-answer clips (spatial reasoning, visual QA: question/image/depth/answer layouts). Strongest in rendered object scenes on a grey floor, on patches at or between objects in the middle band. In natural photos it fires weakly on assorted patches regardless of colour. Stays at zero in counterfactual-simulation and geometry-prediction clips (multi-frame videos with captions, camera or flow)."
+  },
+  {
+   "feature": "3026",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "3090",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6375,
+    "ci_lower": 0.5375,
+    "ci_upper": 0.7375,
+    "auc": 0.6525,
+    "tpr": 0.45,
+    "tnr": 0.825,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 21,
+      "correct": 0.7142857142857143
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.8695652173913043
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6923076923076923
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 19,
+      "correct": 0.15789473684210525
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.7250000000000001,
+    "ci_lower": 0.575,
+    "ci_upper": 0.8500000000000001,
+    "auc": 0.82375,
+    "tpr": 0.65,
+    "tnr": 0.8,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.8
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.65
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.5223372,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "Text feature for the function word that follows the object phrase in imperative robot-manipulation captions. Strong on ' from' before the source location ('Retrieve pink soap [from]', 'Pick up the ... liquid [from]'). Weak (under 0.2 relative) on other prepositions or connectives in that slot (' on', ' of', ' into', ' and'), on ' the' after a preposition including 'with', on tokens just after 'from', and occasionally on a preposition after a verb in questions. Rare faint image-patch firings."
+  },
+  {
+   "feature": "30997",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.5625,
+    "ci_lower": 0.4625,
+    "ci_upper": 0.6625000000000001,
+    "auc": 0.5825,
+    "tpr": 0.425,
+    "tnr": 0.7,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 30,
+      "correct": 0.36666666666666664
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.6956521739130435
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.7692307692307693
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.5
+     },
+     "top": {
+      "n": 3,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 7,
+      "correct": 0.42857142857142855
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.65,
+    "ci_lower": 0.5,
+    "ci_upper": 0.8,
+    "auc": 0.67375,
+    "tpr": 0.55,
+    "tnr": 0.75,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.75
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.55
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.0011628,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "Very sparse, near-binary spike on about one patch token per clip. Most likely on depth tokens (pointer or content) of a patch crossing a near/far boundary, and on RGB content tokens of a patch whose colour or brightness differs from adjacent already-seen patches, typically in sparsely sampled frames. Internal RGB edges alone do not trigger it. Stays at zero on patches matching their surroundings."
+  },
+  {
+   "feature": "3111",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "31405",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "3319",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6625,
+    "ci_lower": 0.5625,
+    "ci_upper": 0.7625,
+    "auc": 0.7321875,
+    "tpr": 0.575,
+    "tnr": 0.75,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 24,
+      "correct": 0.625
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.7391304347826086
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.8461538461538461
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.5
+     },
+     "top": {
+      "n": 5,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 11,
+      "correct": 0.2727272727272727
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.44999999999999996,
+    "ci_lower": 0.3,
+    "ci_upper": 0.6,
+    "auc": 0.45375,
+    "tpr": 0.3,
+    "tnr": 0.6,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.6
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.3
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.6654816,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": false,
+   "localisation_status": "fail",
+   "description": "Context feature for 'a later frame in a clip that has depth maps'. Fires weakly and diffusely on pointer and content tokens of RGB or depth frames after the first (rgb1/d1 of two-image spatial clips, later frames of video with depth), regardless of patch content. Does not fire on the first frame, in RGB-only clips, or on flow tokens. May be strongest on the backtick opening a camera-motion text answer."
+  },
+  {
+   "feature": "35485",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "3590",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "365",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.925,
+    "ci_lower": 0.8625,
+    "ci_upper": 0.975,
+    "auc": 0.9653125,
+    "tpr": 0.9,
+    "tnr": 0.95,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 24,
+      "correct": 0.875
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 1.0
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.9230769230769231
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 10,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 6,
+      "correct": 0.8333333333333334
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 1.0,
+    "ci_lower": 1.0,
+    "ci_upper": 1.0,
+    "auc": 1.0,
+    "tpr": 1.0,
+    "tnr": 1.0,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 1.0
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 1.0
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.6423084000000001,
+   "blinding_violation": false,
+   "status": "validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "Position feature for the right edge of the frame. Fires when the marked patch is in the rightmost column of the patch grid (patch_x = grid_w-1), regardless of image content; strongest on depth tokens, weaker on RGB and flow. Fires weakly (about a tenth of peak) on patches up to about 5 columns from the right edge. Beyond that it is usually zero, with occasional faint content-independent firings."
+  },
+  {
+   "feature": "377",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "3823",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.75,
+    "ci_lower": 0.6625,
+    "ci_upper": 0.8375,
+    "auc": 0.829375,
+    "tpr": 0.65,
+    "tnr": 0.85,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 24,
+      "correct": 0.6666666666666666
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.9565217391304348
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6153846153846154
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "top": {
+      "n": 6,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 10,
+      "correct": 0.4
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.65,
+    "ci_lower": 0.5,
+    "ci_upper": 0.775,
+    "auc": 0.69875,
+    "tpr": 0.5,
+    "tnr": 0.8,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.8
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.5
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.2368448,
+   "blinding_violation": false,
+   "status": "validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "Driven by saturated orange / red-orange colour in the current image. Strongest on RGB content or pointer tokens of patches lying on vivid orange surfaces (food, clothing, orange walls). Depth tokens fire where the earlier RGB frame was orange. Weak activation can appear at other patches, including dark ones and pointers, in frames that contain vivid orange or red-orange regions. Bright yellow patches can also fire weakly."
+  },
+  {
+   "feature": "3905",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6375,
+    "ci_lower": 0.5375,
+    "ci_upper": 0.7375,
+    "auc": 0.8021875,
+    "tpr": 0.45,
+    "tnr": 0.825,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 21,
+      "correct": 0.5238095238095238
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.9565217391304348
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6153846153846154
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 6,
+      "correct": 0.8333333333333334
+     },
+     "weak": {
+      "n": 13,
+      "correct": 0.15384615384615385
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.7250000000000001,
+    "ci_lower": 0.6,
+    "ci_upper": 0.85,
+    "auc": 0.78875,
+    "tpr": 0.55,
+    "tnr": 0.9,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.9
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.55
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.2104605999999998,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "Fires where the surface at the patch is blue to blue-grey. In RGB: pointer or content tokens on muted blue, blue-grey, navy or pale sky-blue surfaces in single photos (weak). In depth: tokens at locations that showed a blue OBJECT in the earlier RGB frame, strongest in CLEVR-style rendered shape scenes. Silent on depth at blue sky or frame edges, on non-blue colours, and possibly on saturated cyan."
+  },
+  {
+   "feature": "393",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.48750000000000004,
+    "ci_lower": 0.375,
+    "ci_upper": 0.6,
+    "auc": 0.5034375,
+    "tpr": 0.525,
+    "tnr": 0.45,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 29,
+      "correct": 0.4827586206896552
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.391304347826087
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.46153846153846156
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 6,
+      "correct": 0.6666666666666666
+     },
+     "weak": {
+      "n": 5,
+      "correct": 0.6
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.5,
+    "ci_lower": 0.35,
+    "ci_upper": 0.65,
+    "auc": 0.5,
+    "tpr": 0.45,
+    "tnr": 0.55,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.55
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.45
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.5851176,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Sparse, weak feature on patch tokens (RGB or depth, pointer or content) of the first one or two frames (rgb0/d0, rgb1/d1) in image-QA, spatial-reasoning, or early robot-clip frames. Only a scattered subset of patches in such a frame fires; neighbouring look-alike patches often stay at zero. Silent on later frames of multi-frame video, especially geometry-prediction clips with camera tokens, and on text, camera and flow tokens."
+  },
+  {
+   "feature": "4018",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6875,
+    "ci_lower": 0.5875,
+    "ci_upper": 0.7875,
+    "auc": 0.8075,
+    "tpr": 0.625,
+    "tnr": 0.75,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 24,
+      "correct": 0.5833333333333334
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.782608695652174
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6923076923076923
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 2,
+      "correct": 0.5
+     },
+     "weak": {
+      "n": 14,
+      "correct": 0.7142857142857143
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.65,
+    "ci_lower": 0.5249999999999999,
+    "ci_upper": 0.775,
+    "auc": 0.80875,
+    "tpr": 0.45,
+    "tnr": 0.85,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.85
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.45
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.6339344,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "Text feature for the quantity being asked for in a spatial question. Fires strongly (about 0.9-1.0) on ' distance' right after an opener such as 'Find/Calculate/Report/Measure the'; moderately on ' apart' in 'How far apart'; weakly (about 0.13) on other quantity or spatial words in question openers (' position', ' relative', ' front'). Also fires weakly (about 0.13) on rare single RGB, depth or flow content tokens, with no reliable visual cue; most patches stay at zero."
+  },
+  {
+   "feature": "4140",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "42071",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "42379",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.5375,
+    "ci_lower": 0.42500000000000004,
+    "ci_upper": 0.6375,
+    "auc": 0.5471875,
+    "tpr": 0.475,
+    "tnr": 0.6,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 26,
+      "correct": 0.38461538461538464
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.7391304347826086
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.46153846153846156
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.25
+     },
+     "top": {
+      "n": 3,
+      "correct": 0.6666666666666666
+     },
+     "weak": {
+      "n": 11,
+      "correct": 0.6363636363636364
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.55,
+    "ci_lower": 0.4,
+    "ci_upper": 0.7,
+    "auc": 0.5675,
+    "tpr": 0.5,
+    "tnr": 0.6,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.6
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.5
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.1690810000000003,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Very sparse feature firing on isolated single tokens, mostly RGB content tokens (sometimes pointers, depth, text). The patch usually has visible internal structure: a clear edge or boundary between two tones, a fold, or fine mottled or woven texture. Smooth uniform single-colour patches stay at zero even when they contrast strongly with neighbouring patches. Depth patches straddling a near/far boundary can fire. Only a few such patches per frame fire."
+  },
+  {
+   "feature": "4367",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.5375,
+    "ci_lower": 0.425,
+    "ci_upper": 0.6499999999999999,
+    "auc": 0.5771875,
+    "tpr": 0.475,
+    "tnr": 0.6,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 27,
+      "correct": 0.48148148148148145
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.6956521739130435
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.38461538461538464
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 6,
+      "correct": 0.6666666666666666
+     },
+     "weak": {
+      "n": 7,
+      "correct": 0.2857142857142857
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.575,
+    "ci_lower": 0.425,
+    "ci_upper": 0.725,
+    "auc": 0.655,
+    "tpr": 0.5,
+    "tnr": 0.65,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.65
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.5
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.2411892,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires on image tokens whose patch lies on a warm-coloured surface or object (yellow, gold, orange, tan, beige, brown), as seen in the RGB frame at that spot. RGB tokens fire on the patch itself, or for pointers when neighbouring read patches are warm. Depth tokens (pointer or first code) fire when the depth is mid-grey there, not bright near ground. Strongest on yellow objects in synthetic shape scenes and on mid-depth object patches."
+  },
+  {
+   "feature": "4444",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "4531",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6625000000000001,
+    "ci_lower": 0.5625,
+    "ci_upper": 0.7625,
+    "auc": 0.73125,
+    "tpr": 0.55,
+    "tnr": 0.775,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 28,
+      "correct": 0.5714285714285714
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.8695652173913043
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6153846153846154
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 3,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 9,
+      "correct": 0.3333333333333333
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.55,
+    "ci_lower": 0.4,
+    "ci_upper": 0.7,
+    "auc": 0.5625,
+    "tpr": 0.55,
+    "tnr": 0.55,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.55
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.55
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.8075548,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires weakly on RGB and depth patch tokens (pointer or content) of the image frames in question-answer clips (layouts with tQn/tAns, spatial_reasoning or video_qa). Location in the frame matters little: it fires at top, middle and bottom. It fires most strongly on depth of synthetic toy-object scenes near the objects. It stays silent on bright near-foreground depth patches at the bottom of the frame, and in clips without a question."
+  },
+  {
+   "feature": "4746",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6875,
+    "ci_lower": 0.5875,
+    "ci_upper": 0.775,
+    "auc": 0.679375,
+    "tpr": 0.525,
+    "tnr": 0.85,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 25,
+      "correct": 0.44
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.9565217391304348
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6153846153846154
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "top": {
+      "n": 6,
+      "correct": 0.8333333333333334
+     },
+     "weak": {
+      "n": 9,
+      "correct": 0.5555555555555556
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.6,
+    "ci_lower": 0.45,
+    "ci_upper": 0.75,
+    "auc": 0.6225,
+    "tpr": 0.6,
+    "tnr": 0.6,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.6
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.6
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.6034686,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": false,
+   "localisation_status": "fail",
+   "description": "Fires on RGB and depth tokens (pointer or content) of a densely sampled frame (roughly 150+ patches of that frame already read) in single- or two-image QA / spatial-reasoning clips, mostly rgb0/d0. Fires across the frame, including background patches, usually weakly; strongest on d0 depth tokens. Near zero on sparsely read frames, on frames of multi-frame counterfactual or geometry clips, and on text tokens."
+  },
+  {
+   "feature": "4803",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "4923",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.5625,
+    "ci_lower": 0.4621875,
+    "ci_upper": 0.6625000000000001,
+    "auc": 0.6225,
+    "tpr": 0.5,
+    "tnr": 0.625,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 21,
+      "correct": 0.5714285714285714
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.6086956521739131
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6923076923076923
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.5
+     },
+     "top": {
+      "n": 11,
+      "correct": 0.45454545454545453
+     },
+     "weak": {
+      "n": 8,
+      "correct": 0.375
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.525,
+    "ci_lower": 0.35000000000000003,
+    "ci_upper": 0.675,
+    "auc": 0.535,
+    "tpr": 0.5,
+    "tnr": 0.55,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.55
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.5
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.15405,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires weakly on RGB (and sometimes depth) patch tokens in scenes that mix dark regions with lighter patches. Strongest on mid-tone or pale patches, or dark patches with highlights, that sit next to dark areas, mostly in the first frames (rgb0/rgb1). Uniform near-black patches, evenly lit pale or grey scenes, and patches in later frames usually stay at zero."
+  },
+  {
+   "feature": "501",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "5010",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6625000000000001,
+    "ci_lower": 0.5625,
+    "ci_upper": 0.7625,
+    "auc": 0.7359375,
+    "tpr": 0.675,
+    "tnr": 0.65,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 20,
+      "correct": 0.65
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.6956521739130435
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.46153846153846156
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "top": {
+      "n": 9,
+      "correct": 0.6666666666666666
+     },
+     "weak": {
+      "n": 11,
+      "correct": 0.7272727272727273
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.55,
+    "ci_lower": 0.4,
+    "ci_upper": 0.7,
+    "auc": 0.5375,
+    "tpr": 0.5,
+    "tnr": 0.6,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.6
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.5
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.2052734000000003,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires weakly at a patch token whose patch is smooth and untextured: a plain depth region that is not near (mid to far, dark-grey to grey), a plain pale or neutral surface in RGB, or a uniform flow patch. Fires at pointer tokens and at content tokens of any code position. Most reliable in depth. In RGB, plainness is necessary but not enough: many plain pointer patches stay at zero. Zero on textured, edged or object-detail patches and on near (bright) depth."
+  },
+  {
+   "feature": "5018",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6625,
+    "ci_lower": 0.5625,
+    "ci_upper": 0.7625,
+    "auc": 0.7128125,
+    "tpr": 0.6,
+    "tnr": 0.725,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 23,
+      "correct": 0.6521739130434783
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.6956521739130435
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.8461538461538461
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.5
+     },
+     "top": {
+      "n": 7,
+      "correct": 0.42857142857142855
+     },
+     "weak": {
+      "n": 10,
+      "correct": 0.6
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.575,
+    "ci_lower": 0.425,
+    "ci_upper": 0.725,
+    "auc": 0.5975,
+    "tpr": 0.45,
+    "tnr": 0.7,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.7
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.45
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.8936221999999999,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "A token-type feature. It fires mainly on RGB tokens of densely sampled frames (hundreds of patches, natural images) in any kind of clip: mostly the last RGB content code of a patch (after the whole patch is read) or the RGB pointer. Depth pointers in QA or spatial-reasoning depth maps also fire. Depth content tokens fire only now and then. Only a scattered subset of patches fires; nothing in the visible content reliably predicts which."
+  },
+  {
+   "feature": "51083",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.5625,
+    "ci_lower": 0.4625,
+    "ci_upper": 0.675,
+    "auc": 0.5384375,
+    "tpr": 0.5,
+    "tnr": 0.625,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 30,
+      "correct": 0.5666666666666667
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.6521739130434783
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.46153846153846156
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "top": {
+      "n": 1,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 9,
+      "correct": 0.2222222222222222
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.7749999999999999,
+    "ci_lower": 0.65,
+    "ci_upper": 0.9,
+    "auc": 0.76125,
+    "tpr": 0.6,
+    "tnr": 0.95,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.95
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.6
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.8634784,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "Very sparse, all-or-nothing feature (about 0.66-1.0 relative) on patch content tokens of RGB, depth or flow, any code index. Usually one patch per clip. Patch brightness and contrast with neighbours do not predict it. Weak tendency: the patch holds internal structure (an edge, boundary, stripes or mottled texture) rather than being flat. Never on pointer, text or camera tokens. Probably tied to specific content code values."
+  },
+  {
+   "feature": "5129",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.8125,
+    "ci_lower": 0.7250000000000001,
+    "ci_upper": 0.8875,
+    "auc": 0.8465625,
+    "tpr": 0.675,
+    "tnr": 0.95,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 19,
+      "correct": 0.7894736842105263
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.9565217391304348
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.9230769230769231
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "top": {
+      "n": 2,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 19,
+      "correct": 0.5263157894736842
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.625,
+    "ci_lower": 0.5,
+    "ci_upper": 0.75,
+    "auc": 0.55625,
+    "tpr": 0.4,
+    "tnr": 0.85,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.85
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.4
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.5417273999999999,
+   "blinding_violation": false,
+   "status": "validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires on patches in the top quarter of a frame (rows 0-8 of 32) showing far, empty background, mainly in synthetic rendered object scenes with a plain grey backdrop. Strongest (0.8-0.9) on depth content tokens of dark (far) patches in row 0; about 0.3 on depth pointers there; weak (0.1-0.2) on RGB grey-backdrop tokens in rows 0-3 and on depth tokens down to rows 7-8. In real photos, only sparse weak firing on far top-area patches."
+  },
+  {
+   "feature": "51796",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6000000000000001,
+    "ci_lower": 0.48750000000000004,
+    "ci_upper": 0.7,
+    "auc": 0.6509375,
+    "tpr": 0.525,
+    "tnr": 0.675,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 23,
+      "correct": 0.4782608695652174
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.6956521739130435
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6153846153846154
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 4,
+      "correct": 0.25
+     },
+     "weak": {
+      "n": 13,
+      "correct": 0.6923076923076923
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.4,
+    "ci_lower": 0.25,
+    "ci_upper": 0.55,
+    "auc": 0.45375,
+    "tpr": 0.35,
+    "tnr": 0.45,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.45
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.35
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.0018838,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Sporadic, near-binary feature with no reliable visual trigger. Fires on isolated single tokens (about one per clip) in any modality: mostly RGB and depth content codes, also pointers and mid-sentence or mid-word caption/answer text. Weak tendency: the patch is lighter or nearer than most patches already read in that element (pale RGB patch in dark frame, bright near depth patch among dark). Ordinary patches sometimes fire too. Sequence position does not predict it."
+  },
+  {
+   "feature": "5199",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6125,
+    "ci_lower": 0.525,
+    "ci_upper": 0.7,
+    "auc": 0.7653125,
+    "tpr": 0.3,
+    "tnr": 0.925,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 19,
+      "correct": 0.3684210526315789
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 1.0
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.8461538461538461
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "weak": {
+      "n": 17,
+      "correct": 0.11764705882352941
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.55,
+    "ci_lower": 0.5,
+    "ci_upper": 0.625,
+    "auc": 0.60125,
+    "tpr": 0.1,
+    "tnr": 1.0,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 1.0
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.1
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.0524296,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires on patches on or within a line/cluster of rendered text or lettering (signs, slides, infographics, banners, watermarks), including blank gaps between nearby glyphs, in RGB frames and at the same locations in the following depth map. Also fires weakly on non-text RGB patches holding a sharp stroke-like bright/dark edge or stripe (white band against dark or green) in still-image QA clips. Strongest on clear lettering and on depth tokens over text."
+  },
+  {
+   "feature": "5424",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6375,
+    "ci_lower": 0.525,
+    "ci_upper": 0.7375,
+    "auc": 0.7334375,
+    "tpr": 0.55,
+    "tnr": 0.725,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 17,
+      "correct": 0.5294117647058824
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.9130434782608695
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.46153846153846156
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.5
+     },
+     "top": {
+      "n": 3,
+      "correct": 0.6666666666666666
+     },
+     "weak": {
+      "n": 20,
+      "correct": 0.55
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 19,
+    "n_neg": 19,
+    "bal_acc": 0.631578947368421,
+    "ci_lower": 0.4736842105263158,
+    "ci_upper": 0.763157894736842,
+    "auc": 0.6357340720221607,
+    "tpr": 0.47368421052631576,
+    "tnr": 0.7894736842105263,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 19,
+      "correct": 0.7894736842105263
+     },
+     "loc_positive": {
+      "n": 19,
+      "correct": 0.47368421052631576
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.6612434,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires on RGB content and depth tokens (pointer or either code) of a densely read still frame, mostly in QA/spatial-reasoning clips, where many patches of the frame have already been read. Favours surfaces at near or middle distance (floor, tabletop, near objects), often in the lower frame. Weak (low) on RGB tokens, stronger on depth. Zero in sparsely sampled frames and in clips containing flow."
+  },
+  {
+   "feature": "57199",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "5745",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.7125,
+    "ci_lower": 0.6125,
+    "ci_upper": 0.8125,
+    "auc": 0.813125,
+    "tpr": 0.625,
+    "tnr": 0.8,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 19,
+      "correct": 0.631578947368421
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.9565217391304348
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6153846153846154
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.5
+     },
+     "top": {
+      "n": 9,
+      "correct": 0.7777777777777778
+     },
+     "weak": {
+      "n": 12,
+      "correct": 0.5
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.55,
+    "ci_lower": 0.4,
+    "ci_upper": 0.7,
+    "auc": 0.59,
+    "tpr": 0.55,
+    "tnr": 0.55,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.55
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.55
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.6147728,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Position feature on RGB and depth patches (pointer or content) in single-image or two-image video_qa and spatial-reasoning clips. Fires on patches in the lower part of the frame (patch_y/grid_h > ~0.6) and gets stronger toward the bottom edge. Fires weakly on the top 2-3 rows. Image content doesn't matter. Middle rows are mostly zero. Silent in counterfactual-simulation and geometry-prediction clips, even at the bottom."
+  },
+  {
+   "feature": "58643",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.7625,
+    "ci_lower": 0.6625000000000001,
+    "ci_upper": 0.85,
+    "auc": 0.8353125,
+    "tpr": 0.775,
+    "tnr": 0.75,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 25,
+      "correct": 0.88
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.5652173913043478
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 1.0
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "top": {
+      "n": 1,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 14,
+      "correct": 0.5714285714285714
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 5,
+    "n_neg": 5,
+    "bal_acc": 0.6,
+    "ci_lower": 0.5,
+    "ci_upper": 0.8,
+    "auc": 0.52,
+    "tpr": 0.2,
+    "tnr": 1.0,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 5,
+      "correct": 1.0
+     },
+     "loc_positive": {
+      "n": 5,
+      "correct": 0.2
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.432123,
+   "blinding_violation": false,
+   "status": "validated",
+   "localized_claim": true,
+   "localisation_status": "insufficient_evidence",
+   "description": "Fires on camera-pose tokens early in the 8-number pose block: pose number 4 and number 3 (any value, strength varies from faint to strong), and the start-of-pose pointer (weak). Driven by slot position, not scene content or pose value. Also fires faintly on a flow pointer among the first few patches of a flow element."
+  },
+  {
+   "feature": "60564",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.4625,
+    "ci_lower": 0.35,
+    "ci_upper": 0.575,
+    "auc": 0.51625,
+    "tpr": 0.425,
+    "tnr": 0.5,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 32,
+      "correct": 0.40625
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.6086956521739131
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.38461538461538464
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.25
+     },
+     "top": {
+      "n": 3,
+      "correct": 0.3333333333333333
+     },
+     "weak": {
+      "n": 5,
+      "correct": 0.6
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.625,
+    "ci_lower": 0.475,
+    "ci_upper": 0.75,
+    "auc": 0.5425,
+    "tpr": 0.5,
+    "tnr": 0.75,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.75
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.5
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.7056203999999997,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires most strongly on text tokens stating a spill word (' spill', ' spilled', 'sp|illing', 'pudd|les'). Fires weakly (about 0.17 of max, a single token) on content tokens of smooth, near-uniform, low-texture image patches (flat black, white, grey, red; mostly RGB, sometimes depth or flow), and on occasional liquid/mess-related nouns (' stool', 'p|otted'). Does not fire on textured or detailed patches."
+  },
+  {
+   "feature": "6128",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6,
+    "ci_lower": 0.48750000000000004,
+    "ci_upper": 0.7,
+    "auc": 0.671875,
+    "tpr": 0.575,
+    "tnr": 0.625,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 20,
+      "correct": 0.4
+     },
+     "neg_easy": {
+      "n": 22,
+      "correct": 0.6818181818181818
+     },
+     "neg_neighbor": {
+      "n": 14,
+      "correct": 0.5
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 5,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 15,
+      "correct": 0.6666666666666666
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 14,
+    "n_neg": 14,
+    "bal_acc": 0.5714285714285714,
+    "ci_lower": 0.39285714285714285,
+    "ci_upper": 0.75,
+    "auc": 0.5357142857142857,
+    "tpr": 0.35714285714285715,
+    "tnr": 0.7857142857142857,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 14,
+      "correct": 0.7857142857142857
+     },
+     "loc_positive": {
+      "n": 14,
+      "correct": 0.35714285714285715
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.8498174000000001,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "insufficient_evidence",
+   "description": "Fires strongly on the first of the 8 camera-pose numbers. Otherwise fires weakly (about 0.1-0.5 relative) on scattered patch content tokens in multi-frame clips: mainly optical-flow patches, moving or static white, and the last (4th) code of RGB patches, usually where each frame has few patches. No clear visual-content rule; many similar tokens stay at zero."
+  },
+  {
+   "feature": "6236",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "62562",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "63547",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "645",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.7125,
+    "ci_lower": 0.6125,
+    "ci_upper": 0.8125,
+    "auc": 0.7484375,
+    "tpr": 0.625,
+    "tnr": 0.8,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 21,
+      "correct": 0.5238095238095238
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.7391304347826086
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.8461538461538461
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "top": {
+      "n": 2,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 17,
+      "correct": 0.7058823529411765
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.575,
+    "ci_lower": 0.475,
+    "ci_upper": 0.7,
+    "auc": 0.6025,
+    "tpr": 0.25,
+    "tnr": 0.9,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.9
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.25
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.57976,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires strongly on the first one or two text tokens of a per-frame narration caption that follows an RGB frame in an interleaved clip (rgbN,tN,...), when they begin a lowercase third-person action verb ('gr', 'pass', 'd|ips', 'st', 'insert'). Does not fire on imperative instruction captions ('put', 'touch', 'fold') placed before the frames. Besides this, faint (under 0.1 relative) sporadic firings occur on isolated RGB/depth content tokens and mid-text tokens, with no clear rule."
+  },
+  {
+   "feature": "64981",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "65195",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.5375,
+    "ci_lower": 0.42500000000000004,
+    "ci_upper": 0.6499999999999999,
+    "auc": 0.5109375,
+    "tpr": 0.5,
+    "tnr": 0.575,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 27,
+      "correct": 0.4444444444444444
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.5652173913043478
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.46153846153846156
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "top": {
+      "n": 3,
+      "correct": 0.6666666666666666
+     },
+     "weak": {
+      "n": 10,
+      "correct": 0.6
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.575,
+    "ci_lower": 0.425,
+    "ci_upper": 0.725,
+    "auc": 0.5675,
+    "tpr": 0.5,
+    "tnr": 0.65,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.65
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.5
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.9799364,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Very sparse, nearly all-or-nothing spike (about one token per firing clip) with no clean visual rule. Mostly RGB content tokens at any code index, also depth content, occasionally an RGB pointer or a text token. Weak tendency: the patch is not near-black: a lighter or coloured RGB patch, often with a highlight or edge and darker already-read neighbours, or a mid-grey (mid-distance) depth patch. Most look-alike patches stay at zero."
+  },
+  {
+   "feature": "6658",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6875,
+    "ci_lower": 0.5875,
+    "ci_upper": 0.775,
+    "auc": 0.7475,
+    "tpr": 0.575,
+    "tnr": 0.8,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 17,
+      "correct": 0.5294117647058824
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.8695652173913043
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.7692307692307693
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.5
+     },
+     "top": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 19,
+      "correct": 0.5263157894736842
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.45,
+    "ci_lower": 0.3,
+    "ci_upper": 0.6,
+    "auc": 0.48125,
+    "tpr": 0.35,
+    "tnr": 0.55,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.55
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.35
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.5694954,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": false,
+   "localisation_status": "fail",
+   "description": "Fires on RGB and depth patch tokens of the second view (rgb1/d1, after rgb0 and d0) in two-image spatial-reasoning clips, at almost any patch location: right, centre, left or top. Activation is somewhat stronger toward the right side and on content tokens. Patch content is irrelevant. Outside these clips it fires only weakly and sporadically on interior RGB content patches of later video frames."
+  },
+  {
+   "feature": "726",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "808",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.7,
+    "ci_lower": 0.6,
+    "ci_upper": 0.7875000000000001,
+    "auc": 0.78125,
+    "tpr": 0.6,
+    "tnr": 0.8,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 26,
+      "correct": 0.5769230769230769
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.782608695652174
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.7692307692307693
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "top": {
+      "n": 4,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 10,
+      "correct": 0.5
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.85,
+    "ci_lower": 0.75,
+    "ci_upper": 0.95,
+    "auc": 0.87625,
+    "tpr": 0.7,
+    "tnr": 1.0,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 1.0
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.7
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.0653056,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "Fires on image tokens (RGB, plus depth at the same location) whose RGB look is green: foliage, grass (including olive or yellowish grass), green objects, green food. Depth fires where the earlier RGB frame was green. Pointer and content tokens both count. It also fires weakly on dull mid-grey patches with a teal or blue-grey tint. Strongest on clearly green patches and on depth tokens of green objects."
+  },
+  {
+   "feature": "8384",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.6375,
+    "ci_lower": 0.5375,
+    "ci_upper": 0.7375,
+    "auc": 0.636875,
+    "tpr": 0.45,
+    "tnr": 0.825,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 23,
+      "correct": 0.5652173913043478
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.9130434782608695
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6923076923076923
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 2,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 15,
+      "correct": 0.2
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.6,
+    "ci_lower": 0.45,
+    "ci_upper": 0.75,
+    "auc": 0.6625,
+    "tpr": 0.45,
+    "tnr": 0.75,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.75
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.45
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.0524104,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Animal feeding/grazing concept. Strong on text tokens naming eating or foraging (graze, grazing, eating, feeding, prey, pasture), including word-piece completions. Also fires faintly and sparsely (about one token per clip) in single-image caption/QA clips: RGB or depth patches (pointer or content) at animal legs or the ground band in grazing scenes, at warm-coloured, textured patches of artwork or food, and at occasional caption words after an activity or location phrase."
+  },
+  {
+   "feature": "8530",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.7749999999999999,
+    "ci_lower": 0.6875,
+    "ci_upper": 0.8625,
+    "auc": 0.87375,
+    "tpr": 0.725,
+    "tnr": 0.825,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 30,
+      "correct": 0.7333333333333333
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.782608695652174
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.9230769230769231
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 2,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 8,
+      "correct": 0.625
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.85,
+    "ci_lower": 0.7250000000000001,
+    "ci_upper": 0.95,
+    "auc": 0.86375,
+    "tpr": 0.85,
+    "tnr": 0.85,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.85
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.85
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.9114689999999999,
+   "blinding_violation": false,
+   "status": "validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "RGB pointer tokens where the upcoming patch is expected to be white or clearly lighter than the surrounding already-read patches. Strong when the frame and earlier frames are mostly white (snow, white table, paper) and the location is white ground near a dark subject. Weak but nonzero for isolated white, pale or light patches in dark, warm or mixed scenes, especially next to already-read white patches."
+  },
+  {
+   "feature": "862",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "8772",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.625,
+    "ci_lower": 0.5125,
+    "ci_upper": 0.725,
+    "auc": 0.68875,
+    "tpr": 0.725,
+    "tnr": 0.525,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 26,
+      "correct": 0.7307692307692307
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.5217391304347826
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.5384615384615384
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.5
+     },
+     "top": {
+      "n": 1,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 13,
+      "correct": 0.6923076923076923
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.625,
+    "ci_lower": 0.475,
+    "ci_upper": 0.775,
+    "auc": 0.65,
+    "tpr": 0.6,
+    "tnr": 0.65,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.65
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.6
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.5527405999999999,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Mainly a text feature for word-initial f: strong on the bare fragment ' f' starting an unfinished word (e.g. 'turning off the f\u2026'), moderate on f-initial tokens (' fret', ' fence'), weak on others (' folded'). Also weak (~0.1 of max) sporadic firings on single RGB or depth CONTENT tokens with no consistent visual cause, and on occasional tokens in long spatial-reasoning answers (digits or '_' in object ids like 'couch_5', list numbers)."
+  },
+  {
+   "feature": "902",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "908",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "918",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "9398",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.7,
+    "ci_lower": 0.5875,
+    "ci_upper": 0.8,
+    "auc": 0.7171875,
+    "tpr": 0.675,
+    "tnr": 0.725,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 22,
+      "correct": 0.6363636363636364
+     },
+     "neg_easy": {
+      "n": 23,
+      "correct": 0.7391304347826086
+     },
+     "neg_neighbor": {
+      "n": 13,
+      "correct": 0.6923076923076923
+     },
+     "neg_same_clip": {
+      "n": 4,
+      "correct": 0.75
+     },
+     "top": {
+      "n": 9,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 9,
+      "correct": 0.4444444444444444
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.825,
+    "ci_lower": 0.7,
+    "ci_upper": 0.925,
+    "auc": 0.87625,
+    "tpr": 0.9,
+    "tnr": 0.75,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.75
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.9
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.2499356000000001,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "Fires at the last content code of a depth or RGB patch, once the whole patch has been read: depth code 2 of 2, RGB code 4 of 4. Depth patches fire strongest, at any grey level from mid-dark to bright. Near-black (far) depth patches stay silent. Fully read RGB patches fire weakly, whatever their colour. Pointer tokens and earlier content codes stay at zero."
+  },
+  {
+   "feature": "9768",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "984",
+   "variant": "main",
+   "detection": null,
+   "localisation": null,
+   "complete": false,
+   "cost_usd": 0.0,
+   "blinding_violation": false,
+   "status": "no_description"
+  },
+  {
+   "feature": "P1",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.975,
+    "ci_lower": 0.9375,
+    "ci_upper": 1.0,
+    "auc": 0.995625,
+    "tpr": 1.0,
+    "tnr": 0.95,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 16,
+      "correct": 1.0
+     },
+     "neg_easy": {
+      "n": 30,
+      "correct": 0.9666666666666667
+     },
+     "neg_same_clip": {
+      "n": 10,
+      "correct": 0.9
+     },
+     "top": {
+      "n": 11,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 13,
+      "correct": 1.0
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.875,
+    "ci_lower": 0.775,
+    "ci_upper": 0.95,
+    "auc": 0.9675,
+    "tpr": 1.0,
+    "tnr": 0.75,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.75
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 1.0
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.0525004,
+   "blinding_violation": false,
+   "status": "validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "Fires on RGB content tokens (any of the 4 codes, from the first) of a patch that is predominantly near-black: unlit background, deep shadow, black object. Faint colour tint (green, blue, purple) or a small lighter band or streak within the patch does not prevent firing. Roughly binary; cleanest black patches strongest. Position, frame index, task, depth and motion do not matter."
+  },
+  {
+   "feature": "P2",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.9375,
+    "ci_lower": 0.875,
+    "ci_upper": 0.9875,
+    "auc": 0.9925,
+    "tpr": 0.925,
+    "tnr": 0.95,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 5,
+      "correct": 1.0
+     },
+     "neg_easy": {
+      "n": 30,
+      "correct": 0.9666666666666667
+     },
+     "neg_same_clip": {
+      "n": 10,
+      "correct": 0.9
+     },
+     "top": {
+      "n": 21,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 14,
+      "correct": 0.7857142857142857
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.95,
+    "ci_lower": 0.875,
+    "ci_upper": 1.0,
+    "auc": 0.9875,
+    "tpr": 0.95,
+    "tnr": 0.95,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.95
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.95
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.3669908,
+   "blinding_violation": false,
+   "status": "validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "Fires on depth content tokens (code 1 or 2) of a flat patch whose depth is very light to near-white, i.e. within the near/foreground region of the frame. It need not be the single brightest patch: light patches a little dimmer than the nearest ones still fire. Near on/off (about 0.8-1.0). Most firings are on foreground ground, floor or table in the lower frame or on close objects."
+  },
+  {
+   "feature": "P2_opus",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.95,
+    "ci_lower": 0.8999999999999999,
+    "ci_upper": 0.9875,
+    "auc": 0.9815625,
+    "tpr": 0.925,
+    "tnr": 0.975,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 5,
+      "correct": 0.8
+     },
+     "neg_easy": {
+      "n": 30,
+      "correct": 0.9666666666666667
+     },
+     "neg_same_clip": {
+      "n": 10,
+      "correct": 1.0
+     },
+     "top": {
+      "n": 21,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 14,
+      "correct": 0.8571428571428571
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.95,
+    "ci_lower": 0.875,
+    "ci_upper": 1.0,
+    "auc": 0.9975,
+    "tpr": 0.95,
+    "tnr": 0.95,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.95
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.95
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.3572892000000003,
+   "blinding_violation": false,
+   "status": "validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "Fires on depth-map content tokens (either code) whose patch is saturated near-white, i.e. at the frame's nearest depth, like the frame's whitest patches. It fires whether the patch is isolated or in a bright cluster, anywhere in the frame, though usually it is foreground ground at the bottom. Light-grey patches even slightly below the frame's maximum brightness do not fire."
+  },
+  {
+   "feature": "P3",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.875,
+    "ci_lower": 0.8,
+    "ci_upper": 0.95,
+    "auc": 0.9075,
+    "tpr": 0.9,
+    "tnr": 0.85,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 22,
+      "correct": 0.9090909090909091
+     },
+     "neg_easy": {
+      "n": 30,
+      "correct": 0.8333333333333334
+     },
+     "neg_same_clip": {
+      "n": 10,
+      "correct": 0.9
+     },
+     "top": {
+      "n": 9,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 9,
+      "correct": 0.7777777777777778
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 19,
+    "n_neg": 19,
+    "bal_acc": 1.0,
+    "ci_lower": 1.0,
+    "ci_upper": 1.0,
+    "auc": 1.0,
+    "tpr": 1.0,
+    "tnr": 1.0,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 19,
+      "correct": 1.0
+     },
+     "loc_positive": {
+      "n": 19,
+      "correct": 1.0
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.4297752,
+   "blinding_violation": false,
+   "status": "validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "Fires on optical-flow content tokens (either code) of a patch whose flow magnitude is very large: the patch colour is fully saturated with no white mixed in. Hue/direction matters little: pure red, orange, hot pink, magenta, violet, azure, cyan, turquoise, pure green and lime all fire at similar strength. Silent when the colour is even moderately lightened (medium speed), and on pale or white patches."
+  },
+  {
+   "feature": "P3_opus",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.875,
+    "ci_lower": 0.8,
+    "ci_upper": 0.9375,
+    "auc": 0.960625,
+    "tpr": 0.9,
+    "tnr": 0.85,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 22,
+      "correct": 0.9090909090909091
+     },
+     "neg_easy": {
+      "n": 30,
+      "correct": 0.8333333333333334
+     },
+     "neg_same_clip": {
+      "n": 10,
+      "correct": 0.9
+     },
+     "top": {
+      "n": 9,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 9,
+      "correct": 0.7777777777777778
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 19,
+    "n_neg": 19,
+    "bal_acc": 1.0,
+    "ci_lower": 1.0,
+    "ci_upper": 1.0,
+    "auc": 1.0,
+    "tpr": 1.0,
+    "tnr": 1.0,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 19,
+      "correct": 1.0
+     },
+     "loc_positive": {
+      "n": 19,
+      "correct": 1.0
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.4226156,
+   "blinding_violation": false,
+   "status": "validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "Fires on optical-flow content tokens (code 1 or 2) whose patch shows vivid, fully saturated flow colour, meaning large motion, in almost any direction: red, orange, lime, green, cyan, azure, blue, violet, hot pink. It stays at zero on pale, pastel or near-white patches, and also on lighter, whitish-tinted colours even when fairly strong (periwinkle, light lime, orchid). Within a flow map it lights up only the fastest patches. Never fires on other modalities or on pointer tokens."
+  },
+  {
+   "feature": "P4",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.9625,
+    "ci_lower": 0.925,
+    "ci_upper": 1.0,
+    "auc": 0.9890625,
+    "tpr": 1.0,
+    "tnr": 0.925,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 3,
+      "correct": 1.0
+     },
+     "neg_easy": {
+      "n": 30,
+      "correct": 0.9333333333333333
+     },
+     "neg_same_clip": {
+      "n": 10,
+      "correct": 0.9
+     },
+     "top": {
+      "n": 21,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 16,
+      "correct": 1.0
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.975,
+    "ci_lower": 0.925,
+    "ci_upper": 1.0,
+    "auc": 0.99875,
+    "tpr": 1.0,
+    "tnr": 0.95,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.95
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 1.0
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.0461782,
+   "blinding_violation": false,
+   "status": "validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "Fires on content tokens of patches that are flat, featureless and very bright white or near-white: overexposed sky/window, snow, white paper/wall/background, including bright cream/ivory and very pale cool white (somewhat weaker). On RGB it fires on the white patch itself, at any content code position; on depth it fires at patches whose already-seen RGB location is bright white, whether depth is far or near. Roughly binary, strongest on pure white."
+  },
+  {
+   "feature": "P4_opus",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.9625,
+    "ci_lower": 0.9125,
+    "ci_upper": 1.0,
+    "auc": 0.991875,
+    "tpr": 1.0,
+    "tnr": 0.925,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 3,
+      "correct": 1.0
+     },
+     "neg_easy": {
+      "n": 30,
+      "correct": 0.9333333333333333
+     },
+     "neg_same_clip": {
+      "n": 10,
+      "correct": 0.9
+     },
+     "top": {
+      "n": 21,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 16,
+      "correct": 1.0
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 1.0,
+    "ci_lower": 1.0,
+    "ci_upper": 1.0,
+    "auc": 1.0,
+    "tpr": 1.0,
+    "tnr": 1.0,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 1.0
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 1.0
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.0840316000000003,
+   "blinding_violation": false,
+   "status": "validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "Fires on content tokens of patches whose RGB appearance is near-white / washed-out bright (white walls, paper, overexposed sky, snow, bright cream or faintly tinted white surfaces). Mainly RGB content tokens of such patches (any code index); also depth content tokens at locations where the earlier RGB frame was near-white, whatever the depth value. Near-binary: white patch -> on, otherwise zero."
+  },
+  {
+   "feature": "P5",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 1.0,
+    "ci_lower": 1.0,
+    "ci_upper": 1.0,
+    "auc": 1.0,
+    "tpr": 1.0,
+    "tnr": 1.0,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 22,
+      "correct": 1.0
+     },
+     "neg_easy": {
+      "n": 30,
+      "correct": 1.0
+     },
+     "neg_same_clip": {
+      "n": 10,
+      "correct": 1.0
+     },
+     "top": {
+      "n": 14,
+      "correct": 1.0
+     },
+     "weak": {
+      "n": 4,
+      "correct": 1.0
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 1.0,
+    "ci_lower": 1.0,
+    "ci_upper": 1.0,
+    "auc": 1.0,
+    "tpr": 1.0,
+    "tnr": 1.0,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 1.0
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 1.0
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.5515922,
+   "blinding_violation": false,
+   "status": "validated",
+   "localized_claim": true,
+   "localisation_status": "pass",
+   "description": "Position feature: fires on RGB pointer tokens whose patch lies in the leftmost columns of the frame (patch_x = 0 or 1), at any row, any frame index, any grid size, regardless of image content or how many patches were already read. Activation is near-saturated (about 0.83-1.0) whenever it fires."
+  },
+  {
+   "feature": "P6",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.475,
+    "ci_lower": 0.375,
+    "ci_upper": 0.5875,
+    "auc": 0.3959375,
+    "tpr": 0.475,
+    "tnr": 0.475,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 25,
+      "correct": 0.56
+     },
+     "neg_easy": {
+      "n": 30,
+      "correct": 0.4
+     },
+     "neg_same_clip": {
+      "n": 10,
+      "correct": 0.7
+     },
+     "top": {
+      "n": 9,
+      "correct": 0.3333333333333333
+     },
+     "weak": {
+      "n": 6,
+      "correct": 0.3333333333333333
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.5,
+    "ci_lower": 0.35,
+    "ci_upper": 0.65,
+    "auc": 0.5,
+    "tpr": 0.5,
+    "tnr": 0.5,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.5
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.5
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 2.0054304000000003,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires only on RGB content tokens (any of the 4 codes), on a sparse scattering of isolated patches per frame. No visible property predicts which: firing patches are dark, pale, grey, coloured, flat or textured, and inactive ones look alike. Probably tied to specific RGB codebook values just read, not to scene content, position, frame index or task. Base rate within RGB content is low (median 9 tokens per clip)."
+  },
+  {
+   "feature": "P6_opus",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.475,
+    "ci_lower": 0.38749999999999996,
+    "ci_upper": 0.5625,
+    "auc": 0.5,
+    "tpr": 0.725,
+    "tnr": 0.225,
+    "unanswered": 0,
+    "by_kind": {
+     "middle": {
+      "n": 25,
+      "correct": 0.72
+     },
+     "neg_easy": {
+      "n": 30,
+      "correct": 0.16666666666666666
+     },
+     "neg_same_clip": {
+      "n": 10,
+      "correct": 0.4
+     },
+     "top": {
+      "n": 9,
+      "correct": 0.8888888888888888
+     },
+     "weak": {
+      "n": 6,
+      "correct": 0.5
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 20,
+    "n_neg": 20,
+    "bal_acc": 0.45,
+    "ci_lower": 0.3,
+    "ci_upper": 0.6000000000000001,
+    "auc": 0.5,
+    "tpr": 0.45,
+    "tnr": 0.45,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 20,
+      "correct": 0.45
+     },
+     "loc_positive": {
+      "n": 20,
+      "correct": 0.45
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 1.5718374,
+   "blinding_violation": false,
+   "status": "not_validated",
+   "localized_claim": true,
+   "localisation_status": "fail",
+   "description": "Fires only on RGB content tokens (any of the 4 codes, any frame or task), at a sparse, seemingly random subset of patches, a handful per frame. No visible image property (brightness, colour, texture, edges, depth, motion, position) separates firing from silent patches; it likely depends on the specific code values. In practice, the most a viewer can say is: RGB content token means it might fire; anything else means it does not."
+  },
+  {
+   "feature": "P7",
+   "variant": "main",
+   "detection": {
+    "n_pos": 40,
+    "n_neg": 40,
+    "bal_acc": 0.9375,
+    "ci_lower": 0.8875,
+    "ci_upper": 0.9875,
+    "auc": 1.0,
+    "tpr": 0.875,
+    "tnr": 1.0,
+    "unanswered": 0,
+    "by_kind": {
+     "neg_easy": {
+      "n": 30,
+      "correct": 1.0
+     },
+     "neg_same_clip": {
+      "n": 10,
+      "correct": 1.0
+     },
+     "top": {
+      "n": 40,
+      "correct": 0.875
+     }
+    }
+   },
+   "localisation": {
+    "n_pos": 19,
+    "n_neg": 19,
+    "bal_acc": 1.0,
+    "ci_lower": 1.0,
+    "ci_upper": 1.0,
+    "auc": 1.0,
+    "tpr": 1.0,
+    "tnr": 1.0,
+    "unanswered": 0,
+    "by_kind": {
+     "loc_negative": {
+      "n": 19,
+      "correct": 1.0
+     },
+     "loc_positive": {
+      "n": 19,
+      "correct": 1.0
+     }
+    }
+   },
+   "complete": true,
+   "cost_usd": 0.43460619999999994,
+   "blinding_violation": false,
+   "status": "validated",
+   "localized_claim": false,
+   "localisation_status": "pass",
+   "description": "Fires on a text token that is itself a basic colour word (black, white, red, blue, green, brown, gray, yellow, purple; any capitalisation, with or without leading space), in captions, questions, answers or instructions. Activation is all-or-nothing: full strength on the colour word, zero elsewhere. It depends on the word, not the image, and fires even when no image precedes the text."
+  }
+ ]
+}

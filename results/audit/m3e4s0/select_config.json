@@ -1,0 +1,24 @@
+{
+ "min_scenes": {
+  "feature_discovery": 10,
+  "break_tests": 10,
+  "label_validation": 30
+ },
+ "max_freq": 0.05,
+ "max_clip_share": 0.3,
+ "max_position_r2": 0.5,
+ "min_mass_each_side": 0.2,
+ "patch": {
+  "matched": 0.3,
+  "margin": 0.2,
+  "min_cofire": 20
+ },
+ "dedup_cos": 0.5,
+ "n_group_a": 40,
+ "n_group_b": 40,
+ "shortlist_factor": 3,
+ "seed": 0,
+ "note_max_freq": "Set 2026-12-02 16:45, before any feature was labelled or scored: 0.05 instead of the first proposal 0.01. Reason: with the full-clip index the median same-patch-linked feature fires on 1.0% of tokens, so a 1% cut would drop half of the targeted group for being common; 99% of all features fire on < 2.7% of tokens. One threshold for both groups.",
+ "n_group_b2": 20,
+ "note_groups": "Set 2026-12-02 17:05, before any real feature was labelled. Seed matching showed only 1,490 of 65,536 features (2.3%) have a partner (cos >= 0.70) in another seed. Groups A and B apply the agreed stability filter (partner in >= 1 other seed). Group B2 = 20 random features that pass every filter EXCEPT stability, reported separately, to compare seed-specific features."
+}

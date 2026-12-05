@@ -1,0 +1,11 @@
+{
+ "tag": "m3e4s0",
+ "run_dir": "runs/pilot/sae2/batchtopk_per_role_lr3e-4_s0",
+ "sae_sha256": "634ee102191cfb139619ef1484d4abfd9e446b9cb893b9be544f332fdc0f7011",
+ "arm": null,
+ "norm": null,
+ "lr": null,
+ "seed": null,
+ "threshold": 1.7293648719787598,
+ "calibration_l0": 64.0
+}

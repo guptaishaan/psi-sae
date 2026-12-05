@@ -1,0 +1,311 @@
+{
+ "auxk": {
+  "dead_after_vectors": 1000000,
+  "k_aux": 512,
+  "max_consecutive_skips": 10,
+  "weight": 0.03125
+ },
+ "data": {
+  "context_mix": {
+   "rollout": 0.3,
+   "teacher_forced": 0.7
+  },
+  "max_content_positions_per_patch": 2,
+  "max_vectors_per_clip": 256,
+  "position_quotas": {
+   "geometry": 0.25,
+   "pointer": 0.15,
+   "rgb": 0.35,
+   "text": 0.25
+  },
+  "sequence_quotas": {
+   "counterfactual_simulation": 0.3,
+   "geometry_prediction": 0.25,
+   "spatial_reasoning": 0.2,
+   "video_qa": 0.25
+  },
+  "shard_rows": 32768,
+  "split_seed": 0,
+  "splits": [
+   [
+    "train",
+    0.8
+   ],
+   [
+    "threshold_calibration",
+    0.01
+   ],
+   [
+    "sae_validation",
+    0.02
+   ],
+   [
+    "feature_discovery",
+    0.02
+   ],
+   [
+    "break_tests",
+    0.02
+   ],
+   [
+    "label_validation",
+    0.03
+   ],
+   [
+    "final_test",
+    0.1
+   ]
+  ]
+ },
+ "env": {
+  "adapter": null,
+  "ccwm_root": "/ccn2/u/klemenk/Code/ccwm",
+  "checkpoint": "/ccn2/u/khaiaw/Code/ccwm/out/PSI2_8B_RGBCFDT_VL_Instruct_v2/model_01200000",
+  "families": {
+   "counterfactual_simulation": [
+    "global_captions_counterfactuals",
+    "local_captions_counterfactuals"
+   ],
+   "geometry_prediction": [
+    "vision",
+    "global_text_to_camera_depth",
+    "local_text_to_camera_depth"
+   ],
+   "spatial_reasoning": [
+    "spatial_cot_phase_1"
+   ],
+   "video_qa": [
+    "image_vqa",
+    "image_captions",
+    "global_vqa"
+   ]
+  },
+  "group_weights": {
+   "image_captions": 2.0,
+   "image_vqa": 1.0
+  },
+  "max_seq_len": 4096,
+  "path_map": [
+   [
+    "/bvd2/",
+    "/ccn2/dataset/bvd2/codes/"
+   ],
+   [
+    "/vision_text/",
+    "/ccn2b/dataset/btd/codes/"
+   ],
+   [
+    "/text/text/",
+    "/ccn2b/dataset/btd/codes/text/"
+   ]
+  ],
+  "precision": "bfloat16",
+  "train_yaml": "/ccn2/u/khaiaw/Code/ccwm/ccwm/psi2/training_runs/20260531_8B_RGBCFDT_VL_Instruct_v2_TPUv5e.yaml"
+ },
+ "gates": {
+  "ce_increase_max": 0.05,
+  "ce_recovery": 0.8,
+  "explained_variance": 0.7,
+  "max_inactive": 0.2,
+  "min_passing_seeds": 2
+ },
+ "hook": {
+  "adapter": "off",
+  "block": 24,
+  "site": "block output (after both residual additions)",
+  "zero_based": true
+ },
+ "lr": {
+  "final_frac": 0.1,
+  "pilot_warmup": 500,
+  "schedule": "cosine",
+  "sweep": [
+   0.0001,
+   0.0003,
+   0.001
+  ],
+  "sweep_vectors": 5000000,
+  "sweep_warmup": 100
+ },
+ "normalization": {
+  "kind": "per input role: mean vector + one scalar RMS scale",
+  "n_fit": 1000000,
+  "roles": [
+   "rgb",
+   "geometry",
+   "text",
+   "pointer"
+  ]
+ },
+ "normtest": {
+  "batch": 4096,
+  "epochs": 10,
+  "k": 64,
+  "lrs": [
+   0.0001,
+   0.0003
+  ],
+  "n_clips": 4000,
+  "n_features": 16384,
+  "seed": 0,
+  "splice_clips": 100,
+  "vision_paths": 10,
+  "warmup": 100,
+  "window_clips": 128
+ },
+ "optimizer": {
+  "batch": 4096,
+  "betas": [
+   0.9,
+   0.999
+  ],
+  "ema": false,
+  "eps": 1e-08,
+  "grad_clip": 1.0,
+  "master_dtype": "float32",
+  "matmul_dtype": "bfloat16",
+  "microbatch": 1024,
+  "name": "adam",
+  "weight_decay": 0.0
+ },
+ "pilot": {
+  "checkpoint_every": 5000,
+  "chunks": [
+   {
+    "after": [],
+    "n": {
+     "counterfactual_simulation": 4800,
+     "geometry_prediction": 4000,
+     "spatial_reasoning": 3200,
+     "video_qa": 4000
+    },
+    "seed": 10
+   },
+   {
+    "after": [
+     0,
+     2
+    ],
+    "n": {
+     "counterfactual_simulation": 55200,
+     "geometry_prediction": 46000,
+     "spatial_reasoning": 36800,
+     "video_qa": 46000
+    },
+    "seed": 11
+   },
+   {
+    "after": [
+     0
+    ],
+    "n": {
+     "counterfactual_simulation": 12000,
+     "geometry_prediction": 10000,
+     "spatial_reasoning": 8000,
+     "video_qa": 10000
+    },
+    "parts": {
+     "counterfactual_simulation": 6,
+     "geometry_prediction": 8,
+     "spatial_reasoning": 1,
+     "video_qa": 2
+    },
+    "seed": 2000
+   }
+  ],
+  "collect_order": [
+   0,
+   2,
+   1
+  ],
+  "disk_reserve_gb": 50,
+  "seed": 1,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "target_vectors": 30000000,
+  "vectors": 50000000,
+  "vision_paths": 10,
+  "window_clips": 128
+ },
+ "retrain": {
+  "lr": "3e-4",
+  "out": "sae2",
+  "probe": {
+   "lr": "5.5e-4",
+   "recipes": [
+    [
+     "batchtopk",
+     "per_role"
+    ],
+    [
+     "topk",
+     "per_role"
+    ]
+   ],
+   "seed": 0
+  },
+  "recipes": [
+   [
+    "batchtopk",
+    "per_role"
+   ],
+   [
+    "topk",
+    "per_role"
+   ],
+   [
+    "topk",
+    "global"
+   ]
+  ],
+  "seeds": [
+   0,
+   1,
+   2
+  ]
+ },
+ "sae": {
+  "d_in": 4096,
+  "init": "unit-norm gaussian decoder columns; encoder = decoder^T; biases zero",
+  "k": 64,
+  "matryoshka_prefixes": [
+   2048,
+   6144,
+   14336,
+   30720,
+   65536
+  ],
+  "matryoshka_weights": [
+   0.2,
+   0.2,
+   0.2,
+   0.2,
+   0.2
+  ],
+  "n_features": 65536
+ },
+ "smoke": {
+  "batch": 1024,
+  "geometry_vision_paths": 4,
+  "lr": 0.0001,
+  "matryoshka_prefixes": [
+   128,
+   384,
+   896,
+   1920,
+   4096
+  ],
+  "microbatch": 256,
+  "n_clips": 40,
+  "n_features": 4096,
+  "seed": 0,
+  "updates": 2
+ },
+ "threshold": {
+  "flag_l0_diff": 2,
+  "match": "paired TopK mean L0"
+ }
+}

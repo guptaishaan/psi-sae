@@ -1,0 +1,3657 @@
+{
+ "tag": "m3e4s0",
+ "config": {
+  "min_scenes": {
+   "feature_discovery": 10,
+   "break_tests": 10,
+   "label_validation": 30
+  },
+  "max_freq": 0.05,
+  "max_clip_share": 0.3,
+  "max_position_r2": 0.5,
+  "min_mass_each_side": 0.2,
+  "patch": {
+   "matched": 0.3,
+   "margin": 0.2,
+   "min_cofire": 20
+  },
+  "dedup_cos": 0.5,
+  "n_group_a": 40,
+  "n_group_b": 40,
+  "shortlist_factor": 3,
+  "seed": 0,
+  "note_max_freq": "Set 2026-12-02 16:45, before any feature was labelled or scored: 0.05 instead of the first proposal 0.01. Reason: with the full-clip index the median same-patch-linked feature fires on 1.0% of tokens, so a 1% cut would drop half of the targeted group for being common; 99% of all features fire on < 2.7% of tokens. One threshold for both groups.",
+  "n_group_b2": 20,
+  "note_groups": "Set 2026-12-02 17:05, before any real feature was labelled. Seed matching showed only 1,490 of 65,536 features (2.3%) have a partner (cos >= 0.70) in another seed. Groups A and B apply the agreed stability filter (partner in >= 1 other seed). Group B2 = 20 random features that pass every filter EXCEPT stability, reported separately, to compare seed-specific features."
+ },
+ "counts": {
+  "features": 65536,
+  "alive": 65536,
+  "enough_scenes": 65309,
+  "insufficient_evidence": 227,
+  "dense": 271,
+  "one_clip": 158,
+  "stable_filter_applied": true,
+  "unstable": 64046,
+  "survivors_before_position_check": 1415,
+  "linked_any": 238,
+  "linked_survivors": 93,
+  "linked_survivors_both_sides": 47,
+  "seed_specific_survivors": 63465,
+  "shortlist_A": 47,
+  "position_only_in_shortlist_A": 3,
+  "group_A": 40,
+  "shortlist_B": 123,
+  "position_only_in_shortlist_B": 5,
+  "group_B": 40,
+  "shortlist_B2": 60,
+  "position_only_in_shortlist_B2": 0,
+  "group_B2": 20
+ },
+ "group_A": [
+  {
+   "feature": 5129,
+   "freq": 0.00398154296875,
+   "clip_share": 0.018787863922886366,
+   "scenes": {
+    "feature_discovery": 566,
+    "break_tests": 613,
+    "label_validation": 1149
+   },
+   "mass_share": {
+    "rgb": 0.2507,
+    "depth": 0.7491,
+    "flow": 0.0001,
+    "campose": 0.0,
+    "text": 0.0
+   },
+   "rgb-depth": {
+    "matched": 0.8126902760827236,
+    "control": 0.13826381325653586,
+    "cofire": 1658,
+    "link": true,
+    "matched_break": 0.8289577963527075,
+    "control_break": 0.14930346806232644
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": 0.02365007387269724,
+   "channel_r2": 0.0018328803004872274,
+   "position_only": false
+  },
+  {
+   "feature": 365,
+   "freq": 0.02478486328125,
+   "clip_share": 0.0013987556984519124,
+   "scenes": {
+    "feature_discovery": 2499,
+    "break_tests": 2498,
+    "label_validation": 4499
+   },
+   "mass_share": {
+    "rgb": 0.2451,
+    "depth": 0.6329,
+    "flow": 0.1214,
+    "campose": 0.0,
+    "text": 0.0006
+   },
+   "rgb-depth": {
+    "matched": 0.6385104747633035,
+    "control": 0.0034321733562697448,
+    "cofire": 4572,
+    "link": true,
+    "matched_break": 0.6329128544421957,
+    "control_break": -0.0002509899854558114
+   },
+   "rgb-flow": {
+    "matched": 0.4715824764506136,
+    "control": 0.005383261531299872,
+    "cofire": 324,
+    "link": true,
+    "matched_break": 0.4595871229947859,
+    "control_break": 0.011627783939615749
+   },
+   "position_r2": 0.37033633066009103,
+   "channel_r2": 0.02300709779109389,
+   "position_only": false
+  },
+  {
+   "feature": 6658,
+   "freq": 0.01223916015625,
+   "clip_share": 0.01048440504591914,
+   "scenes": {
+    "feature_discovery": 1246,
+    "break_tests": 1280,
+    "label_validation": 2267
+   },
+   "mass_share": {
+    "rgb": 0.5285,
+    "depth": 0.4673,
+    "flow": 0.0013,
+    "campose": 0.0003,
+    "text": 0.0026
+   },
+   "rgb-depth": {
+    "matched": 0.7577126575876446,
+    "control": 0.1878741841494693,
+    "cofire": 2529,
+    "link": true,
+    "matched_break": 0.7471098342254477,
+    "control_break": 0.20235597160194813
+   },
+   "rgb-flow": {
+    "matched": 0.060598542264122514,
+    "control": 0.01332342132134398,
+    "cofire": 3,
+    "link": false,
+    "matched_break": 0.17458105535917226,
+    "control_break": 0.04855166114170839
+   },
+   "position_r2": 0.004089860207492302,
+   "channel_r2": 0.004743943131379713,
+   "position_only": false
+  },
+  {
+   "feature": 3319,
+   "freq": 0.02954580078125,
+   "clip_share": 0.007965651844825136,
+   "scenes": {
+    "feature_discovery": 1888,
+    "break_tests": 1942,
+    "label_validation": 3407
+   },
+   "mass_share": {
+    "rgb": 0.6521,
+    "depth": 0.3364,
+    "flow": 0.008,
+    "campose": 0.0005,
+    "text": 0.003
+   },
+   "rgb-depth": {
+    "matched": 0.8031119742874648,
+    "control": 0.25433626395092995,
+    "cofire": 4182,
+    "link": true,
+    "matched_break": 0.80960212630125,
+    "control_break": 0.286443593444051
+   },
+   "rgb-flow": {
+    "matched": 0.35957869237138096,
+    "control": 0.15711064445763248,
+    "cofire": 73,
+    "link": true,
+    "matched_break": 0.33670997603388486,
+    "control_break": 0.12253284413145864
+   },
+   "position_r2": 0.005340922107030466,
+   "channel_r2": 0.003660253300570848,
+   "position_only": false
+  },
+  {
+   "feature": 13203,
+   "freq": 0.01325654296875,
+   "clip_share": 0.011042601309789535,
+   "scenes": {
+    "feature_discovery": 1370,
+    "break_tests": 1367,
+    "label_validation": 2430
+   },
+   "mass_share": {
+    "rgb": 0.6525,
+    "depth": 0.3403,
+    "flow": 0.0035,
+    "campose": 0.001,
+    "text": 0.0027
+   },
+   "rgb-depth": {
+    "matched": 0.764797399047674,
+    "control": 0.21672924147922817,
+    "cofire": 2327,
+    "link": true,
+    "matched_break": 0.7741404760920056,
+    "control_break": 0.2080234286893394
+   },
+   "rgb-flow": {
+    "matched": 0.17047736655159956,
+    "control": 0.03648325539831811,
+    "cofire": 16,
+    "link": false,
+    "matched_break": 0.20601322618436274,
+    "control_break": 0.07168644158450055
+   },
+   "position_r2": 0.0020765055388725084,
+   "channel_r2": 0.002191572892998761,
+   "position_only": false
+  },
+  {
+   "feature": 14146,
+   "freq": 0.01758154296875,
+   "clip_share": 0.005843308245618907,
+   "scenes": {
+    "feature_discovery": 2295,
+    "break_tests": 2314,
+    "label_validation": 4190
+   },
+   "mass_share": {
+    "rgb": 0.6142,
+    "depth": 0.3768,
+    "flow": 0.0086,
+    "campose": 0.0001,
+    "text": 0.0004
+   },
+   "rgb-depth": {
+    "matched": 0.5982379006084017,
+    "control": 0.07530715629966545,
+    "cofire": 3967,
+    "link": true,
+    "matched_break": 0.5885885587969893,
+    "control_break": 0.08005816054136054
+   },
+   "rgb-flow": {
+    "matched": 0.2208619089193892,
+    "control": 0.004060004563875452,
+    "cofire": 46,
+    "link": false,
+    "matched_break": 0.19962588827316596,
+    "control_break": 0.003879836400902753
+   },
+   "position_r2": 0.009084320995588258,
+   "channel_r2": 0.003597803003424105,
+   "position_only": false
+  },
+  {
+   "feature": 15512,
+   "freq": 0.0127189453125,
+   "clip_share": 0.012054483192825663,
+   "scenes": {
+    "feature_discovery": 1040,
+    "break_tests": 1052,
+    "label_validation": 1871
+   },
+   "mass_share": {
+    "rgb": 0.6339,
+    "depth": 0.364,
+    "flow": 0.0009,
+    "campose": 0.0001,
+    "text": 0.0011
+   },
+   "rgb-depth": {
+    "matched": 0.7212809323785178,
+    "control": 0.24022903417158117,
+    "cofire": 2491,
+    "link": true,
+    "matched_break": 0.7180720428788195,
+    "control_break": 0.26587935038773014
+   },
+   "rgb-flow": {
+    "matched": 0.20146336717422197,
+    "control": 0.056671238862060366,
+    "cofire": 4,
+    "link": false,
+    "matched_break": 0.13029792729396952,
+    "control_break": -0.0011953277606397467
+   },
+   "position_r2": 0.0028272277883671926,
+   "channel_r2": 0.002889236880339874,
+   "position_only": false
+  },
+  {
+   "feature": 11019,
+   "freq": 0.0167056640625,
+   "clip_share": 0.011147744145534473,
+   "scenes": {
+    "feature_discovery": 2015,
+    "break_tests": 2031,
+    "label_validation": 3633
+   },
+   "mass_share": {
+    "rgb": 0.6999,
+    "depth": 0.2926,
+    "flow": 0.0073,
+    "campose": 0.0,
+    "text": 0.0002
+   },
+   "rgb-depth": {
+    "matched": 0.599474783434123,
+    "control": 0.12484421510352445,
+    "cofire": 4337,
+    "link": true,
+    "matched_break": 0.5696239503309721,
+    "control_break": 0.12332419624012882
+   },
+   "rgb-flow": {
+    "matched": 0.2073515331376818,
+    "control": 0.004235922695377699,
+    "cofire": 28,
+    "link": false,
+    "matched_break": 0.1982773464051288,
+    "control_break": 0.008622206650297082
+   },
+   "position_r2": -0.00010676559850752998,
+   "channel_r2": 0.002505913107748059,
+   "position_only": false
+  },
+  {
+   "feature": 1135,
+   "freq": 0.006158203125,
+   "clip_share": 0.010926102124960355,
+   "scenes": {
+    "feature_discovery": 1677,
+    "break_tests": 1769,
+    "label_validation": 3083
+   },
+   "mass_share": {
+    "rgb": 0.2539,
+    "depth": 0.7407,
+    "flow": 0.0011,
+    "campose": 0.0,
+    "text": 0.0043
+   },
+   "rgb-depth": {
+    "matched": 0.5163401428628775,
+    "control": 0.07509734396582536,
+    "cofire": 1654,
+    "link": true,
+    "matched_break": 0.5578949719767219,
+    "control_break": 0.08224884659300252
+   },
+   "rgb-flow": {
+    "matched": 0.05800189809336206,
+    "control": -0.0006688618946057584,
+    "cofire": 1,
+    "link": false,
+    "matched_break": 0.1861755661451455,
+    "control_break": -0.0008821520131228153
+   },
+   "position_r2": 0.004272840054717841,
+   "channel_r2": 0.005727109385275486,
+   "position_only": false
+  },
+  {
+   "feature": 2372,
+   "freq": 0.00346240234375,
+   "clip_share": 0.018051050627556058,
+   "scenes": {
+    "feature_discovery": 954,
+    "break_tests": 1010,
+    "label_validation": 1847
+   },
+   "mass_share": {
+    "rgb": 0.333,
+    "depth": 0.6635,
+    "flow": 0.0001,
+    "campose": 0.0,
+    "text": 0.0033
+   },
+   "rgb-depth": {
+    "matched": 0.5094600894121901,
+    "control": 0.0692462901089877,
+    "cofire": 1162,
+    "link": true,
+    "matched_break": 0.5602460979343504,
+    "control_break": 0.060500292129696674
+   },
+   "rgb-flow": {
+    "matched": -0.00016422860266815904,
+    "control": -0.00016422860266815904,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -0.00015523983759690725,
+    "control_break": -0.00015523983759690725
+   },
+   "position_r2": -0.0010643851722866304,
+   "channel_r2": 0.00248468703263216,
+   "position_only": false
+  },
+  {
+   "feature": 5199,
+   "freq": 0.0031728515625,
+   "clip_share": 0.04256694367497692,
+   "scenes": {
+    "feature_discovery": 935,
+    "break_tests": 970,
+    "label_validation": 1766
+   },
+   "mass_share": {
+    "rgb": 0.5204,
+    "depth": 0.4781,
+    "flow": 0.0002,
+    "campose": 0.0,
+    "text": 0.0013
+   },
+   "rgb-depth": {
+    "matched": 0.5740214552892706,
+    "control": 0.1538108843773892,
+    "cofire": 1462,
+    "link": true,
+    "matched_break": 0.5802156925834275,
+    "control_break": 0.19323782673358064
+   },
+   "rgb-flow": {
+    "matched": -0.00019454339506964763,
+    "control": -0.00019454339506964763,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.42412382167801554,
+    "control_break": -0.0002974760429325415
+   },
+   "position_r2": -0.004386536698826826,
+   "channel_r2": 0.00022190310277542258,
+   "position_only": false
+  },
+  {
+   "feature": 3823,
+   "freq": 0.01115146484375,
+   "clip_share": 0.01726055468469494,
+   "scenes": {
+    "feature_discovery": 1917,
+    "break_tests": 1973,
+    "label_validation": 3453
+   },
+   "mass_share": {
+    "rgb": 0.6991,
+    "depth": 0.2939,
+    "flow": 0.0065,
+    "campose": 0.0001,
+    "text": 0.0004
+   },
+   "rgb-depth": {
+    "matched": 0.47355044056190176,
+    "control": 0.08182358708609108,
+    "cofire": 2603,
+    "link": true,
+    "matched_break": 0.5051421963011221,
+    "control_break": 0.12014592520384743
+   },
+   "rgb-flow": {
+    "matched": 0.20758059237728455,
+    "control": 0.18322758444022777,
+    "cofire": 17,
+    "link": false,
+    "matched_break": 0.02134511357786132,
+    "control_break": -0.002729620710523908
+   },
+   "position_r2": 0.003201915799364574,
+   "channel_r2": 0.006361458161935785,
+   "position_only": false
+  },
+  {
+   "feature": 3905,
+   "freq": 0.01471865234375,
+   "clip_share": 0.011153205634326131,
+   "scenes": {
+    "feature_discovery": 2239,
+    "break_tests": 2217,
+    "label_validation": 3988
+   },
+   "mass_share": {
+    "rgb": 0.5591,
+    "depth": 0.4379,
+    "flow": 0.0024,
+    "campose": 0.0001,
+    "text": 0.0005
+   },
+   "rgb-depth": {
+    "matched": 0.4430121999350254,
+    "control": 0.08483658338157568,
+    "cofire": 4380,
+    "link": true,
+    "matched_break": 0.4808415757001605,
+    "control_break": 0.0668316194610739
+   },
+   "rgb-flow": {
+    "matched": 0.04026750535451942,
+    "control": -0.004614877055474914,
+    "cofire": 6,
+    "link": false,
+    "matched_break": 0.03987999647491261,
+    "control_break": -0.006528110042206054
+   },
+   "position_r2": 0.0030150413904912465,
+   "channel_r2": 0.007676407609454705,
+   "position_only": false
+  },
+  {
+   "feature": 808,
+   "freq": 0.0355376953125,
+   "clip_share": 0.006773727281220975,
+   "scenes": {
+    "feature_discovery": 2463,
+    "break_tests": 2469,
+    "label_validation": 4459
+   },
+   "mass_share": {
+    "rgb": 0.7878,
+    "depth": 0.209,
+    "flow": 0.0027,
+    "campose": 0.0,
+    "text": 0.0005
+   },
+   "rgb-depth": {
+    "matched": 0.5156435682565947,
+    "control": 0.15849274348577888,
+    "cofire": 8582,
+    "link": true,
+    "matched_break": 0.4834528391233937,
+    "control_break": 0.14027273523363293
+   },
+   "rgb-flow": {
+    "matched": 0.08696641036009564,
+    "control": 0.006008112978056852,
+    "cofire": 43,
+    "link": false,
+    "matched_break": 0.12979201645536043,
+    "control_break": 0.01231815154553163
+   },
+   "position_r2": 0.029369890489157113,
+   "channel_r2": 0.034052384734708785,
+   "position_only": false
+  },
+  {
+   "feature": 1467,
+   "freq": 0.02166455078125,
+   "clip_share": 0.009177578940251075,
+   "scenes": {
+    "feature_discovery": 2434,
+    "break_tests": 2427,
+    "label_validation": 4404
+   },
+   "mass_share": {
+    "rgb": 0.6413,
+    "depth": 0.3537,
+    "flow": 0.0038,
+    "campose": 0.0001,
+    "text": 0.0011
+   },
+   "rgb-depth": {
+    "matched": 0.4403413213027733,
+    "control": 0.08361616524286426,
+    "cofire": 5455,
+    "link": true,
+    "matched_break": 0.44735859090191726,
+    "control_break": 0.10681537518387538
+   },
+   "rgb-flow": {
+    "matched": 0.11718606887128108,
+    "control": 0.014184580139593018,
+    "cofire": 18,
+    "link": false,
+    "matched_break": 0.1297411293543558,
+    "control_break": 0.0016003159189582397
+   },
+   "position_r2": 0.0030492679301922787,
+   "channel_r2": 0.005137182444247657,
+   "position_only": false
+  },
+  {
+   "feature": 2959,
+   "freq": 0.0074388671875,
+   "clip_share": 0.011381836322104655,
+   "scenes": {
+    "feature_discovery": 1515,
+    "break_tests": 1559,
+    "label_validation": 2799
+   },
+   "mass_share": {
+    "rgb": 0.3497,
+    "depth": 0.649,
+    "flow": 0.0004,
+    "campose": 0.0,
+    "text": 0.0009
+   },
+   "rgb-depth": {
+    "matched": 0.4284125422739405,
+    "control": 0.08036964549628765,
+    "cofire": 2419,
+    "link": true,
+    "matched_break": 0.44298617729877765,
+    "control_break": 0.09493468850001724
+   },
+   "rgb-flow": {
+    "matched": -0.0006217671036455497,
+    "control": -0.0006217671036455497,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -0.000772019160723989,
+    "control_break": -0.000772019160723989
+   },
+   "position_r2": 0.0038023475372458426,
+   "channel_r2": 0.007424661074710348,
+   "position_only": false
+  },
+  {
+   "feature": 393,
+   "freq": 0.03983740234375,
+   "clip_share": 0.00489048500373834,
+   "scenes": {
+    "feature_discovery": 2484,
+    "break_tests": 2478,
+    "label_validation": 4475
+   },
+   "mass_share": {
+    "rgb": 0.6511,
+    "depth": 0.3449,
+    "flow": 0.003,
+    "campose": 0.0001,
+    "text": 0.0009
+   },
+   "rgb-depth": {
+    "matched": 0.4429184856125782,
+    "control": 0.11983220382934795,
+    "cofire": 10828,
+    "link": true,
+    "matched_break": 0.39302646555166515,
+    "control_break": 0.09087307662624332
+   },
+   "rgb-flow": {
+    "matched": 0.10998816445221453,
+    "control": 0.00964954883168373,
+    "cofire": 39,
+    "link": false,
+    "matched_break": 0.06435088290023679,
+    "control_break": 0.005033024856287055
+   },
+   "position_r2": 0.026121670559924925,
+   "channel_r2": 0.023017931258063007,
+   "position_only": false
+  },
+  {
+   "feature": 2919,
+   "freq": 0.0108955078125,
+   "clip_share": 0.01152639598458367,
+   "scenes": {
+    "feature_discovery": 2192,
+    "break_tests": 2196,
+    "label_validation": 3911
+   },
+   "mass_share": {
+    "rgb": 0.5606,
+    "depth": 0.4316,
+    "flow": 0.0031,
+    "campose": 0.0002,
+    "text": 0.0045
+   },
+   "rgb-depth": {
+    "matched": 0.42430970567199294,
+    "control": 0.10169518932693108,
+    "cofire": 3042,
+    "link": true,
+    "matched_break": 0.4059851448954656,
+    "control_break": 0.1279864782604698
+   },
+   "rgb-flow": {
+    "matched": 0.002201154890957404,
+    "control": -0.004646510312728084,
+    "cofire": 1,
+    "link": false,
+    "matched_break": 0.10082500718929678,
+    "control_break": 0.0019189181769202436
+   },
+   "position_r2": 0.00192078636173032,
+   "channel_r2": 0.004829964288094013,
+   "position_only": false
+  },
+  {
+   "feature": 9398,
+   "freq": 0.00865830078125,
+   "clip_share": 0.0062936353075196535,
+   "scenes": {
+    "feature_discovery": 2389,
+    "break_tests": 2408,
+    "label_validation": 4332
+   },
+   "mass_share": {
+    "rgb": 0.2641,
+    "depth": 0.7301,
+    "flow": 0.0051,
+    "campose": 0.0,
+    "text": 0.0007
+   },
+   "rgb-depth": {
+    "matched": 0.3496363932427521,
+    "control": 0.029436015145530584,
+    "cofire": 1021,
+    "link": true,
+    "matched_break": 0.33416371241436926,
+    "control_break": 0.024574465236526788
+   },
+   "rgb-flow": {
+    "matched": 0.08732901626033242,
+    "control": 0.014221914434481892,
+    "cofire": 11,
+    "link": false,
+    "matched_break": 0.11958024890256422,
+    "control_break": -0.005753513458494434
+   },
+   "position_r2": 0.020005411337378987,
+   "channel_r2": 0.02242429822517561,
+   "position_only": false
+  },
+  {
+   "feature": 4367,
+   "freq": 0.0102740234375,
+   "clip_share": 0.009581202593008003,
+   "scenes": {
+    "feature_discovery": 1789,
+    "break_tests": 1865,
+    "label_validation": 3324
+   },
+   "mass_share": {
+    "rgb": 0.3757,
+    "depth": 0.622,
+    "flow": 0.0012,
+    "campose": 0.0001,
+    "text": 0.001
+   },
+   "rgb-depth": {
+    "matched": 0.3838363229639672,
+    "control": 0.06456857635237528,
+    "cofire": 3026,
+    "link": true,
+    "matched_break": 0.3759329512598387,
+    "control_break": 0.07158988320916558
+   },
+   "rgb-flow": {
+    "matched": 0.019363200928072352,
+    "control": -0.0013661907217372596,
+    "cofire": 1,
+    "link": false,
+    "matched_break": -0.000999221999489022,
+    "control_break": -0.000999221999489022
+   },
+   "position_r2": 0.008533773156816138,
+   "channel_r2": 0.010357022654351011,
+   "position_only": false
+  },
+  {
+   "feature": 5018,
+   "freq": 0.02171474609375,
+   "clip_share": 0.004452259634195153,
+   "scenes": {
+    "feature_discovery": 2455,
+    "break_tests": 2456,
+    "label_validation": 4405
+   },
+   "mass_share": {
+    "rgb": 0.5868,
+    "depth": 0.4096,
+    "flow": 0.0026,
+    "campose": 0.0002,
+    "text": 0.0008
+   },
+   "rgb-depth": {
+    "matched": 0.38243633010862604,
+    "control": 0.0660475840371948,
+    "cofire": 6201,
+    "link": true,
+    "matched_break": 0.37906987413505244,
+    "control_break": 0.06175832048551253
+   },
+   "rgb-flow": {
+    "matched": 0.08064069468146053,
+    "control": 0.004321815190080942,
+    "cofire": 23,
+    "link": false,
+    "matched_break": 0.07666011959221618,
+    "control_break": -0.005676768386961563
+   },
+   "position_r2": 0.011962512254012458,
+   "channel_r2": 0.014514810581526927,
+   "position_only": false
+  },
+  {
+   "feature": 10204,
+   "freq": 0.000103125,
+   "clip_share": 0.1240530303030303,
+   "scenes": {
+    "feature_discovery": 255,
+    "break_tests": 271,
+    "label_validation": 516
+   },
+   "mass_share": {
+    "rgb": 0.2557,
+    "depth": 0.4879,
+    "flow": 0.0042,
+    "campose": 0.0005,
+    "text": 0.2517
+   },
+   "rgb-depth": {
+    "matched": 0.3347068037910509,
+    "control": 0.020616160594702056,
+    "cofire": 22,
+    "link": true,
+    "matched_break": 0.20342517429008727,
+    "control_break": 0.005550384099254533
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.005170737596494113,
+   "channel_r2": -0.00017691982276374363,
+   "position_only": false
+  },
+  {
+   "feature": 1790,
+   "freq": 0.0005095703125,
+   "clip_share": 0.03372939823687236,
+   "scenes": {
+    "feature_discovery": 793,
+    "break_tests": 790,
+    "label_validation": 1511
+   },
+   "mass_share": {
+    "rgb": 0.2915,
+    "depth": 0.4017,
+    "flow": 0.0006,
+    "campose": 0.0,
+    "text": 0.3063
+   },
+   "rgb-depth": {
+    "matched": 0.33281300009717874,
+    "control": 0.021001255382632252,
+    "cofire": 97,
+    "link": true,
+    "matched_break": 0.3195927531646061,
+    "control_break": 0.0494484865673828
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -5.8428279287174995e-05,
+    "control_break": -5.8428279287174995e-05
+   },
+   "position_r2": -0.003960266634370102,
+   "channel_r2": 0.0018509943156465591,
+   "position_only": false
+  },
+  {
+   "feature": 5010,
+   "freq": 0.013513671875,
+   "clip_share": 0.005015175603410898,
+   "scenes": {
+    "feature_discovery": 2437,
+    "break_tests": 2438,
+    "label_validation": 4395
+   },
+   "mass_share": {
+    "rgb": 0.7836,
+    "depth": 0.1721,
+    "flow": 0.0442,
+    "campose": 0.0001,
+    "text": 0.0001
+   },
+   "rgb-depth": {
+    "matched": 0.3777060651854215,
+    "control": 0.07101987581660663,
+    "cofire": 2438,
+    "link": true,
+    "matched_break": 0.36048221267175146,
+    "control_break": 0.0546612543261619
+   },
+   "rgb-flow": {
+    "matched": 0.03677143737536162,
+    "control": -0.010332980843826632,
+    "cofire": 64,
+    "link": false,
+    "matched_break": 0.05213958589625543,
+    "control_break": 0.011382697340065584
+   },
+   "position_r2": 0.032012719496655295,
+   "channel_r2": 0.0338729220602092,
+   "position_only": false
+  },
+  {
+   "feature": 10073,
+   "freq": 0.003696484375,
+   "clip_share": 0.037963647891789076,
+   "scenes": {
+    "feature_discovery": 1615,
+    "break_tests": 1643,
+    "label_validation": 2942
+   },
+   "mass_share": {
+    "rgb": 0.4313,
+    "depth": 0.5668,
+    "flow": 0.0009,
+    "campose": 0.0006,
+    "text": 0.0004
+   },
+   "rgb-depth": {
+    "matched": 0.41008765195856617,
+    "control": 0.1120032685745836,
+    "cofire": 934,
+    "link": true,
+    "matched_break": 0.3628199725098483,
+    "control_break": 0.0728789128841526
+   },
+   "rgb-flow": {
+    "matched": -0.0005146761130088751,
+    "control": -0.0005146761130088751,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -0.0008113860656738715,
+    "control_break": -0.0008113860656738715
+   },
+   "position_r2": -0.001826444426536289,
+   "channel_r2": 0.001910466609952921,
+   "position_only": false
+  },
+  {
+   "feature": 4923,
+   "freq": 0.01206298828125,
+   "clip_share": 0.023128921270997773,
+   "scenes": {
+    "feature_discovery": 2396,
+    "break_tests": 2413,
+    "label_validation": 4312
+   },
+   "mass_share": {
+    "rgb": 0.7591,
+    "depth": 0.2375,
+    "flow": 0.0027,
+    "campose": 0.0001,
+    "text": 0.0006
+   },
+   "rgb-depth": {
+    "matched": 0.3475783129672054,
+    "control": 0.05399768949926763,
+    "cofire": 1211,
+    "link": true,
+    "matched_break": 0.34347332691350696,
+    "control_break": 0.05359534953084909
+   },
+   "rgb-flow": {
+    "matched": 0.07581256408786265,
+    "control": 0.007696851309646713,
+    "cofire": 13,
+    "link": false,
+    "matched_break": 0.17213121652427696,
+    "control_break": 0.005157951898531957
+   },
+   "position_r2": -0.0050959231351226375,
+   "channel_r2": 0.0016617087931927732,
+   "position_only": false
+  },
+  {
+   "feature": 14637,
+   "freq": 0.00416328125,
+   "clip_share": 0.045083505348095326,
+   "scenes": {
+    "feature_discovery": 1502,
+    "break_tests": 1533,
+    "label_validation": 2746
+   },
+   "mass_share": {
+    "rgb": 0.5146,
+    "depth": 0.482,
+    "flow": 0.0011,
+    "campose": 0.0007,
+    "text": 0.0016
+   },
+   "rgb-depth": {
+    "matched": 0.36064821136953884,
+    "control": 0.07373683822423306,
+    "cofire": 1225,
+    "link": true,
+    "matched_break": 0.3242046564402911,
+    "control_break": 0.07876210424847804
+   },
+   "rgb-flow": {
+    "matched": 0.09980091958940582,
+    "control": -0.0007856296507420709,
+    "cofire": 2,
+    "link": false,
+    "matched_break": 0.04555279928925558,
+    "control_break": 0.03401504245563853
+   },
+   "position_r2": -0.0021276183871337118,
+   "channel_r2": 0.0029789270901385834,
+   "position_only": false
+  },
+  {
+   "feature": 1538,
+   "freq": 0.00138466796875,
+   "clip_share": 0.05275407292474787,
+   "scenes": {
+    "feature_discovery": 940,
+    "break_tests": 977,
+    "label_validation": 1753
+   },
+   "mass_share": {
+    "rgb": 0.3078,
+    "depth": 0.5256,
+    "flow": 0.0012,
+    "campose": 0.0,
+    "text": 0.1655
+   },
+   "rgb-depth": {
+    "matched": 0.3687395688696837,
+    "control": 0.08323324155222483,
+    "cofire": 396,
+    "link": true,
+    "matched_break": 0.2750825243940969,
+    "control_break": 0.03973684425676912
+   },
+   "rgb-flow": {
+    "matched": -0.00021805668004973452,
+    "control": -0.00021805668004973452,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.0011737794823605263,
+   "channel_r2": 0.003668301661267026,
+   "position_only": false
+  },
+  {
+   "feature": 1377,
+   "freq": 0.002793359375,
+   "clip_share": 0.017340232135365685,
+   "scenes": {
+    "feature_discovery": 1184,
+    "break_tests": 1202,
+    "label_validation": 2164
+   },
+   "mass_share": {
+    "rgb": 0.3862,
+    "depth": 0.5758,
+    "flow": 0.0013,
+    "campose": 0.0001,
+    "text": 0.0365
+   },
+   "rgb-depth": {
+    "matched": 0.32194518863537597,
+    "control": 0.04187199384510235,
+    "cofire": 826,
+    "link": true,
+    "matched_break": 0.3539566394110167,
+    "control_break": 0.053282752878568755
+   },
+   "rgb-flow": {
+    "matched": -0.0002725666858661992,
+    "control": -0.0002725666858661992,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -0.0002208122886987551,
+    "control_break": -0.0002208122886987551
+   },
+   "position_r2": -0.0005391610342282416,
+   "channel_r2": 0.00302524041790192,
+   "position_only": false
+  },
+  {
+   "feature": 4531,
+   "freq": 0.00419208984375,
+   "clip_share": 0.01232324644163347,
+   "scenes": {
+    "feature_discovery": 1170,
+    "break_tests": 1239,
+    "label_validation": 2195
+   },
+   "mass_share": {
+    "rgb": 0.238,
+    "depth": 0.7567,
+    "flow": 0.0011,
+    "campose": 0.0,
+    "text": 0.0042
+   },
+   "rgb-depth": {
+    "matched": 0.3350565791664815,
+    "control": 0.059624088841032395,
+    "cofire": 839,
+    "link": true,
+    "matched_break": 0.39141670663227923,
+    "control_break": 0.07557410842619189
+   },
+   "rgb-flow": {
+    "matched": -0.000180658269518491,
+    "control": -0.000180658269518491,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -0.00025617716581336636,
+    "control_break": -0.00025617716581336636
+   },
+   "position_r2": 0.0037656876832913855,
+   "channel_r2": 0.006598514438113379,
+   "position_only": false
+  },
+  {
+   "feature": 5424,
+   "freq": 0.01000986328125,
+   "clip_share": 0.008692598120993942,
+   "scenes": {
+    "feature_discovery": 1525,
+    "break_tests": 1537,
+    "label_validation": 2821
+   },
+   "mass_share": {
+    "rgb": 0.432,
+    "depth": 0.5654,
+    "flow": 0.0016,
+    "campose": 0.0,
+    "text": 0.001
+   },
+   "rgb-depth": {
+    "matched": 0.3419438192709727,
+    "control": 0.06673004474589943,
+    "cofire": 2850,
+    "link": true,
+    "matched_break": 0.3737407767702871,
+    "control_break": 0.08293063404819706
+   },
+   "rgb-flow": {
+    "matched": 0.05281997004546442,
+    "control": -0.0011008034079054258,
+    "cofire": 1,
+    "link": false,
+    "matched_break": -0.000966915821557762,
+    "control_break": -0.000966915821557762
+   },
+   "position_r2": 0.006493376979659404,
+   "channel_r2": 0.00975321064009782,
+   "position_only": false
+  },
+  {
+   "feature": 2570,
+   "freq": 0.011071484375,
+   "clip_share": 0.006103799880040927,
+   "scenes": {
+    "feature_discovery": 2386,
+    "break_tests": 2396,
+    "label_validation": 4323
+   },
+   "mass_share": {
+    "rgb": 0.7057,
+    "depth": 0.2875,
+    "flow": 0.0055,
+    "campose": 0.0,
+    "text": 0.0013
+   },
+   "rgb-depth": {
+    "matched": 0.305347470065135,
+    "control": 0.03085594800420752,
+    "cofire": 2243,
+    "link": true,
+    "matched_break": 0.34028728901952243,
+    "control_break": 0.04478583761531262
+   },
+   "rgb-flow": {
+    "matched": 0.04997401493319598,
+    "control": -0.006866300231709493,
+    "cofire": 7,
+    "link": false,
+    "matched_break": 0.026869904539256462,
+    "control_break": -0.006175320265629499
+   },
+   "position_r2": -0.0010760475019232496,
+   "channel_r2": 0.002124149260236796,
+   "position_only": false
+  },
+  {
+   "feature": 1768,
+   "freq": 0.022529296875,
+   "clip_share": 0.010788903337667967,
+   "scenes": {
+    "feature_discovery": 2393,
+    "break_tests": 2381,
+    "label_validation": 4281
+   },
+   "mass_share": {
+    "rgb": 0.7622,
+    "depth": 0.233,
+    "flow": 0.0041,
+    "campose": 0.0002,
+    "text": 0.0005
+   },
+   "rgb-depth": {
+    "matched": 0.39166421977564975,
+    "control": 0.13517828689393663,
+    "cofire": 5052,
+    "link": true,
+    "matched_break": 0.43897920283085057,
+    "control_break": 0.18118200286228386
+   },
+   "rgb-flow": {
+    "matched": 0.08799940570082652,
+    "control": 0.01566356254129593,
+    "cofire": 22,
+    "link": false,
+    "matched_break": 0.05794735664295401,
+    "control_break": -0.005539377906257214
+   },
+   "position_r2": 0.016673312629862214,
+   "channel_r2": 0.01613595119074379,
+   "position_only": false
+  },
+  {
+   "feature": 4746,
+   "freq": 0.0247560546875,
+   "clip_share": 0.005909223595869066,
+   "scenes": {
+    "feature_discovery": 2440,
+    "break_tests": 2448,
+    "label_validation": 4375
+   },
+   "mass_share": {
+    "rgb": 0.5202,
+    "depth": 0.4773,
+    "flow": 0.0015,
+    "campose": 0.0001,
+    "text": 0.0008
+   },
+   "rgb-depth": {
+    "matched": 0.32251569674857955,
+    "control": 0.07201389530463526,
+    "cofire": 7631,
+    "link": true,
+    "matched_break": 0.2966807658167295,
+    "control_break": 0.06226152190489813
+   },
+   "rgb-flow": {
+    "matched": 0.022319193340582955,
+    "control": -0.0026534558320671702,
+    "cofire": 5,
+    "link": false,
+    "matched_break": 0.048082999607883294,
+    "control_break": -0.008044209541434175
+   },
+   "position_r2": 0.014225909206109832,
+   "channel_r2": 0.01769124344800077,
+   "position_only": false
+  },
+  {
+   "feature": 11342,
+   "freq": 0.0027466796875,
+   "clip_share": 0.014648368058024604,
+   "scenes": {
+    "feature_discovery": 1168,
+    "break_tests": 1207,
+    "label_validation": 2226
+   },
+   "mass_share": {
+    "rgb": 0.252,
+    "depth": 0.7432,
+    "flow": 0.0006,
+    "campose": 0.0,
+    "text": 0.0042
+   },
+   "rgb-depth": {
+    "matched": 0.30607199618784253,
+    "control": 0.0560304941605073,
+    "cofire": 582,
+    "link": true,
+    "matched_break": 0.2806133265253702,
+    "control_break": 0.03747213748887623
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.09857659267057696,
+    "control_break": -0.00031278166042491494
+   },
+   "position_r2": -0.001532914336408231,
+   "channel_r2": 0.004115255698747156,
+   "position_only": false
+  },
+  {
+   "feature": 28480,
+   "freq": 0.000804296875,
+   "clip_share": 0.06969402622632345,
+   "scenes": {
+    "feature_discovery": 386,
+    "break_tests": 392,
+    "label_validation": 794
+   },
+   "mass_share": {
+    "rgb": 0.4419,
+    "depth": 0.5505,
+    "flow": 0.0002,
+    "campose": 0.0,
+    "text": 0.0074
+   },
+   "rgb-depth": {
+    "matched": 0.379048247829003,
+    "control": 0.13074679546866594,
+    "cofire": 239,
+    "link": true,
+    "matched_break": 0.09520088111326909,
+    "control_break": 0.027167977257227006
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.011500506631526686,
+   "channel_r2": -0.00018560556866298317,
+   "position_only": false
+  },
+  {
+   "feature": 14184,
+   "freq": 0.0113419921875,
+   "clip_share": 0.006853679116943052,
+   "scenes": {
+    "feature_discovery": 1877,
+    "break_tests": 1945,
+    "label_validation": 3511
+   },
+   "mass_share": {
+    "rgb": 0.4483,
+    "depth": 0.5493,
+    "flow": 0.0019,
+    "campose": 0.0,
+    "text": 0.0005
+   },
+   "rgb-depth": {
+    "matched": 0.30380101515046887,
+    "control": 0.057013322662830504,
+    "cofire": 3150,
+    "link": true,
+    "matched_break": 0.31794419738129726,
+    "control_break": 0.06750263883069023
+   },
+   "rgb-flow": {
+    "matched": 0.01538334031485029,
+    "control": -0.0021524784485233857,
+    "cofire": 1,
+    "link": false,
+    "matched_break": 0.1053839590403063,
+    "control_break": -0.002745821828933789
+   },
+   "position_r2": 0.005987397299904551,
+   "channel_r2": 0.009137084624682823,
+   "position_only": false
+  },
+  {
+   "feature": 29576,
+   "freq": 0.00048017578125,
+   "clip_share": 0.07179174293268253,
+   "scenes": {
+    "feature_discovery": 469,
+    "break_tests": 458,
+    "label_validation": 845
+   },
+   "mass_share": {
+    "rgb": 0.3489,
+    "depth": 0.6142,
+    "flow": 0.001,
+    "campose": 0.0,
+    "text": 0.0359
+   },
+   "rgb-depth": {
+    "matched": 0.3323942961426505,
+    "control": 0.08753680935985231,
+    "cofire": 97,
+    "link": true,
+    "matched_break": 0.19871500312037058,
+    "control_break": 0.023080122311078134
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -5.8428279287174995e-05,
+    "control_break": -5.8428279287174995e-05
+   },
+   "position_r2": -0.006840584522314619,
+   "channel_r2": 0.0007244310059111303,
+   "position_only": false
+  },
+  {
+   "feature": 5745,
+   "freq": 0.00555986328125,
+   "clip_share": 0.015123039362057155,
+   "scenes": {
+    "feature_discovery": 1068,
+    "break_tests": 1119,
+    "label_validation": 2089
+   },
+   "mass_share": {
+    "rgb": 0.4563,
+    "depth": 0.5402,
+    "flow": 0.0003,
+    "campose": 0.0,
+    "text": 0.0033
+   },
+   "rgb-depth": {
+    "matched": 0.3107143591880258,
+    "control": 0.08933923502033284,
+    "cofire": 1532,
+    "link": true,
+    "matched_break": 0.22096887182586678,
+    "control_break": 0.0684102790981361
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -0.0001526423235494892,
+    "control_break": -0.0001526423235494892
+   },
+   "position_r2": 0.0030488860791126893,
+   "channel_r2": 0.0062082177223402035,
+   "position_only": false
+  },
+  {
+   "feature": 2013,
+   "freq": 0.01220107421875,
+   "clip_share": 0.0147672063967216,
+   "scenes": {
+    "feature_discovery": 2500,
+    "break_tests": 2500,
+    "label_validation": 4500
+   },
+   "mass_share": {
+    "rgb": 0.4938,
+    "depth": 0.4951,
+    "flow": 0.0,
+    "campose": 0.0,
+    "text": 0.0111
+   },
+   "rgb-depth": {
+    "matched": 0.6935807651928071,
+    "control": 0.473523639165162,
+    "cofire": 6635,
+    "link": true,
+    "matched_break": 0.7131576811483872,
+    "control_break": 0.48888163777949983
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": 0.01865246088315803,
+   "channel_r2": 0.015511325088695682,
+   "position_only": false
+  }
+ ],
+ "group_B": [
+  {
+   "feature": 58643,
+   "freq": 0.0001396484375,
+   "clip_share": 0.012587412587412588,
+   "scenes": {
+    "feature_discovery": 430,
+    "break_tests": 376,
+    "label_validation": 642
+   },
+   "mass_share": {
+    "rgb": 0.0121,
+    "depth": 0.0118,
+    "flow": 0.0208,
+    "campose": 0.9546,
+    "text": 0.0007
+   },
+   "rgb-depth": {
+    "matched": -3.070249465333201e-05,
+    "control": -3.070249465333201e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -3.638017657742557e-05,
+    "control_break": -3.638017657742557e-05
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": 0.12920425407236907,
+   "channel_r2": 0.12935363308092673,
+   "position_only": false
+  },
+  {
+   "feature": 3090,
+   "freq": 6.30859375e-05,
+   "clip_share": 0.17647058823529413,
+   "scenes": {
+    "feature_discovery": 95,
+    "break_tests": 111,
+    "label_validation": 175
+   },
+   "mass_share": {
+    "rgb": 0.0096,
+    "depth": 0.0045,
+    "flow": 0.0,
+    "campose": 0.0,
+    "text": 0.986
+   },
+   "rgb-depth": {
+    "matched": -1.3776327110688373e-05,
+    "control": -1.3776327110688373e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -1.6287085264162296e-05,
+    "control_break": -1.6287085264162296e-05
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": 0.006499526776538367,
+   "channel_r2": 0.008515935823540655,
+   "position_only": false
+  },
+  {
+   "feature": 8772,
+   "freq": 8.330078125e-05,
+   "clip_share": 0.026963657678780773,
+   "scenes": {
+    "feature_discovery": 439,
+    "break_tests": 442,
+    "label_validation": 758
+   },
+   "mass_share": {
+    "rgb": 0.1347,
+    "depth": 0.0958,
+    "flow": 0.0048,
+    "campose": 0.0,
+    "text": 0.7647
+   },
+   "rgb-depth": {
+    "matched": 0.0733168650073397,
+    "control": -0.0001583564961642865,
+    "cofire": 2,
+    "link": false,
+    "matched_break": -9.121333511042985e-05,
+    "control_break": -9.121333511042985e-05
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -5.842827928717499e-05,
+    "control_break": -5.842827928717499e-05
+   },
+   "position_r2": -0.006945929278848295,
+   "channel_r2": 0.0031954701883290526,
+   "position_only": false
+  },
+  {
+   "feature": 8530,
+   "freq": 0.00304970703125,
+   "clip_share": 0.00778122898587851,
+   "scenes": {
+    "feature_discovery": 1887,
+    "break_tests": 1870,
+    "label_validation": 3400
+   },
+   "mass_share": {
+    "rgb": 0.9859,
+    "depth": 0.0122,
+    "flow": 0.0018,
+    "campose": 0.0,
+    "text": 0.0001
+   },
+   "rgb-depth": {
+    "matched": 0.07544219888963793,
+    "control": 0.02545606413922067,
+    "cofire": 44,
+    "link": false,
+    "matched_break": 0.05517921313456979,
+    "control_break": 0.009377472855221164
+   },
+   "rgb-flow": {
+    "matched": -0.0012285484470805374,
+    "control": -0.0012285484470805374,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -0.0018209958316235994,
+    "control_break": -0.0018209958316235994
+   },
+   "position_r2": 0.011862870004050008,
+   "channel_r2": 0.013170923571584059,
+   "position_only": false
+  },
+  {
+   "feature": 23081,
+   "freq": 0.0019544921875,
+   "clip_share": 0.03822324372938943,
+   "scenes": {
+    "feature_discovery": 574,
+    "break_tests": 626,
+    "label_validation": 1025
+   },
+   "mass_share": {
+    "rgb": 0.0019,
+    "depth": 0.998,
+    "flow": 0.0,
+    "campose": 0.0,
+    "text": 0.0
+   },
+   "rgb-depth": {
+    "matched": 0.04184816550608699,
+    "control": 0.021413066188609,
+    "cofire": 10,
+    "link": false,
+    "matched_break": 0.04987226603512444,
+    "control_break": 0.04020046393967072
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": 0.002790752522376816,
+   "channel_r2": 0.010319558699426579,
+   "position_only": false
+  },
+  {
+   "feature": 6128,
+   "freq": 0.00300458984375,
+   "clip_share": 0.009165664510677024,
+   "scenes": {
+    "feature_discovery": 1869,
+    "break_tests": 1814,
+    "label_validation": 3304
+   },
+   "mass_share": {
+    "rgb": 0.0388,
+    "depth": 0.0497,
+    "flow": 0.807,
+    "campose": 0.0603,
+    "text": 0.0442
+   },
+   "rgb-depth": {
+    "matched": 0.0006818847446825825,
+    "control": 0.000999076649088248,
+    "cofire": 1,
+    "link": false,
+    "matched_break": 0.022014422119296467,
+    "control_break": -0.0018444898541360613
+   },
+   "rgb-flow": {
+    "matched": -0.006873970029150928,
+    "control": -0.0008116247350022897,
+    "cofire": 2,
+    "link": false,
+    "matched_break": 0.02667191889749326,
+    "control_break": 0.03916806036950602
+   },
+   "position_r2": 0.04660313405366612,
+   "channel_r2": 0.05946332345851574,
+   "position_only": false
+  },
+  {
+   "feature": 1525,
+   "freq": 0.00216806640625,
+   "clip_share": 0.0038736993829106797,
+   "scenes": {
+    "feature_discovery": 1393,
+    "break_tests": 1334,
+    "label_validation": 2377
+   },
+   "mass_share": {
+    "rgb": 0.0046,
+    "depth": 0.0067,
+    "flow": 0.016,
+    "campose": 0.8374,
+    "text": 0.1352
+   },
+   "rgb-depth": {
+    "matched": 0.016071856614712766,
+    "control": -0.0004211769205621233,
+    "cofire": 1,
+    "link": false,
+    "matched_break": 0.009502890447366418,
+    "control_break": -0.00043801405365609923
+   },
+   "rgb-flow": {
+    "matched": -0.001043661326717993,
+    "control": -0.001043661326717993,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -0.000719298191301296,
+    "control_break": -0.000719298191301296
+   },
+   "position_r2": 0.4877502520179622,
+   "channel_r2": 0.4840298793434874,
+   "position_only": false
+  },
+  {
+   "feature": 645,
+   "freq": 0.000318359375,
+   "clip_share": 0.041104294478527606,
+   "scenes": {
+    "feature_discovery": 539,
+    "break_tests": 523,
+    "label_validation": 945
+   },
+   "mass_share": {
+    "rgb": 0.0091,
+    "depth": 0.0066,
+    "flow": 0.002,
+    "campose": 0.0,
+    "text": 0.9823
+   },
+   "rgb-depth": {
+    "matched": -0.0001352404221557134,
+    "control": -0.0001352404221557134,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -0.00010947925046699709,
+    "control_break": -0.00010947925046699709
+   },
+   "rgb-flow": {
+    "matched": -9.88458305809039e-05,
+    "control": -9.88458305809039e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -5.8428279287174995e-05,
+    "control_break": -5.8428279287174995e-05
+   },
+   "position_r2": 0.1552704541817601,
+   "channel_r2": 0.15572052255808133,
+   "position_only": false
+  },
+  {
+   "feature": 8384,
+   "freq": 0.00014638671875,
+   "clip_share": 0.14209472981987992,
+   "scenes": {
+    "feature_discovery": 298,
+    "break_tests": 273,
+    "label_validation": 528
+   },
+   "mass_share": {
+    "rgb": 0.1477,
+    "depth": 0.207,
+    "flow": 0.0012,
+    "campose": 0.0,
+    "text": 0.644
+   },
+   "rgb-depth": {
+    "matched": 0.12920415855194045,
+    "control": -0.00035748028238377297,
+    "cofire": 7,
+    "link": false,
+    "matched_break": 0.08995977907223851,
+    "control_break": 0.02508662530021579
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.011844783821968963,
+   "channel_r2": 0.0010402281837530447,
+   "position_only": false
+  },
+  {
+   "feature": 12180,
+   "freq": 0.0157482421875,
+   "clip_share": 0.005140702707395419,
+   "scenes": {
+    "feature_discovery": 2191,
+    "break_tests": 2185,
+    "label_validation": 4014
+   },
+   "mass_share": {
+    "rgb": 0.9857,
+    "depth": 0.0044,
+    "flow": 0.0096,
+    "campose": 0.0,
+    "text": 0.0002
+   },
+   "rgb-depth": {
+    "matched": 0.04454914562670265,
+    "control": 0.003493980393484315,
+    "cofire": 36,
+    "link": false,
+    "matched_break": 0.05636363115000515,
+    "control_break": 0.0006241975204700566
+   },
+   "rgb-flow": {
+    "matched": 0.2325262099435988,
+    "control": 0.03027486871908482,
+    "cofire": 64,
+    "link": false,
+    "matched_break": 0.26772223588867483,
+    "control_break": 0.027701042220363455
+   },
+   "position_r2": 0.05210295231965567,
+   "channel_r2": 0.00628857634630503,
+   "position_only": false
+  },
+  {
+   "feature": 2938,
+   "freq": 0.0133048828125,
+   "clip_share": 0.00535077288941736,
+   "scenes": {
+    "feature_discovery": 1888,
+    "break_tests": 1846,
+    "label_validation": 3408
+   },
+   "mass_share": {
+    "rgb": 0.0951,
+    "depth": 0.9038,
+    "flow": 0.0004,
+    "campose": 0.0,
+    "text": 0.0007
+   },
+   "rgb-depth": {
+    "matched": 0.012239899418119005,
+    "control": 0.007032492277139034,
+    "cofire": 23,
+    "link": false,
+    "matched_break": 0.021355291688867854,
+    "control_break": 0.006786202617134143
+   },
+   "rgb-flow": {
+    "matched": 0.030687777560267217,
+    "control": -0.0008298512732119342,
+    "cofire": 1,
+    "link": false,
+    "matched_break": 0.052078206152719596,
+    "control_break": -0.0007018855408142793
+   },
+   "position_r2": 0.11222396450708211,
+   "channel_r2": 0.045806900322996114,
+   "position_only": false
+  },
+  {
+   "feature": 1732,
+   "freq": 0.01773330078125,
+   "clip_share": 0.007797829163660794,
+   "scenes": {
+    "feature_discovery": 2500,
+    "break_tests": 2500,
+    "label_validation": 4500
+   },
+   "mass_share": {
+    "rgb": 0.0028,
+    "depth": 0.0005,
+    "flow": 0.9955,
+    "campose": 0.0003,
+    "text": 0.0009
+   },
+   "rgb-depth": {
+    "matched": -0.0010328826324628858,
+    "control": -0.0010328826324628858,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -0.0010056795442675303,
+    "control_break": -0.0010056795442675303
+   },
+   "rgb-flow": {
+    "matched": -0.005405638912580966,
+    "control": 0.0018040898285054227,
+    "cofire": 18,
+    "link": false,
+    "matched_break": 0.00545124519547882,
+    "control_break": 0.006106308245336157
+   },
+   "position_r2": 0.19144638697842914,
+   "channel_r2": 0.20367510386823384,
+   "position_only": false
+  },
+  {
+   "feature": 501,
+   "freq": 0.032338671875,
+   "clip_share": 0.0026151448898981723,
+   "scenes": {
+    "feature_discovery": 2488,
+    "break_tests": 2490,
+    "label_validation": 4475
+   },
+   "mass_share": {
+    "rgb": 0.1375,
+    "depth": 0.5873,
+    "flow": 0.275,
+    "campose": 0.0001,
+    "text": 0.0001
+   },
+   "rgb-depth": {
+    "matched": 0.02513629606805507,
+    "control": 0.008540934331782725,
+    "cofire": 1336,
+    "link": false,
+    "matched_break": 0.02122512859944939,
+    "control_break": 0.007848206318665446
+   },
+   "rgb-flow": {
+    "matched": 0.0008507808183183245,
+    "control": -0.01443964165534066,
+    "cofire": 306,
+    "link": false,
+    "matched_break": -0.026569593318348347,
+    "control_break": -0.02021948221436399
+   },
+   "position_r2": 0.12361289402554732,
+   "channel_r2": 0.1237640402623979,
+   "position_only": false
+  },
+  {
+   "feature": 4140,
+   "freq": 1.884765625e-05,
+   "clip_share": 0.025906735751295335,
+   "scenes": {
+    "feature_discovery": 113,
+    "break_tests": 113,
+    "label_validation": 172
+   },
+   "mass_share": {
+    "rgb": 0.0058,
+    "depth": 0.0139,
+    "flow": 0.0,
+    "campose": 0.0,
+    "text": 0.9803
+   },
+   "rgb-depth": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": 0.015595290630911807,
+   "channel_r2": 0.015623950182641566,
+   "position_only": false
+  },
+  {
+   "feature": 4803,
+   "freq": 8.876953125e-05,
+   "clip_share": 0.058305830583058306,
+   "scenes": {
+    "feature_discovery": 341,
+    "break_tests": 383,
+    "label_validation": 652
+   },
+   "mass_share": {
+    "rgb": 0.1113,
+    "depth": 0.1879,
+    "flow": 0.0,
+    "campose": 0.0,
+    "text": 0.7008
+   },
+   "rgb-depth": {
+    "matched": 0.11381362948828386,
+    "control": -0.00042952622299844383,
+    "cofire": 9,
+    "link": false,
+    "matched_break": 0.2337792749276073,
+    "control_break": 0.03265740043217102
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.03164678372223895,
+   "channel_r2": 0.0006439135936633367,
+   "position_only": false
+  },
+  {
+   "feature": 6236,
+   "freq": 0.004466796875,
+   "clip_share": 0.02431132487975514,
+   "scenes": {
+    "feature_discovery": 708,
+    "break_tests": 652,
+    "label_validation": 1149
+   },
+   "mass_share": {
+    "rgb": 0.998,
+    "depth": 0.0012,
+    "flow": 0.0007,
+    "campose": 0.0,
+    "text": 0.0001
+   },
+   "rgb-depth": {
+    "matched": 0.03307675509595862,
+    "control": -0.0003335777726285622,
+    "cofire": 2,
+    "link": false,
+    "matched_break": 0.060721820437190634,
+    "control_break": 0.00695275259544783
+   },
+   "rgb-flow": {
+    "matched": -0.0006881808608430557,
+    "control": -0.0006881808608430557,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.20151966619732042,
+    "control_break": -0.000651693448274221
+   },
+   "position_r2": 0.016039320909808863,
+   "channel_r2": 0.0014826552057939368,
+   "position_only": false
+  },
+  {
+   "feature": 862,
+   "freq": 0.003400390625,
+   "clip_share": 0.003991958644457208,
+   "scenes": {
+    "feature_discovery": 2145,
+    "break_tests": 2116,
+    "label_validation": 3845
+   },
+   "mass_share": {
+    "rgb": 0.0298,
+    "depth": 0.9651,
+    "flow": 0.0049,
+    "campose": 0.0,
+    "text": 0.0001
+   },
+   "rgb-depth": {
+    "matched": 0.04635316823553314,
+    "control": 0.0013854421074518018,
+    "cofire": 69,
+    "link": false,
+    "matched_break": 0.040258204483776205,
+    "control_break": 0.0014327303374083898
+   },
+   "rgb-flow": {
+    "matched": -0.0017657533173419965,
+    "control": 0.030145060241868027,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -0.001375195688959714,
+    "control_break": -0.001375195688959714
+   },
+   "position_r2": 0.008507166061091198,
+   "channel_r2": 0.014804974441913643,
+   "position_only": false
+  },
+  {
+   "feature": 377,
+   "freq": 0.00445849609375,
+   "clip_share": 0.013667725331289016,
+   "scenes": {
+    "feature_discovery": 1816,
+    "break_tests": 1793,
+    "label_validation": 3240
+   },
+   "mass_share": {
+    "rgb": 0.059,
+    "depth": 0.0762,
+    "flow": 0.8645,
+    "campose": 0.0001,
+    "text": 0.0002
+   },
+   "rgb-depth": {
+    "matched": 0.04582395708164389,
+    "control": 0.014386832915239556,
+    "cofire": 118,
+    "link": false,
+    "matched_break": 0.09363107437190511,
+    "control_break": 0.042378969259095754
+   },
+   "rgb-flow": {
+    "matched": 0.012247722373610749,
+    "control": 0.038329757443837216,
+    "cofire": 22,
+    "link": false,
+    "matched_break": 0.02438975655439011,
+    "control_break": 0.01034683342585197
+   },
+   "position_r2": 0.044373919060456124,
+   "channel_r2": 0.05431091451156034,
+   "position_only": false
+  },
+  {
+   "feature": 3590,
+   "freq": 0.00016806640625,
+   "clip_share": 0.02440441603718768,
+   "scenes": {
+    "feature_discovery": 519,
+    "break_tests": 516,
+    "label_validation": 905
+   },
+   "mass_share": {
+    "rgb": 0.042,
+    "depth": 0.0174,
+    "flow": 0.0029,
+    "campose": 0.0186,
+    "text": 0.919
+   },
+   "rgb-depth": {
+    "matched": 0.05614420704861096,
+    "control": -0.00010334448309840489,
+    "cofire": 1,
+    "link": false,
+    "matched_break": 0.0858881491011788,
+    "control_break": -0.00011555576127633609
+   },
+   "rgb-flow": {
+    "matched": -9.900485848517724e-05,
+    "control": -9.900485848517724e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": 0.015159859244814555,
+   "channel_r2": 0.016331612876119506,
+   "position_only": false
+  },
+  {
+   "feature": 918,
+   "freq": 0.0008923828125,
+   "clip_share": 0.030641278179032613,
+   "scenes": {
+    "feature_discovery": 947,
+    "break_tests": 961,
+    "label_validation": 1762
+   },
+   "mass_share": {
+    "rgb": 0.2321,
+    "depth": 0.2864,
+    "flow": 0.0017,
+    "campose": 0.0001,
+    "text": 0.4797
+   },
+   "rgb-depth": {
+    "matched": 0.2974813210610028,
+    "control": 0.06798056131837646,
+    "cofire": 204,
+    "link": false,
+    "matched_break": 0.35412829788850536,
+    "control_break": 0.07906274174765937
+   },
+   "rgb-flow": {
+    "matched": -0.00017185844872009612,
+    "control": -0.00017185844872009612,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -0.00017761770277506596,
+    "control_break": -0.00017761770277506596
+   },
+   "position_r2": 0.010925357826847781,
+   "channel_r2": 0.013038920851711766,
+   "position_only": false
+  },
+  {
+   "feature": 2665,
+   "freq": 0.013734375,
+   "clip_share": 0.004287542662116041,
+   "scenes": {
+    "feature_discovery": 2311,
+    "break_tests": 2301,
+    "label_validation": 4162
+   },
+   "mass_share": {
+    "rgb": 0.9772,
+    "depth": 0.0213,
+    "flow": 0.0012,
+    "campose": 0.0,
+    "text": 0.0002
+   },
+   "rgb-depth": {
+    "matched": 0.19607588143622381,
+    "control": 0.04156102041414778,
+    "cofire": 525,
+    "link": false,
+    "matched_break": 0.11813722293831451,
+    "control_break": 0.01628511949187863
+   },
+   "rgb-flow": {
+    "matched": 0.08390535125533523,
+    "control": 0.02431911140917577,
+    "cofire": 16,
+    "link": false,
+    "matched_break": 0.019620204284883487,
+    "control_break": -0.003101059309600837
+   },
+   "position_r2": 0.056690758300082245,
+   "channel_r2": 0.04719276350327328,
+   "position_only": false
+  },
+  {
+   "feature": 1121,
+   "freq": 0.00542685546875,
+   "clip_share": 0.002987169566860413,
+   "scenes": {
+    "feature_discovery": 2446,
+    "break_tests": 2457,
+    "label_validation": 4418
+   },
+   "mass_share": {
+    "rgb": 0.1853,
+    "depth": 0.8032,
+    "flow": 0.0114,
+    "campose": 0.0,
+    "text": 0.0001
+   },
+   "rgb-depth": {
+    "matched": 0.2748695134967288,
+    "control": 0.0026839765645794776,
+    "cofire": 527,
+    "link": false,
+    "matched_break": 0.2645688639254486,
+    "control_break": -0.00021477333810735459
+   },
+   "rgb-flow": {
+    "matched": 0.26467390191843837,
+    "control": -0.004650202490372113,
+    "cofire": 22,
+    "link": false,
+    "matched_break": 0.19795404944208142,
+    "control_break": 0.0011389460125081974
+   },
+   "position_r2": 0.002700161782436372,
+   "channel_r2": 0.00878560190190103,
+   "position_only": false
+  },
+  {
+   "feature": 984,
+   "freq": 0.00881787109375,
+   "clip_share": 0.01564870701589235,
+   "scenes": {
+    "feature_discovery": 731,
+    "break_tests": 646,
+    "label_validation": 1169
+   },
+   "mass_share": {
+    "rgb": 0.0007,
+    "depth": 0.0002,
+    "flow": 0.9941,
+    "campose": 0.005,
+    "text": 0.0
+   },
+   "rgb-depth": {
+    "matched": -6.212457108073337e-05,
+    "control": -6.212457108073337e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -7.15060636261286e-05,
+    "control_break": -7.15060636261286e-05
+   },
+   "rgb-flow": {
+    "matched": 0.00986526859283529,
+    "control": 0.004651148979111002,
+    "cofire": 1,
+    "link": false,
+    "matched_break": -0.0027998412703092697,
+    "control_break": -0.0027998412703092697
+   },
+   "position_r2": 0.11039007859133643,
+   "channel_r2": 0.11717858877442477,
+   "position_only": false
+  },
+  {
+   "feature": 902,
+   "freq": 0.01377685546875,
+   "clip_share": 0.007705121389331915,
+   "scenes": {
+    "feature_discovery": 1697,
+    "break_tests": 1749,
+    "label_validation": 3151
+   },
+   "mass_share": {
+    "rgb": 0.3199,
+    "depth": 0.6756,
+    "flow": 0.0013,
+    "campose": 0.0,
+    "text": 0.0032
+   },
+   "rgb-depth": {
+    "matched": 0.28347221966547265,
+    "control": 0.04441083272471956,
+    "cofire": 3642,
+    "link": false,
+    "matched_break": 0.24984575816587679,
+    "control_break": 0.038894572161580813
+   },
+   "rgb-flow": {
+    "matched": -0.0012678257944040673,
+    "control": -0.0012678257944040673,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -0.0007963273174122173,
+    "control_break": -0.0007963273174122173
+   },
+   "position_r2": 0.016093609383454388,
+   "channel_r2": 0.01807932119532546,
+   "position_only": false
+  },
+  {
+   "feature": 11400,
+   "freq": 0.0001166015625,
+   "clip_share": 0.01675041876046901,
+   "scenes": {
+    "feature_discovery": 378,
+    "break_tests": 411,
+    "label_validation": 706
+   },
+   "mass_share": {
+    "rgb": 0.0304,
+    "depth": 0.0119,
+    "flow": 0.0052,
+    "campose": 0.0,
+    "text": 0.9525
+   },
+   "rgb-depth": {
+    "matched": -4.118945475705422e-05,
+    "control": -4.118945475705422e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -4.5255258527684964e-05,
+    "control_break": -4.5255258527684964e-05
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": 0.02040120693796832,
+   "channel_r2": 0.00856395286537076,
+   "position_only": false
+  },
+  {
+   "feature": 13532,
+   "freq": 0.00011318359375,
+   "clip_share": 0.024158757549611734,
+   "scenes": {
+    "feature_discovery": 427,
+    "break_tests": 465,
+    "label_validation": 820
+   },
+   "mass_share": {
+    "rgb": 0.1365,
+    "depth": 0.1159,
+    "flow": 0.0,
+    "campose": 0.0,
+    "text": 0.7476
+   },
+   "rgb-depth": {
+    "matched": 0.076428668196726,
+    "control": -0.0003274184307372618,
+    "cofire": 4,
+    "link": false,
+    "matched_break": 0.07000150199156796,
+    "control_break": 0.012657588900017053
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": 0.0012566698278314026,
+   "channel_r2": 0.004861596841269411,
+   "position_only": false
+  },
+  {
+   "feature": 22302,
+   "freq": 0.0031453125,
+   "clip_share": 0.0046882762046696475,
+   "scenes": {
+    "feature_discovery": 2332,
+    "break_tests": 2334,
+    "label_validation": 4229
+   },
+   "mass_share": {
+    "rgb": 0.9547,
+    "depth": 0.0361,
+    "flow": 0.0089,
+    "campose": 0.0,
+    "text": 0.0003
+   },
+   "rgb-depth": {
+    "matched": 0.1295788751702819,
+    "control": 0.010257236706125397,
+    "cofire": 107,
+    "link": false,
+    "matched_break": 0.10658845125323631,
+    "control_break": 0.006159514497915094
+   },
+   "rgb-flow": {
+    "matched": 0.08001111682196127,
+    "control": -0.0038419496206665463,
+    "cofire": 6,
+    "link": false,
+    "matched_break": 0.022933477358191765,
+    "control_break": -0.0033850017888698825
+   },
+   "position_r2": 0.009388571626936792,
+   "channel_r2": 0.011461702290726572,
+   "position_only": false
+  },
+  {
+   "feature": 63547,
+   "freq": 0.0048974609375,
+   "clip_share": 0.006021934197407776,
+   "scenes": {
+    "feature_discovery": 1602,
+    "break_tests": 1587,
+    "label_validation": 2986
+   },
+   "mass_share": {
+    "rgb": 0.0417,
+    "depth": 0.9575,
+    "flow": 0.0007,
+    "campose": 0.0,
+    "text": 0.0001
+   },
+   "rgb-depth": {
+    "matched": 0.0010394044238686334,
+    "control": 0.0010700388262763815,
+    "cofire": 4,
+    "link": false,
+    "matched_break": -0.0009863184973663527,
+    "control_break": -4.155024608342808e-05
+   },
+   "rgb-flow": {
+    "matched": -0.0003771046158963326,
+    "control": -0.0003771046158963326,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -0.0003142338759376899,
+    "control_break": -0.0003142338759376899
+   },
+   "position_r2": 0.03492848242871244,
+   "channel_r2": 0.022394630409083516,
+   "position_only": false
+  },
+  {
+   "feature": 4444,
+   "freq": 0.001771484375,
+   "clip_share": 0.029272326350606396,
+   "scenes": {
+    "feature_discovery": 505,
+    "break_tests": 417,
+    "label_validation": 822
+   },
+   "mass_share": {
+    "rgb": 0.0007,
+    "depth": 0.0006,
+    "flow": 0.9987,
+    "campose": 0.0,
+    "text": 0.0
+   },
+   "rgb-depth": {
+    "matched": -4.184283027394095e-05,
+    "control": -4.184283027394095e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -5.695812118576551e-05,
+    "control_break": -5.695812118576551e-05
+   },
+   "rgb-flow": {
+    "matched": -0.0018131502897689947,
+    "control": -0.0018131502897689947,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -0.0020914470404319783,
+    "control_break": -0.0020914470404319783
+   },
+   "position_r2": 0.014454379911635451,
+   "channel_r2": 0.028965367305165524,
+   "position_only": false
+  },
+  {
+   "feature": 3026,
+   "freq": 0.00026162109375,
+   "clip_share": 0.017170586039567004,
+   "scenes": {
+    "feature_discovery": 905,
+    "break_tests": 922,
+    "label_validation": 1695
+   },
+   "mass_share": {
+    "rgb": 0.0722,
+    "depth": 0.0549,
+    "flow": 0.003,
+    "campose": 0.0,
+    "text": 0.87
+   },
+   "rgb-depth": {
+    "matched": 0.01571986600761213,
+    "control": -0.0003349977169443238,
+    "cofire": 1,
+    "link": false,
+    "matched_break": 0.14615657357675835,
+    "control_break": -0.00039011047842078475
+   },
+   "rgb-flow": {
+    "matched": -4.965736418710895e-05,
+    "control": -4.965736418710895e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -8.262214549438828e-05,
+    "control_break": -8.262214549438828e-05
+   },
+   "position_r2": 0.009936938329428713,
+   "channel_r2": 0.012406364337003761,
+   "position_only": false
+  },
+  {
+   "feature": 26618,
+   "freq": 0.00354716796875,
+   "clip_share": 0.02202461250447375,
+   "scenes": {
+    "feature_discovery": 1973,
+    "break_tests": 1954,
+    "label_validation": 3555
+   },
+   "mass_share": {
+    "rgb": 0.2064,
+    "depth": 0.7925,
+    "flow": 0.0008,
+    "campose": 0.0,
+    "text": 0.0003
+   },
+   "rgb-depth": {
+    "matched": 0.05628528322431012,
+    "control": 0.019483493778457987,
+    "cofire": 114,
+    "link": false,
+    "matched_break": 0.03668141811276894,
+    "control_break": 0.006578667565445848
+   },
+   "rgb-flow": {
+    "matched": 0.036444438715900765,
+    "control": -0.0014288659822005007,
+    "cofire": 1,
+    "link": false,
+    "matched_break": -0.001113950398304683,
+    "control_break": -0.001113950398304683
+   },
+   "position_r2": 0.0007298356879306689,
+   "channel_r2": 0.006265038916709764,
+   "position_only": false
+  },
+  {
+   "feature": 1612,
+   "freq": 0.0219884765625,
+   "clip_share": 0.004912018901946155,
+   "scenes": {
+    "feature_discovery": 2470,
+    "break_tests": 2476,
+    "label_validation": 4440
+   },
+   "mass_share": {
+    "rgb": 0.9962,
+    "depth": 0.0032,
+    "flow": 0.0006,
+    "campose": 0.0,
+    "text": 0.0
+   },
+   "rgb-depth": {
+    "matched": 0.19174210540700587,
+    "control": 0.03402234237785668,
+    "cofire": 508,
+    "link": false,
+    "matched_break": 0.22067755689786517,
+    "control_break": 0.06480067601066396
+   },
+   "rgb-flow": {
+    "matched": 0.0065097896091478435,
+    "control": 0.0024908589316678903,
+    "cofire": 6,
+    "link": false,
+    "matched_break": 0.01863602549712085,
+    "control_break": 0.0063793918719139055
+   },
+   "position_r2": 0.07643326688526625,
+   "channel_r2": 0.07733383636891444,
+   "position_only": false
+  },
+  {
+   "feature": 726,
+   "freq": 0.02668046875,
+   "clip_share": 0.0025914321688969575,
+   "scenes": {
+    "feature_discovery": 2422,
+    "break_tests": 2419,
+    "label_validation": 4386
+   },
+   "mass_share": {
+    "rgb": 0.0316,
+    "depth": 0.9672,
+    "flow": 0.0012,
+    "campose": 0.0,
+    "text": 0.0
+   },
+   "rgb-depth": {
+    "matched": 0.12292237439017988,
+    "control": 0.000979319126147124,
+    "cofire": 836,
+    "link": false,
+    "matched_break": 0.11549143334375783,
+    "control_break": 0.006310627133150801
+   },
+   "rgb-flow": {
+    "matched": 0.009233320656333841,
+    "control": -0.005352956650275405,
+    "cofire": 1,
+    "link": false,
+    "matched_break": 0.0015709839986228127,
+    "control_break": 0.026715462530909024
+   },
+   "position_r2": 0.12539975736831394,
+   "channel_r2": 0.12450664340617568,
+   "position_only": false
+  },
+  {
+   "feature": 908,
+   "freq": 0.0168337890625,
+   "clip_share": 0.006369722354360765,
+   "scenes": {
+    "feature_discovery": 1194,
+    "break_tests": 1153,
+    "label_validation": 2011
+   },
+   "mass_share": {
+    "rgb": 0.0015,
+    "depth": 0.0021,
+    "flow": 0.9963,
+    "campose": 0.0001,
+    "text": 0.0
+   },
+   "rgb-depth": {
+    "matched": 0.02119780743599034,
+    "control": -0.0006955329308014059,
+    "cofire": 3,
+    "link": false,
+    "matched_break": -0.0005773846279457951,
+    "control_break": -0.0005773846279457951
+   },
+   "rgb-flow": {
+    "matched": -0.0056218555841399355,
+    "control": -0.010054555843977353,
+    "cofire": 13,
+    "link": false,
+    "matched_break": -0.0036675098382763305,
+    "control_break": -0.00865292347001476
+   },
+   "position_r2": 0.1837134997582197,
+   "channel_r2": 0.1960712715539918,
+   "position_only": false
+  },
+  {
+   "feature": 1016,
+   "freq": 0.02667998046875,
+   "clip_share": 0.0034516458457630405,
+   "scenes": {
+    "feature_discovery": 2500,
+    "break_tests": 2500,
+    "label_validation": 4500
+   },
+   "mass_share": {
+    "rgb": 0.0501,
+    "depth": 0.7742,
+    "flow": 0.0318,
+    "campose": 0.129,
+    "text": 0.0149
+   },
+   "rgb-depth": {
+    "matched": 0.06410948280112401,
+    "control": 0.019952707655005144,
+    "cofire": 2249,
+    "link": false,
+    "matched_break": 0.07421459470432164,
+    "control_break": 0.024292241236072546
+   },
+   "rgb-flow": {
+    "matched": 0.009041036107731697,
+    "control": 0.007471888572984003,
+    "cofire": 9,
+    "link": false,
+    "matched_break": 0.023193877208571818,
+    "control_break": -0.005626722032538847
+   },
+   "position_r2": 0.25821309866515424,
+   "channel_r2": 0.25597997046849885,
+   "position_only": false
+  },
+  {
+   "feature": 13630,
+   "freq": 1.806640625e-05,
+   "clip_share": 0.03783783783783784,
+   "scenes": {
+    "feature_discovery": 102,
+    "break_tests": 108,
+    "label_validation": 238
+   },
+   "mass_share": {
+    "rgb": 0.0382,
+    "depth": 0.0284,
+    "flow": 0.0,
+    "campose": 0.0,
+    "text": 0.9333
+   },
+   "rgb-depth": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.0010491101121811175,
+   "channel_r2": 0.000992874052274051,
+   "position_only": false
+  },
+  {
+   "feature": 3111,
+   "freq": 4.08203125e-05,
+   "clip_share": 0.07894736842105263,
+   "scenes": {
+    "feature_discovery": 173,
+    "break_tests": 169,
+    "label_validation": 301
+   },
+   "mass_share": {
+    "rgb": 0.1241,
+    "depth": 0.0792,
+    "flow": 0.0054,
+    "campose": 0.0,
+    "text": 0.7913
+   },
+   "rgb-depth": {
+    "matched": 0.07509534459682783,
+    "control": -0.00012696620633747388,
+    "cofire": 2,
+    "link": false,
+    "matched_break": 0.06066423732622465,
+    "control_break": -0.00014135927597581167
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.009308886114148707,
+   "channel_r2": 0.0007164835678233894,
+   "position_only": false
+  },
+  {
+   "feature": 28026,
+   "freq": 0.0004708984375,
+   "clip_share": 0.007465781833264205,
+   "scenes": {
+    "feature_discovery": 488,
+    "break_tests": 546,
+    "label_validation": 942
+   },
+   "mass_share": {
+    "rgb": 0.994,
+    "depth": 0.006,
+    "flow": 0.0,
+    "campose": 0.0,
+    "text": 0.0001
+   },
+   "rgb-depth": {
+    "matched": 0.05173175421490386,
+    "control": 0.010877557178834108,
+    "cofire": 13,
+    "link": false,
+    "matched_break": 0.0540901747719242,
+    "control_break": -0.00037354468535510054
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": 0.06127716994037086,
+   "channel_r2": 0.002010049266997882,
+   "position_only": false
+  },
+  {
+   "feature": 2868,
+   "freq": 0.004489453125,
+   "clip_share": 0.009832071695814844,
+   "scenes": {
+    "feature_discovery": 1248,
+    "break_tests": 1296,
+    "label_validation": 2358
+   },
+   "mass_share": {
+    "rgb": 0.0013,
+    "depth": 0.9975,
+    "flow": 0.0012,
+    "campose": 0.0,
+    "text": 0.0
+   },
+   "rgb-depth": {
+    "matched": -0.0014423910104123746,
+    "control": -0.0014423910104123746,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -0.0018127562975157967,
+    "control_break": -0.0018127562975157967
+   },
+   "rgb-flow": {
+    "matched": -0.00032922284434719394,
+    "control": -0.00032922284434719394,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -0.00021044770192759618,
+    "control_break": -0.00021044770192759618
+   },
+   "position_r2": 0.013419433876862119,
+   "channel_r2": 0.01746054829740984,
+   "position_only": false
+  },
+  {
+   "feature": 1664,
+   "freq": 0.0025537109375,
+   "clip_share": 0.030707456978967495,
+   "scenes": {
+    "feature_discovery": 551,
+    "break_tests": 540,
+    "label_validation": 962
+   },
+   "mass_share": {
+    "rgb": 0.0038,
+    "depth": 0.0002,
+    "flow": 0.9949,
+    "campose": 0.001,
+    "text": 0.0
+   },
+   "rgb-depth": {
+    "matched": -0.0001423884175953067,
+    "control": -0.0001423884175953067,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -0.0001443258167585587,
+    "control_break": -0.0001443258167585587
+   },
+   "rgb-flow": {
+    "matched": 0.0004544021704808198,
+    "control": -0.004146457275660416,
+    "cofire": 3,
+    "link": false,
+    "matched_break": -0.002159161345246385,
+    "control_break": -0.002159161345246385
+   },
+   "position_r2": 0.019163898042361183,
+   "channel_r2": 0.03422523183324788,
+   "position_only": false
+  }
+ ],
+ "group_B2": [
+  {
+   "feature": 42379,
+   "freq": 6.73828125e-06,
+   "clip_share": 0.07246376811594203,
+   "scenes": {
+    "feature_discovery": 60,
+    "break_tests": 54,
+    "label_validation": 100
+   },
+   "mass_share": {
+    "rgb": 0.7211,
+    "depth": 0.2022,
+    "flow": 0.0313,
+    "campose": 0.0,
+    "text": 0.0455
+   },
+   "rgb-depth": {
+    "matched": -3.070960232875897e-05,
+    "control": -3.070960232875897e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -2.663482908057984e-05,
+    "control_break": -2.663482908057984e-05
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.004239044431935013,
+   "channel_r2": -2.2097532838882827e-05,
+   "position_only": false
+  },
+  {
+   "feature": 2241,
+   "freq": 0.00069912109375,
+   "clip_share": 0.05894678027657494,
+   "scenes": {
+    "feature_discovery": 418,
+    "break_tests": 469,
+    "label_validation": 794
+   },
+   "mass_share": {
+    "rgb": 0.5313,
+    "depth": 0.3613,
+    "flow": 0.0004,
+    "campose": 0.0004,
+    "text": 0.1065
+   },
+   "rgb-depth": {
+    "matched": 0.18516558508497433,
+    "control": 0.06256741692182431,
+    "cofire": 128,
+    "link": false,
+    "matched_break": 0.3129300466290321,
+    "control_break": 0.1142814669563
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.00876831603269057,
+   "channel_r2": 0.0003855347054136926,
+   "position_only": false
+  },
+  {
+   "feature": 60564,
+   "freq": 5.2734375e-06,
+   "clip_share": 0.09259259259259259,
+   "scenes": {
+    "feature_discovery": 50,
+    "break_tests": 47,
+    "label_validation": 95
+   },
+   "mass_share": {
+    "rgb": 0.4324,
+    "depth": 0.0402,
+    "flow": 0.0413,
+    "campose": 0.0,
+    "text": 0.4861
+   },
+   "rgb-depth": {
+    "matched": -5.629964925318515e-06,
+    "control": -5.629964925318515e-06,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -9.413838067492226e-06,
+    "control_break": -9.413838067492226e-06
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.002223298857397138,
+   "channel_r2": 0.00028233633692203997,
+   "position_only": false
+  },
+  {
+   "feature": 65195,
+   "freq": 7.51953125e-06,
+   "clip_share": 0.03896103896103896,
+   "scenes": {
+    "feature_discovery": 71,
+    "break_tests": 64,
+    "label_validation": 131
+   },
+   "mass_share": {
+    "rgb": 0.7067,
+    "depth": 0.2672,
+    "flow": 0.0,
+    "campose": 0.0,
+    "text": 0.0261
+   },
+   "rgb-depth": {
+    "matched": -2.9670922251300273e-05,
+    "control": -2.9670922251300273e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -3.595691410186082e-05,
+    "control_break": -3.595691410186082e-05
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.05017461544433044,
+   "channel_r2": -1.8064615657897853e-05,
+   "position_only": false
+  },
+  {
+   "feature": 51796,
+   "freq": 6.15234375e-06,
+   "clip_share": 0.031746031746031744,
+   "scenes": {
+    "feature_discovery": 60,
+    "break_tests": 53,
+    "label_validation": 115
+   },
+   "mass_share": {
+    "rgb": 0.563,
+    "depth": 0.2367,
+    "flow": 0.1344,
+    "campose": 0.0,
+    "text": 0.0659
+   },
+   "rgb-depth": {
+    "matched": -2.579091744781849e-05,
+    "control": -2.579091744781849e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -2.106042470883856e-05,
+    "control_break": -2.106042470883856e-05
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.00859744147673136,
+   "channel_r2": -2.454815675134725e-05,
+   "position_only": false
+  },
+  {
+   "feature": 2798,
+   "freq": 0.012019140625,
+   "clip_share": 0.004111280834606259,
+   "scenes": {
+    "feature_discovery": 2494,
+    "break_tests": 2493,
+    "label_validation": 4485
+   },
+   "mass_share": {
+    "rgb": 0.9616,
+    "depth": 0.0352,
+    "flow": 0.003,
+    "campose": 0.0,
+    "text": 0.0002
+   },
+   "rgb-depth": {
+    "matched": 0.13902441439664875,
+    "control": 0.01129721509725967,
+    "cofire": 398,
+    "link": false,
+    "matched_break": 0.11578075810592775,
+    "control_break": 0.0072062688348411555
+   },
+   "rgb-flow": {
+    "matched": 0.09748800088232303,
+    "control": -0.0006689534129069191,
+    "cofire": 27,
+    "link": false,
+    "matched_break": 0.056825982768036395,
+    "control_break": 0.010737366041525635
+   },
+   "position_r2": 0.04394553858487843,
+   "channel_r2": 0.04541935681961373,
+   "position_only": false
+  },
+  {
+   "feature": 30997,
+   "freq": 3.90625e-06,
+   "clip_share": 0.025,
+   "scenes": {
+    "feature_discovery": 40,
+    "break_tests": 38,
+    "label_validation": 87
+   },
+   "mass_share": {
+    "rgb": 0.6778,
+    "depth": 0.2733,
+    "flow": 0.0237,
+    "campose": 0.0,
+    "text": 0.0252
+   },
+   "rgb-depth": {
+    "matched": -1.588336848190435e-05,
+    "control": -1.588336848190435e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -1.0886314927117486e-05,
+    "control_break": -1.0886314927117486e-05
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.004112028866642414,
+   "channel_r2": -7.470730767455969e-06,
+   "position_only": false
+  },
+  {
+   "feature": 51083,
+   "freq": 5.76171875e-06,
+   "clip_share": 0.03389830508474576,
+   "scenes": {
+    "feature_discovery": 57,
+    "break_tests": 91,
+    "label_validation": 110
+   },
+   "mass_share": {
+    "rgb": 0.5856,
+    "depth": 0.3404,
+    "flow": 0.074,
+    "campose": 0.0,
+    "text": 0.0
+   },
+   "rgb-depth": {
+    "matched": -1.9485951084820204e-05,
+    "control": -1.9485951084820204e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -4.9221548809493464e-05,
+    "control_break": -4.9221548809493464e-05
+   },
+   "rgb-flow": {
+    "matched": -4.9657364187108946e-05,
+    "control": -4.9657364187108946e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.0048181969011908965,
+   "channel_r2": -8.445286939773311e-06,
+   "position_only": false
+  },
+  {
+   "feature": 4018,
+   "freq": 1.0546875e-05,
+   "clip_share": 0.037037037037037035,
+   "scenes": {
+    "feature_discovery": 95,
+    "break_tests": 98,
+    "label_validation": 186
+   },
+   "mass_share": {
+    "rgb": 0.0938,
+    "depth": 0.0127,
+    "flow": 0.0132,
+    "campose": 0.0,
+    "text": 0.8803
+   },
+   "rgb-depth": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": 0.000247372241018895,
+   "channel_r2": 0.0005240082880950125,
+   "position_only": false
+  },
+  {
+   "feature": 42071,
+   "freq": 8.0078125e-06,
+   "clip_share": 0.06097560975609756,
+   "scenes": {
+    "feature_discovery": 75,
+    "break_tests": 75,
+    "label_validation": 146
+   },
+   "mass_share": {
+    "rgb": 0.6559,
+    "depth": 0.2563,
+    "flow": 0.0235,
+    "campose": 0.0,
+    "text": 0.0643
+   },
+   "rgb-depth": {
+    "matched": -3.742527501239041e-05,
+    "control": -3.742527501239041e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -3.9897351281232057e-05,
+    "control_break": -3.9897351281232057e-05
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -5.8428279287174995e-05,
+    "control_break": -5.8428279287174995e-05
+   },
+   "position_r2": -0.005340204657089176,
+   "channel_r2": -1.3521256820525629e-05,
+   "position_only": false
+  },
+  {
+   "feature": 35485,
+   "freq": 7.8125e-06,
+   "clip_share": 0.025,
+   "scenes": {
+    "feature_discovery": 73,
+    "break_tests": 84,
+    "label_validation": 174
+   },
+   "mass_share": {
+    "rgb": 0.6478,
+    "depth": 0.255,
+    "flow": 0.0727,
+    "campose": 0.0,
+    "text": 0.0245
+   },
+   "rgb-depth": {
+    "matched": -3.179890317060958e-05,
+    "control": -3.179890317060958e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -3.2093892347201135e-05,
+    "control_break": -3.2093892347201135e-05
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.007454558652009724,
+   "channel_r2": -7.3121413611820785e-06,
+   "position_only": false
+  },
+  {
+   "feature": 9768,
+   "freq": 1.07421875e-05,
+   "clip_share": 0.03636363636363636,
+   "scenes": {
+    "feature_discovery": 102,
+    "break_tests": 112,
+    "label_validation": 206
+   },
+   "mass_share": {
+    "rgb": 0.5043,
+    "depth": 0.2346,
+    "flow": 0.0,
+    "campose": 0.0,
+    "text": 0.2611
+   },
+   "rgb-depth": {
+    "matched": -3.3236273917714254e-05,
+    "control": -3.3236273917714254e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -3.796479245677017e-05,
+    "control_break": -3.796479245677017e-05
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.003854761930911499,
+   "channel_r2": 4.732557139136562e-05,
+   "position_only": false
+  },
+  {
+   "feature": 12172,
+   "freq": 5.46875e-06,
+   "clip_share": 0.03571428571428571,
+   "scenes": {
+    "feature_discovery": 50,
+    "break_tests": 51,
+    "label_validation": 99
+   },
+   "mass_share": {
+    "rgb": 0.8031,
+    "depth": 0.1256,
+    "flow": 0.0169,
+    "campose": 0.0,
+    "text": 0.0545
+   },
+   "rgb-depth": {
+    "matched": -2.5061696572423904e-05,
+    "control": -2.5061696572423904e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -1.875944152724386e-05,
+    "control_break": -1.875944152724386e-05
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.013768702814743627,
+   "channel_r2": -5.982472154109075e-06,
+   "position_only": false
+  },
+  {
+   "feature": 20228,
+   "freq": 8.10546875e-06,
+   "clip_share": 0.024096385542168676,
+   "scenes": {
+    "feature_discovery": 81,
+    "break_tests": 67,
+    "label_validation": 149
+   },
+   "mass_share": {
+    "rgb": 0.7588,
+    "depth": 0.1238,
+    "flow": 0.07,
+    "campose": 0.0,
+    "text": 0.0473
+   },
+   "rgb-depth": {
+    "matched": -2.5008020002082986e-05,
+    "control": -2.5008020002082986e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -4.196031362645332e-05,
+    "control_break": -4.196031362645332e-05
+   },
+   "rgb-flow": {
+    "matched": -4.965736418710894e-05,
+    "control": -4.965736418710894e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.0070107897057638535,
+   "channel_r2": -1.114322096984477e-05,
+   "position_only": false
+  },
+  {
+   "feature": 31405,
+   "freq": 1.376953125e-05,
+   "clip_share": 0.028368794326241134,
+   "scenes": {
+    "feature_discovery": 127,
+    "break_tests": 137,
+    "label_validation": 221
+   },
+   "mass_share": {
+    "rgb": 0.8841,
+    "depth": 0.1022,
+    "flow": 0.0068,
+    "campose": 0.0,
+    "text": 0.0068
+   },
+   "rgb-depth": {
+    "matched": -4.9370030464451034e-05,
+    "control": -4.9370030464451034e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -4.033830488081306e-05,
+    "control_break": -4.033830488081306e-05
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.005338226902654841,
+   "channel_r2": 1.416340449272857e-05,
+   "position_only": false
+  },
+  {
+   "feature": 13960,
+   "freq": 1.42578125e-05,
+   "clip_share": 0.0684931506849315,
+   "scenes": {
+    "feature_discovery": 119,
+    "break_tests": 126,
+    "label_validation": 226
+   },
+   "mass_share": {
+    "rgb": 0.6421,
+    "depth": 0.1642,
+    "flow": 0.0421,
+    "campose": 0.0,
+    "text": 0.1516
+   },
+   "rgb-depth": {
+    "matched": -5.0284037628147324e-05,
+    "control": -5.0284037628147324e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -5.261308966908815e-05,
+    "control_break": -5.261308966908815e-05
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.008100127492261966,
+   "channel_r2": -1.1290688508858171e-05,
+   "position_only": false
+  },
+  {
+   "feature": 64981,
+   "freq": 4.00390625e-06,
+   "clip_share": 0.04878048780487805,
+   "scenes": {
+    "feature_discovery": 39,
+    "break_tests": 47,
+    "label_validation": 65
+   },
+   "mass_share": {
+    "rgb": 0.6391,
+    "depth": 0.2641,
+    "flow": 0.0266,
+    "campose": 0.0,
+    "text": 0.0703
+   },
+   "rgb-depth": {
+    "matched": -1.9488375745100866e-05,
+    "control": -1.9488375745100866e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -1.333017750285463e-05,
+    "control_break": -1.333017750285463e-05
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.0043053157782662055,
+   "channel_r2": -1.9447573195385814e-05,
+   "position_only": false
+  },
+  {
+   "feature": 62562,
+   "freq": 8.203125e-06,
+   "clip_share": 0.023809523809523808,
+   "scenes": {
+    "feature_discovery": 79,
+    "break_tests": 89,
+    "label_validation": 135
+   },
+   "mass_share": {
+    "rgb": 0.6736,
+    "depth": 0.2462,
+    "flow": 0.0693,
+    "campose": 0.0,
+    "text": 0.0109
+   },
+   "rgb-depth": {
+    "matched": -3.878646791739865e-05,
+    "control": -3.878646791739865e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -5.526488528613419e-05,
+    "control_break": -5.526488528613419e-05
+   },
+   "rgb-flow": {
+    "matched": -7.020784463308084e-05,
+    "control": -7.020784463308084e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.00406942251566178,
+   "channel_r2": -8.69529879710118e-06,
+   "position_only": false
+  },
+  {
+   "feature": 23233,
+   "freq": 1.23046875e-05,
+   "clip_share": 0.03968253968253968,
+   "scenes": {
+    "feature_discovery": 118,
+    "break_tests": 136,
+    "label_validation": 189
+   },
+   "mass_share": {
+    "rgb": 0.5542,
+    "depth": 0.3036,
+    "flow": 0.078,
+    "campose": 0.0,
+    "text": 0.0642
+   },
+   "rgb-depth": {
+    "matched": -4.4376366242602845e-05,
+    "control": -4.4376366242602845e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -5.387453425858978e-05,
+    "control_break": -5.387453425858978e-05
+   },
+   "rgb-flow": {
+    "matched": -7.022731064557018e-05,
+    "control": -7.022731064557018e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.005283711694024196,
+   "channel_r2": -5.806052026935404e-06,
+   "position_only": false
+  },
+  {
+   "feature": 57199,
+   "freq": 2.255859375e-05,
+   "clip_share": 0.047619047619047616,
+   "scenes": {
+    "feature_discovery": 145,
+    "break_tests": 135,
+    "label_validation": 244
+   },
+   "mass_share": {
+    "rgb": 0.9267,
+    "depth": 0.0654,
+    "flow": 0.0079,
+    "campose": 0.0,
+    "text": 0.0
+   },
+   "rgb-depth": {
+    "matched": -7.373180828682899e-05,
+    "control": -7.373180828682899e-05,
+    "cofire": 0,
+    "link": false,
+    "matched_break": -8.341356945732557e-05,
+    "control_break": -8.341356945732557e-05
+   },
+   "rgb-flow": {
+    "matched": 0.0,
+    "control": 0.0,
+    "cofire": 0,
+    "link": false,
+    "matched_break": 0.0,
+    "control_break": 0.0
+   },
+   "position_r2": -0.00245159500358183,
+   "channel_r2": 5.4100392657796537e-05,
+   "position_only": false
+  }
+ ]
+}

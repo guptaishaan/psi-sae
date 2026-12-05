@@ -1,0 +1,527 @@
+{
+ "gates": {
+  "explained_variance": 0.7,
+  "max_dead": 0.2,
+  "ce_recovery": 0.8,
+  "l0_tol": 2.0,
+  "min_passing_seeds": 2,
+  "min_stable": 20
+ },
+ "retrain": {
+  "lr": "3e-4",
+  "out": "sae2",
+  "probe": {
+   "lr": "5.5e-4",
+   "recipes": [
+    [
+     "batchtopk",
+     "per_role"
+    ],
+    [
+     "topk",
+     "per_role"
+    ]
+   ],
+   "seed": 0
+  },
+  "recipes": [
+   [
+    "batchtopk",
+    "per_role"
+   ],
+   [
+    "topk",
+    "per_role"
+   ],
+   [
+    "topk",
+    "global"
+   ]
+  ],
+  "seeds": [
+   0,
+   1,
+   2
+  ]
+ },
+ "runs": [
+  {
+   "run": "batchtopk_per_role_lr3e-4_s0",
+   "status": "PASS",
+   "probe": false,
+   "ev": 0.8111001097828837,
+   "ev_by_role": {
+    "rgb": 0.7791974386699209,
+    "geometry": 0.8125267092509225,
+    "text": 0.8296003777127403,
+    "pointer": 0.8336734524764602
+   },
+   "dead": 0.0005035400390625,
+   "l0": 64.49481181977595,
+   "ce": 0.986615468649781,
+   "ce_by_role": {
+    "rgb": 0.9855890150902755,
+    "geometry": 0.988814989922421,
+    "text": 0.953715377634429,
+    "pointer": null
+   },
+   "mse_normalised": 0.19595951451658605,
+   "pairs": {
+    "rgb_geometry_only": 2471,
+    "rgb_text_only": 6477,
+    "geometry_text_only": 4252,
+    "all_three": 2079
+   },
+   "mostly_one_role": {
+    "rgb": 7777,
+    "geometry": 3992,
+    "text": 20647,
+    "pointer": 1689
+   }
+  },
+  {
+   "run": "batchtopk_per_role_lr3e-4_s1",
+   "status": "PASS",
+   "probe": false,
+   "ev": 0.8120906569248363,
+   "ev_by_role": {
+    "rgb": 0.7799391381289125,
+    "geometry": 0.8138479374659666,
+    "text": 0.8322569446509681,
+    "pointer": 0.835294025847444
+   },
+   "dead": 0.0010986328125,
+   "l0": 64.01610074924278,
+   "ce": 0.9862046697572479,
+   "ce_by_role": {
+    "rgb": 0.9846964347538063,
+    "geometry": 0.988949740515284,
+    "text": 0.9589724772631887,
+    "pointer": null
+   },
+   "mse_normalised": 0.19465762589020416,
+   "pairs": {
+    "rgb_geometry_only": 2118,
+    "rgb_text_only": 5348,
+    "geometry_text_only": 3367,
+    "all_three": 1499
+   },
+   "mostly_one_role": {
+    "rgb": 7662,
+    "geometry": 3906,
+    "text": 21495,
+    "pointer": 1811
+   }
+  },
+  {
+   "run": "batchtopk_per_role_lr3e-4_s2",
+   "status": "PASS",
+   "probe": false,
+   "ev": 0.8123475588022865,
+   "ev_by_role": {
+    "rgb": 0.7801777570042103,
+    "geometry": 0.8145850830227238,
+    "text": 0.8323791323403481,
+    "pointer": 0.8353143519200679
+   },
+   "dead": 0.00091552734375,
+   "l0": 64.46161761082851,
+   "ce": 0.9862713213574724,
+   "ce_by_role": {
+    "rgb": 0.9846754065017282,
+    "geometry": 0.9890333310701166,
+    "text": 0.9636413561838293,
+    "pointer": null
+   },
+   "mse_normalised": 0.19434551672819875,
+   "pairs": {
+    "rgb_geometry_only": 2359,
+    "rgb_text_only": 5963,
+    "geometry_text_only": 3784,
+    "all_three": 1854
+   },
+   "mostly_one_role": {
+    "rgb": 7693,
+    "geometry": 4027,
+    "text": 21124,
+    "pointer": 1715
+   }
+  },
+  {
+   "run": "batchtopk_per_role_lr5.5e-4_s0",
+   "status": "PASS",
+   "probe": true,
+   "ev": 0.8219795245948293,
+   "ev_by_role": {
+    "rgb": 0.7912888618316973,
+    "geometry": 0.8239721712878048,
+    "text": 0.8478986121623857,
+    "pointer": 0.8439368375595997
+   },
+   "dead": 0.0023956298828125,
+   "l0": 64.87672275118473,
+   "ce": 0.9876254166926598,
+   "ce_by_role": {
+    "rgb": 0.9861192745732762,
+    "geometry": 0.9901475479425457,
+    "text": 0.9699330210905702,
+    "pointer": null
+   },
+   "mse_normalised": 0.1835562205391687,
+   "pairs": {
+    "rgb_geometry_only": 2458,
+    "rgb_text_only": 4173,
+    "geometry_text_only": 2692,
+    "all_three": 1915
+   },
+   "mostly_one_role": {
+    "rgb": 7407,
+    "geometry": 4109,
+    "text": 21659,
+    "pointer": 1751
+   }
+  },
+  {
+   "run": "topk_per_role_lr3e-4_s0",
+   "status": "PASS",
+   "probe": false,
+   "ev": 0.822903513158,
+   "ev_by_role": {
+    "rgb": 0.7817647589994832,
+    "geometry": 0.8442286183811634,
+    "text": 0.8751923855873768,
+    "pointer": 0.8564855867126011
+   },
+   "dead": 0.0054779052734375,
+   "l0": 63.998558033708676,
+   "ce": 0.9824910579316535,
+   "ce_by_role": {
+    "rgb": 0.9779030671624657,
+    "geometry": 0.9889279467204708,
+    "text": 0.9826259919248875,
+    "pointer": null
+   },
+   "mse_normalised": 0.17657865778013615,
+   "pairs": {
+    "rgb_geometry_only": 899,
+    "rgb_text_only": 843,
+    "geometry_text_only": 2399,
+    "all_three": 413
+   },
+   "mostly_one_role": {
+    "rgb": 3151,
+    "geometry": 5226,
+    "text": 30270,
+    "pointer": 1690
+   }
+  },
+  {
+   "run": "topk_per_role_lr3e-4_s1",
+   "status": "PASS",
+   "probe": false,
+   "ev": 0.8234104009457704,
+   "ev_by_role": {
+    "rgb": 0.7821601913023861,
+    "geometry": 0.845112072068853,
+    "text": 0.8759249147649035,
+    "pointer": 0.8571458480155885
+   },
+   "dead": 0.0057830810546875,
+   "l0": 63.999391330811704,
+   "ce": 0.9828688012284565,
+   "ce_by_role": {
+    "rgb": 0.9784300301770125,
+    "geometry": 0.9891039236528084,
+    "text": 0.9826703618581899,
+    "pointer": null
+   },
+   "mse_normalised": 0.17596416772746462,
+   "pairs": {
+    "rgb_geometry_only": 848,
+    "rgb_text_only": 790,
+    "geometry_text_only": 2450,
+    "all_three": 443
+   },
+   "mostly_one_role": {
+    "rgb": 3125,
+    "geometry": 5184,
+    "text": 30598,
+    "pointer": 1682
+   }
+  },
+  {
+   "run": "topk_per_role_lr3e-4_s2",
+   "status": "PASS",
+   "probe": false,
+   "ev": 0.8237119341630399,
+   "ev_by_role": {
+    "rgb": 0.7829009990799604,
+    "geometry": 0.8448458371093523,
+    "text": 0.8760127458822868,
+    "pointer": 0.8568254002416434
+   },
+   "dead": 0.0049285888671875,
+   "l0": 63.999007289538135,
+   "ce": 0.9826510494237013,
+   "ce_by_role": {
+    "rgb": 0.977783546333076,
+    "geometry": 0.98946719733806,
+    "text": 0.9833532691233217,
+    "pointer": null
+   },
+   "mse_normalised": 0.17576297457998385,
+   "pairs": {
+    "rgb_geometry_only": 850,
+    "rgb_text_only": 835,
+    "geometry_text_only": 2355,
+    "all_three": 390
+   },
+   "mostly_one_role": {
+    "rgb": 3180,
+    "geometry": 5087,
+    "text": 30816,
+    "pointer": 1617
+   }
+  },
+  {
+   "run": "topk_per_role_lr5.5e-4_s0",
+   "status": "PASS",
+   "probe": true,
+   "ev": 0.8274547552726282,
+   "ev_by_role": {
+    "rgb": 0.7874695821797522,
+    "geometry": 0.8481811764696006,
+    "text": 0.8812281004921089,
+    "pointer": 0.8597952071089321
+   },
+   "dead": 0.047332763671875,
+   "l0": 63.996376969117286,
+   "ce": 0.9836507501483436,
+   "ce_by_role": {
+    "rgb": 0.9795077826735938,
+    "geometry": 0.9894247252361534,
+    "text": 0.9854443040408157,
+    "pointer": null
+   },
+   "mse_normalised": 0.1717188099202074,
+   "pairs": {
+    "rgb_geometry_only": 992,
+    "rgb_text_only": 594,
+    "geometry_text_only": 1110,
+    "all_three": 328
+   },
+   "mostly_one_role": {
+    "rgb": 3967,
+    "geometry": 5034,
+    "text": 21761,
+    "pointer": 1656
+   }
+  },
+  {
+   "run": "topk_global_lr3e-4_s0",
+   "status": "PASS",
+   "probe": false,
+   "ev": 0.8240319935376099,
+   "ev_by_role": {
+    "rgb": 0.7871411455642383,
+    "geometry": 0.8368154210775537,
+    "text": 0.7848081629466361,
+    "pointer": 0.8584887213535499
+   },
+   "dead": 0.006622314453125,
+   "l0": 64.0,
+   "ce": 0.9825553486963619,
+   "ce_by_role": {
+    "rgb": 0.9787262114879504,
+    "geometry": 0.9887692797527041,
+    "text": 0.9461697152607612,
+    "pointer": null
+   },
+   "mse_normalised": 0.17748475261693927,
+   "pairs": {
+    "rgb_geometry_only": 5667,
+    "rgb_text_only": 533,
+    "geometry_text_only": 856,
+    "all_three": 348
+   },
+   "mostly_one_role": {
+    "rgb": 11965,
+    "geometry": 7391,
+    "text": 7022,
+    "pointer": 3250
+   }
+  },
+  {
+   "run": "topk_global_lr3e-4_s1",
+   "status": "PASS",
+   "probe": false,
+   "ev": 0.8240949273073023,
+   "ev_by_role": {
+    "rgb": 0.7869240353082156,
+    "geometry": 0.8375088949627436,
+    "text": 0.7924540376070263,
+    "pointer": 0.8583973377821594
+   },
+   "dead": 0.0057525634765625,
+   "l0": 64.0,
+   "ce": 0.9828472985282323,
+   "ce_by_role": {
+    "rgb": 0.9791520876507365,
+    "geometry": 0.9888250606733636,
+    "text": 0.948550917785125,
+    "pointer": null
+   },
+   "mse_normalised": 0.17742127494435533,
+   "pairs": {
+    "rgb_geometry_only": 5591,
+    "rgb_text_only": 482,
+    "geometry_text_only": 772,
+    "all_three": 286
+   },
+   "mostly_one_role": {
+    "rgb": 11765,
+    "geometry": 7524,
+    "text": 8013,
+    "pointer": 3229
+   }
+  },
+  {
+   "run": "topk_global_lr3e-4_s2",
+   "status": "PASS",
+   "probe": false,
+   "ev": 0.8241971113438225,
+   "ev_by_role": {
+    "rgb": 0.7872681009933328,
+    "geometry": 0.8372862895976318,
+    "text": 0.7867455167280203,
+    "pointer": 0.858469191706239
+   },
+   "dead": 0.00592041015625,
+   "l0": 64.0,
+   "ce": 0.9830116614686245,
+   "ce_by_role": {
+    "rgb": 0.9792820705821764,
+    "geometry": 0.9890599582039622,
+    "text": 0.9477493154166,
+    "pointer": null
+   },
+   "mse_normalised": 0.17731821260775263,
+   "pairs": {
+    "rgb_geometry_only": 5570,
+    "rgb_text_only": 540,
+    "geometry_text_only": 761,
+    "all_three": 306
+   },
+   "mostly_one_role": {
+    "rgb": 12417,
+    "geometry": 7268,
+    "text": 7157,
+    "pointer": 3314
+   }
+  }
+ ],
+ "arms": {
+  "batchtopk_per_role": {
+   "passing_seeds": 3,
+   "stable": 472,
+   "matched_070": [
+    1010,
+    958,
+    1038
+   ],
+   "arm_pass": true
+  },
+  "topk_per_role": {
+   "passing_seeds": 3,
+   "stable": 1072,
+   "matched_070": [
+    2270,
+    2281,
+    2257
+   ],
+   "arm_pass": true
+  },
+  "topk_global": {
+   "passing_seeds": 3,
+   "stable": 695,
+   "matched_070": [
+    1355,
+    1439,
+    1360
+   ],
+   "arm_pass": true
+  }
+ },
+ "job_status": {
+  "topk_per_role_lr3e-4_s1": "done",
+  "topk_per_role_lr3e-4_s0": "done",
+  "topk_per_role_lr3e-4_s2": "done",
+  "topk_per_role_lr5.5e-4_s0": "done",
+  "batchtopk_per_role_lr3e-4_s2": "done",
+  "batchtopk_per_role_lr3e-4_s0": "done",
+  "batchtopk_per_role_lr3e-4_s1": "done",
+  "batchtopk_per_role_lr5.5e-4_s0": "done",
+  "topk_global_lr3e-4_s1": "done",
+  "topk_global_lr3e-4_s2": "done",
+  "topk_global_lr3e-4_s0": "done",
+  "eval_sae2_topk_global": "done",
+  "eval_sae2_batchtopk_per_role": "done",
+  "eval_sae2_topk_per_role": "done",
+  "seedmatch_batchtopk_per_role": "done",
+  "seedmatch_topk_per_role": "done",
+  "seedmatch_topk_global": "done",
+  "patchtest_sae2_retrain": "done"
+ },
+ "patchtest": {
+  "batchtopk_per_role_lr3e-4_s0": {
+   "rgb-depth": {
+    "links": 227,
+    "fires_on_both_sides": 1435
+   },
+   "rgb-flow": {
+    "links": 13,
+    "fires_on_both_sides": 170
+   }
+  },
+  "topk_per_role_lr3e-4_s0": {
+   "rgb-depth": {
+    "links": 335,
+    "fires_on_both_sides": 2078
+   },
+   "rgb-flow": {
+    "links": 22,
+    "fires_on_both_sides": 110
+   }
+  },
+  "topk_global_lr3e-4_s0": {
+   "rgb-depth": {
+    "links": 384,
+    "fires_on_both_sides": 2074
+   },
+   "rgb-flow": {
+    "links": 19,
+    "fires_on_both_sides": 93
+   }
+  },
+  "batchtopk_per_role_lr5.5e-4_s0": {
+   "rgb-depth": {
+    "links": 256,
+    "fires_on_both_sides": 1489
+   },
+   "rgb-flow": {
+    "links": 21,
+    "fires_on_both_sides": 166
+   }
+  },
+  "topk_per_role_lr5.5e-4_s0": {
+   "rgb-depth": {
+    "links": 394,
+    "fires_on_both_sides": 2105
+   },
+   "rgb-flow": {
+    "links": 30,
+    "fires_on_both_sides": 115
+   }
+  }
+ }
+}

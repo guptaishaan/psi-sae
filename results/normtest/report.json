@@ -1,0 +1,284 @@
+{
+ "stage": "normtest",
+ "config_hash": "adccdb1f73ebe47973ed79ca24c434809b5afd07f101d3ab62b14eb772b9f7e9",
+ "settings": {
+  "batch": 4096,
+  "epochs": 10,
+  "k": 64,
+  "lrs": [
+   0.0001,
+   0.0003
+  ],
+  "n_clips": 4000,
+  "n_features": 16384,
+  "seed": 0,
+  "splice_clips": 100,
+  "vision_paths": 10,
+  "warmup": 100,
+  "window_clips": 128
+ },
+ "steps": 1995,
+ "data": {
+  "n": 1024000,
+  "n_train": 817152,
+  "n_heldout": 206848,
+  "scenes": 4000,
+  "in_role_frac": {
+   "rgb": 0.4326181640625,
+   "geometry": 0.252666015625,
+   "pointer": 0.1853837890625,
+   "text": 0.12933203125
+  },
+  "in_modality_frac": {
+   "rgb": 0.5647001953125,
+   "depth": 0.232177734375,
+   "flow": 0.0695302734375,
+   "textquestion": 0.0529580078125,
+   "text": 0.045837890625,
+   "textanswer": 0.0307998046875,
+   "campose": 0.00399609375
+  },
+  "family_frac": {
+   "counterfactual_simulation": 0.3,
+   "geometry_prediction": 0.25,
+   "video_qa": 0.25,
+   "spatial_reasoning": 0.2
+  },
+  "group_frac": null,
+  "norm_median_by_role": {
+   "rgb": 1574.621826171875,
+   "geometry": 992.6860961914062,
+   "text": 546.2737426757812,
+   "pointer": 1363.0303955078125
+  },
+  "scales": {
+   "global": [
+    18.227521896362305,
+    18.227521896362305,
+    18.227521896362305,
+    18.227521896362305
+   ],
+   "per_role": [
+    20.651002883911133,
+    14.469770431518555,
+    5.500569820404053,
+    19.241241455078125
+   ]
+  }
+ },
+ "heldout": {
+  "global_lr0.0001": {
+   "ev_by_role": {
+    "rgb": 0.7221459830253356,
+    "geometry": 0.7558118039559635,
+    "text": 0.4493546267712373,
+    "pointer": 0.7887283674930304
+   },
+   "ev_global_model_units": 0.7564758651986685,
+   "ev_training_space": 0.7564758613998908,
+   "dead_frac_heldout": 0.0,
+   "features_mostly_one_role": {
+    "rgb": 29,
+    "geometry": 449,
+    "text": 122,
+    "pointer": 315
+   },
+   "features_shared_two_or_more_content_roles": 12083,
+   "features_rgb_and_geometry": 10926,
+   "n_alive": 16384
+  },
+  "global_lr0.0003": {
+   "ev_by_role": {
+    "rgb": 0.7649278508806208,
+    "geometry": 0.8077875270573306,
+    "text": 0.6068202115303446,
+    "pointer": 0.8306681453168785
+   },
+   "ev_global_model_units": 0.7990399746136755,
+   "ev_training_space": 0.799039971023323,
+   "dead_frac_heldout": 6.103515625e-05,
+   "features_mostly_one_role": {
+    "rgb": 1602,
+    "geometry": 1193,
+    "text": 597,
+    "pointer": 850
+   },
+   "features_shared_two_or_more_content_roles": 8708,
+   "features_rgb_and_geometry": 6489,
+   "n_alive": 16383
+  },
+  "per_role_lr0.0001": {
+   "ev_by_role": {
+    "rgb": 0.7158433390425814,
+    "geometry": 0.7663798882496403,
+    "text": 0.7076927900441714,
+    "pointer": 0.7846491746352199
+   },
+   "ev_global_model_units": 0.7568791444033304,
+   "ev_training_space": 0.7400721361661426,
+   "dead_frac_heldout": 0.0,
+   "features_mostly_one_role": {
+    "rgb": 110,
+    "geometry": 452,
+    "text": 1988,
+    "pointer": 410
+   },
+   "features_shared_two_or_more_content_roles": 7347,
+   "features_rgb_and_geometry": 4167,
+   "n_alive": 16384
+  },
+  "per_role_lr0.0003": {
+   "ev_by_role": {
+    "rgb": 0.7584296198906793,
+    "geometry": 0.8159074390300989,
+    "text": 0.7832589530971894,
+    "pointer": 0.8271971139552053
+   },
+   "ev_global_model_units": 0.7980849813111126,
+   "ev_training_space": 0.7887524069244832,
+   "dead_frac_heldout": 0.0,
+   "features_mostly_one_role": {
+    "rgb": 1376,
+    "geometry": 1418,
+    "text": 5646,
+    "pointer": 771
+   },
+   "features_shared_two_or_more_content_roles": 3300,
+   "features_rgb_and_geometry": 1202,
+   "n_alive": 16384
+  }
+ },
+ "splice": {
+  "baseline": {
+   "ce_by_target_role": {
+    "rgb": 4.746280409267539,
+    "geometry": 2.840712786730766,
+    "text": 0.8535083393657839,
+    "pointer": 0.0
+   },
+   "ce_all": 4.1197604908004894,
+   "kl_by_target_role": {
+    "rgb": 0.0,
+    "geometry": 0.0,
+    "text": 0.0,
+    "pointer": 0.0
+   },
+   "kl_all": 0.0
+  },
+  "mean": {
+   "ce_by_target_role": {
+    "rgb": 12.09393587699911,
+    "geometry": 11.556058108255607,
+    "text": 8.631957574663632,
+    "pointer": 0.0
+   },
+   "ce_all": 11.858212183176834,
+   "kl_by_target_role": {
+    "rgb": 7.4012780567233385,
+    "geometry": 8.725386355956568,
+    "text": 7.749572933015796,
+    "pointer": 0.0
+   },
+   "kl_all": 7.777908094892306
+  },
+  "global_lr0.0001": {
+   "ce_by_target_role": {
+    "rgb": 4.979432341118481,
+    "geometry": 3.095427174429686,
+    "text": 6.303472460109737,
+    "pointer": 0.0
+   },
+   "ce_all": 4.488880202311023,
+   "kl_by_target_role": {
+    "rgb": 0.27976756318105406,
+    "geometry": 0.2643605566266943,
+    "text": 5.428197527765699,
+    "pointer": 0.0
+   },
+   "kl_all": 0.4037582840992308,
+   "ce_recovery_all": 0.9523005730107255,
+   "ce_recovery_by_target_role": {
+    "rgb": 0.9682685268961144,
+    "geometry": 0.9707740338102455,
+    "text": 0.29935081455407014,
+    "pointer": null
+   }
+  },
+  "global_lr0.0003": {
+   "ce_by_target_role": {
+    "rgb": 4.946698880063069,
+    "geometry": 2.9949744162233314,
+    "text": 3.910056697446352,
+    "pointer": 0.0
+   },
+   "ce_all": 4.378512498224584,
+   "kl_by_target_role": {
+    "rgb": 0.24732101259380662,
+    "geometry": 0.16622040054928638,
+    "text": 3.0440301126327647,
+    "pointer": 0.0
+   },
+   "kl_all": 0.294463676092408,
+   "ce_recovery_all": 0.9665628193196569,
+   "ce_recovery_by_target_role": {
+    "rgb": 0.9727234800712008,
+    "geometry": 0.9822999980148147,
+    "text": 0.6070491346513842,
+    "pointer": null
+   }
+  },
+  "per_role_lr0.0001": {
+   "ce_by_target_role": {
+    "rgb": 4.979463697898691,
+    "geometry": 3.071541871921645,
+    "text": 2.1608837289758527,
+    "pointer": 0.0
+   },
+   "ce_all": 4.379052863352785,
+   "kl_by_target_role": {
+    "rgb": 0.28381241745416996,
+    "geometry": 0.24305860100523655,
+    "text": 1.3023751116265607,
+    "pointer": 0.0
+   },
+   "kl_all": 0.2978647564823427,
+   "ce_recovery_all": 0.966492990735118,
+   "ce_recovery_by_target_role": {
+    "rgb": 0.9682642593062216,
+    "geometry": 0.9735146369219835,
+    "text": 0.8319233885750227,
+    "pointer": null
+   }
+  },
+  "per_role_lr0.0003": {
+   "ce_by_target_role": {
+    "rgb": 4.9454799327720105,
+    "geometry": 2.987241930757277,
+    "text": 1.3477049832888914,
+    "pointer": 0.0
+   },
+   "ce_all": 4.311673401857379,
+   "kl_by_target_role": {
+    "rgb": 0.24900450834048907,
+    "geometry": 0.1603075086089818,
+    "text": 0.48868241469178636,
+    "pointer": 0.0
+   },
+   "kl_all": 0.23032830297189982,
+   "ce_recovery_all": 0.9752000892832405,
+   "ce_recovery_by_target_role": {
+    "rgb": 0.9728893761582468,
+    "geometry": 0.9831872245308951,
+    "text": 0.9364659164090844,
+    "pointer": null
+   }
+  }
+ },
+ "splice_clips": 100,
+ "loss_tokens_by_target_role": {
+  "rgb": 107204.0,
+  "geometry": 42729.0,
+  "text": 3831.0,
+  "pointer": 0.0
+ }
+}

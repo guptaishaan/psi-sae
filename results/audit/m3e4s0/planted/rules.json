@@ -1,0 +1,133 @@
+{
+ "rules": {
+  "P1": "dark_rgb: RGB content tokens (not pointers) of very dark patches (mean luminance <= 0.05); activation grows with darkness",
+  "P2": "near_depth: depth content tokens of the nearest patches (normalised disparity >= 0.80, brightest in the depth map)",
+  "P3": "fast_flow: flow content tokens of the fastest-moving patches (coarse motion magnitude >= 118, top 10%); activation grows with speed",
+  "P4": "linked_bright: RGB content tokens of very bright patches (luminance >= 0.92), and depth content tokens at a patch location where an earlier RGB element of the same frame time shows such a bright patch",
+  "P5": "left_edge_ptr: pointer tokens of RGB patches in the two left-most patch columns (x <= 1)",
+  "P6": "noise: a random 0.4% of RGB content tokens, no rule",
+  "P7": "colour_word: text tokens that are a colour word (red, blue, green, white, black, yellow, brown, orange, pink, purple, gray, grey)"
+ },
+ "expect": {
+  "P1": "validated",
+  "P2": "validated",
+  "P3": "validated",
+  "P4": "validated",
+  "P5": "validated + flagged by position check",
+  "P6": "not_validated",
+  "P7": "validated"
+ },
+ "splits": {
+  "feature_discovery": {
+   "P1": {
+    "firings": 204376,
+    "scenes": 1715,
+    "freq": 0.01995859375
+   },
+   "P2": {
+    "firings": 86325,
+    "scenes": 1137,
+    "freq": 0.00843017578125
+   },
+   "P3": {
+    "firings": 44146,
+    "scenes": 298,
+    "freq": 0.0043111328125
+   },
+   "P4": {
+    "firings": 202699,
+    "scenes": 1387,
+    "freq": 0.01979482421875
+   },
+   "P5": {
+    "firings": 65548,
+    "scenes": 2500,
+    "freq": 0.006401171875
+   },
+   "P6": {
+    "firings": 23032,
+    "scenes": 2499,
+    "freq": 0.00224921875
+   },
+   "P7": {
+    "firings": 845,
+    "scenes": 324,
+    "freq": 8.251953125e-05
+   }
+  },
+  "break_tests": {
+   "P1": {
+    "firings": 183771,
+    "scenes": 1667,
+    "freq": 0.01794638671875
+   },
+   "P2": {
+    "firings": 96381,
+    "scenes": 1174,
+    "freq": 0.00941220703125
+   },
+   "P3": {
+    "firings": 38166,
+    "scenes": 262,
+    "freq": 0.0037271484375
+   },
+   "P4": {
+    "firings": 228002,
+    "scenes": 1372,
+    "freq": 0.0222658203125
+   },
+   "P5": {
+    "firings": 66013,
+    "scenes": 2500,
+    "freq": 0.00644658203125
+   },
+   "P6": {
+    "firings": 23217,
+    "scenes": 2498,
+    "freq": 0.00226728515625
+   },
+   "P7": {
+    "firings": 905,
+    "scenes": 333,
+    "freq": 8.837890625e-05
+   }
+  },
+  "label_validation": {
+   "P1": {
+    "firings": 324924,
+    "scenes": 2983,
+    "freq": 0.017628255208333332
+   },
+   "P2": {
+    "firings": 177165,
+    "scenes": 2181,
+    "freq": 0.00961181640625
+   },
+   "P3": {
+    "firings": 59097,
+    "scenes": 451,
+    "freq": 0.003206217447916667
+   },
+   "P4": {
+    "firings": 384978,
+    "scenes": 2501,
+    "freq": 0.020886393229166668
+   },
+   "P5": {
+    "firings": 117264,
+    "scenes": 4500,
+    "freq": 0.006361979166666667
+   },
+   "P6": {
+    "firings": 41396,
+    "scenes": 4499,
+    "freq": 0.0022458767361111113
+   },
+   "P7": {
+    "firings": 1342,
+    "scenes": 556,
+    "freq": 7.280815972222222e-05
+   }
+  }
+ }
+}

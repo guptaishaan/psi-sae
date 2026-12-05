@@ -1,0 +1,41 @@
+{
+ "config_hash": "3f491b5f05c21350e1a1ab023831aa8834321af8421069c3880077dce14637c6",
+ "runs": [
+  "batchtopk_per_role_lr3e-4_s0",
+  "batchtopk_per_role_lr3e-4_s1"
+ ],
+ "validation_rows": 92250,
+ "validation_scenes": 2082,
+ "pairs": {
+  "batchtopk_per_role_lr3e-4_s0|batchtopk_per_role_lr3e-4_s1": {
+   "matched_0.6": 9292,
+   "matched_0.7": 6733,
+   "unmatched_a": 9651,
+   "unmatched_b": 9651,
+   "cos_quantiles": [
+    0.7255600333213806,
+    0.8187503814697266,
+    0.9227756261825562
+   ],
+   "act_corr_quantiles": [
+    0.3950878428713242,
+    0.8803829018538449,
+    0.9868283869136747
+   ],
+   "frac_positive_act_corr": 0.9184613099658399,
+   "matched_by_prefix_level": {
+    "512": 306,
+    "1536": 487,
+    "3584": 1003,
+    "7680": 1949,
+    "16384": 2988
+   },
+   "matched_0.8": 3909
+  }
+ },
+ "reference": "batchtopk_per_role_lr3e-4_s0",
+ "matched_in_all_other_seeds": 6184,
+ "stable_reference_features": 3931,
+ "gate_min_stable": 20,
+ "gate_pass": true
+}

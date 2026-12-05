@@ -1,0 +1,9 @@
+[project]
+name = "psi-sae"
+version = "1.0.0"
+description = "Sparse autoencoders on the Psi-0.6 video world model"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2", "numpy", "pandas", "pyarrow", "scipy", "pyyaml", "pillow", "matplotlib", "tiktoken"]
+
+[tool.setuptools.packages.find]
+include = ["psi_sae*"]
