@@ -1,6 +1,6 @@
 # Sparse autoencoders on a video world model
 
-Sparse autoencoders (SAEs) trained on Ψ-0.6, an 8B-parameter world model that reads RGB, depth, optical flow,
+Sparse autoencoders (SAEs) trained on [Ψ-0.6](https://neuroailab.github.io/psi-website/blog/psi-0-6.html), an 8B-parameter world model that reads RGB, depth, optical flow,
 camera pose and text as one token sequence. We collect activations from the model, train and evaluate SAEs, label
 their features with language-model agents, and study how the model stores colour.
 
